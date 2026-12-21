@@ -1,26 +1,21 @@
-# madden-ratings-breakdown
+# Madden Valuation System (MVS) & Ratings Breakdown
 
-Madden NFL 27 player ratings database scraped directly from [EA's official ratings site](https://www.ea.com/games/madden-nfl/ratings).
+Franchise/dynasty evaluation and draft-prep pipeline built on Madden 27 player ratings, combining 5-year Age-Adjusted Player Value (AAPV) projections, the Position-Attribute Relevance Matrix (PARM), and a multi-filter CLI (draft_finder.py).
 
-## Output
+## Scope & Methodology
+- Dataset: 1,989 players across 19 core skill positions (special teams K, P, and LS are excluded from core draft analysis).
+- PARM: Normalizes talent scoring by weighting each position's relevant ratings and flagging anomalies.
+- AAPV: Projects 5-year age-adjusted player value for draft boards, trade targets, and rebuild planning.
 
-`scraper/output/madden27_ratings.csv` — 2,365 players, 82 columns including all individual ratings, archetypes, X-Factors, and Superstar abilities.
+## Key Artifacts (analysis/output/)
+- mvs_ultimate_cheat_sheet.xlsx
+- mvs_evaluation_dashboard.xlsx
+- mvs_fantasy_draft_suite.xlsx
+- mvs_master_valuations.csv
+- mvs_cheat_sheet_all_1989.csv
+- mvs_aapv_rankings.csv
+- fantasy_draft_board.csv
+- abc_validation_summary.csv & parm_attribute_flags.csv
 
-## Usage
-
-```bash
-pip install -r requirements.txt
-python scraper/scrape.py
-```
-
-The script fetches the current build ID from the EA site at runtime, paginates all 24 pages (100 players each), and writes the CSV to `scraper/output/madden27_ratings.csv`.
-
-## Columns
-
-| Group | Columns |
-|-------|---------|
-| Identity | `season`, `player_id`, `first_name`, `last_name`, `full_name`, `position`, `team_name`, `team_short` |
-| Physical | `age`, `height_inches`, `weight_lbs`, `college`, `years_pro`, `jersey_num`, `birth_day`, `birth_month`, `birth_year`, `handedness` |
-| Classification | `overall`, `archetype`, `iteration` |
-| Abilities | `x_factor`, `ability_1`–`ability_6` |
-| Ratings | 54 individual stat columns (`accel_rating` → `zone_cover_rating`) + `running_style` |
+## CLI Usage & Tests
+Run `python3 draft_finder.py --help` for CLI options, and `python3 -m unittest discover -s tests -p "test_*.py" -v` for integrity checks.

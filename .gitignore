@@ -4,3 +4,12 @@ chunks/
 *.bak
 .venv/
 MVS_HANDOFF_REPORT.txt
+
+database_validation_report.txt
+suspicious_*.csv
+position_attribute_*.csv
+position_default_*.csv
+position_player_counts.csv
+position_low_variation.csv
+scraper/output/madden27_ratings_backup.csv
+.DS_Store
