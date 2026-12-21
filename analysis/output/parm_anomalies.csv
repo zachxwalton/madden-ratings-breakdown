@@ -1,0 +1,150 @@
+player_id,player,team,position,attribute,classification,value,position_mean,position_std_dev,z_score,direction
+22779,Elijah Higgins,Arizona Cardinals,TE,lead_block_rating,SECONDARY,23.0,55.51,6.27,-5.19,LOW
+17538,Jalen Ramsey,Pittsburgh Steelers,FS,press_rating,SECONDARY,98.0,67.51,6.03,5.05,HIGH
+22483,Ko Kieft,Tampa Bay Buccaneers,TE,accel_rating,SECONDARY,69.0,85.57,3.83,-4.33,LOW
+21985,Caleb Johnson,Houston Texans,MIKE,tough_rating,SECONDARY,67.0,86.67,4.56,-4.31,LOW
+22779,Elijah Higgins,Arizona Cardinals,TE,impact_block_rating,CORE,43.0,64.41,4.99,-4.29,LOW
+20693,Blake Cashman,Minnesota Vikings,MIKE,injury_rating,SECONDARY,74.0,88.59,3.51,-4.16,LOW
+21133,Javon Kinlaw,Washington Commanders,DT,injury_rating,SECONDARY,75.0,88.56,3.32,-4.08,LOW
+12387,Kyle Van Noy,Minnesota Vikings,REDG,tough_rating,SECONDARY,65.0,85.1,5.0,-4.02,LOW
+2279,Andrew DePaola,Minnesota Vikings,LS,run_block_rating,CORE,69.0,49.27,4.98,3.96,HIGH
+21058,Juwan Johnson,New Orleans Saints,TE,lead_block_rating,SECONDARY,31.0,55.51,6.27,-3.91,LOW
+20549,Jeffery Simmons,Chicago Bears,DT,pursuit_rating,SECONDARY,95.0,78.1,4.38,3.86,HIGH
+2658,Bobby Hart,Seattle Seahawks,RT,speed_rating,SECONDARY,49.0,67.92,4.91,-3.86,LOW
+22089,Velus Jones Jr,Seattle Seahawks,HB,truck_rating,CORE,41.0,77.11,9.37,-3.85,LOW
+12524,Jamal Adams,Minnesota Vikings,WILL,injury_rating,SECONDARY,76.0,87.69,3.07,-3.8,LOW
+21286,Derrick Brown,Carolina Panthers,DT,block_shed_rating,CORE,96.0,77.15,4.97,3.79,HIGH
+16387,Kyle Louis,Miami Dolphins,SS,press_rating,SECONDARY,45.0,68.59,6.24,-3.78,LOW
+10133,Wesley Bailey,Los Angeles Rams,LEDG,injury_rating,SECONDARY,74.0,88.11,3.75,-3.77,LOW
+12520,Myles Garrett,Los Angeles Rams,REDG,block_shed_rating,CORE,96.0,75.88,5.37,3.75,HIGH
+28334,Josh Johnson,Arizona Cardinals,QB,tough_rating,SECONDARY,70.0,89.36,5.18,-3.74,LOW
+21582,Tutu Atwell,Los Angeles Rams,WR,carry_rating,SECONDARY,63.0,72.85,2.63,-3.74,LOW
+12520,Myles Garrett,Los Angeles Rams,REDG,power_moves_rating,CORE,99.0,73.53,6.82,3.73,HIGH
+12836,George Kittle,San Francisco 49ers,TE,run_block_rating,CORE,77.0,61.15,4.26,3.72,HIGH
+10698,Cam Heyward,Pittsburgh Steelers,DT,hit_power_rating,CORE,92.0,79.96,3.26,3.69,HIGH
+22690,Bijan Robinson,Atlanta Falcons,HB,spin_move_rating,CORE,94.0,75.92,4.97,3.64,HIGH
+20571,Maxx Crosby,Las Vegas Raiders,LEDG,pursuit_rating,CORE,98.0,82.11,4.38,3.63,HIGH
+12836,George Kittle,San Francisco 49ers,TE,run_block_power_rating,SECONDARY,76.0,58.84,4.73,3.63,HIGH
+22241,Isaiah Pola-Mao,Las Vegas Raiders,FS,tough_rating,SECONDARY,66.0,84.83,5.24,-3.6,LOW
+20358,Josh Oliver,Minnesota Vikings,TE,lead_block_rating,SECONDARY,78.0,55.51,6.27,3.59,HIGH
+12556,Christian McCaffrey,San Francisco 49ers,HB,catch_rating,SECONDARY,83.0,69.05,3.92,3.56,HIGH
+22435,Luke Wattenberg,Denver Broncos,C,tough_rating,SECONDARY,69.0,86.04,4.8,-3.55,LOW
+13081,Quenton Nelson,Seattle Seahawks,LG,run_block_rating,CORE,97.0,75.87,5.95,3.55,HIGH
+17651,Nick Vannett,Baltimore Ravens,TE,accel_rating,SECONDARY,72.0,85.57,3.83,-3.55,LOW
+20549,Jeffery Simmons,Chicago Bears,DT,power_moves_rating,CORE,96.0,73.98,6.23,3.54,HIGH
+22960,Dante Stills,Arizona Cardinals,DT,impact_block_rating,SECONDARY,71.0,84.96,3.96,-3.52,LOW
+16187,Lorenzo Styles Jr,New Orleans Saints,SS,speed_rating,CORE,97.0,88.97,2.28,3.52,HIGH
+23001,Dee Winters,Dallas Cowboys,WILL,tough_rating,SECONDARY,73.0,86.11,3.73,-3.51,LOW
+21905,Amen Ogbongbemiga,Detroit Lions,WILL,zone_cover_rating,SECONDARY,46.0,66.29,5.79,-3.5,LOW
+13081,Quenton Nelson,Seattle Seahawks,LG,run_block_power_rating,CORE,98.0,75.74,6.4,3.48,HIGH
+21551,Creed Humphrey,Kansas City Chiefs,C,pass_block_power_rating,CORE,96.0,75.31,6.02,3.44,HIGH
+23023,Devon Witherspoon,Seattle Seahawks,CB,pursuit_rating,SECONDARY,86.0,72.85,3.83,3.43,HIGH
+22691,Jahmyr Gibbs,Detroit Lions,HB,spin_move_rating,CORE,93.0,75.92,4.97,3.43,HIGH
+22093,Trey McBride,Arizona Cardinals,TE,route_run_short_rating,CORE,88.0,66.71,6.23,3.42,HIGH
+12520,Myles Garrett,Los Angeles Rams,REDG,pursuit_rating,CORE,97.0,81.66,4.5,3.41,HIGH
+22226,Kyle Hamilton,Baltimore Ravens,FS,press_rating,SECONDARY,88.0,67.51,6.03,3.4,HIGH
+20547,Quinnen Williams,Dallas Cowboys,DT,block_shed_rating,CORE,94.0,77.15,4.97,3.39,HIGH
+22131,Chris Paul,Washington Commanders,LG,tough_rating,SECONDARY,72.0,86.46,4.26,-3.39,LOW
+1265,Thomas Harper,Detroit Lions,FS,injury_rating,SECONDARY,77.0,88.43,3.38,-3.38,LOW
+22336,Ronnie Rivers,Los Angeles Rams,HB,stiff_arm_rating,CORE,50.0,75.21,7.46,-3.38,LOW
+14959,James Williams Sr,Tennessee Titans,WILL,press_rating,SECONDARY,81.0,50.13,9.14,3.38,HIGH
+17777,Joe Thuney,Chicago Bears,LG,pass_block_rating,CORE,94.0,74.59,5.75,3.37,HIGH
+13081,Quenton Nelson,Seattle Seahawks,LG,run_block_finesse_rating,CORE,96.0,75.57,6.06,3.37,HIGH
+22690,Bijan Robinson,Atlanta Falcons,HB,juke_move_rating,CORE,98.0,82.5,4.62,3.36,HIGH
+13081,Quenton Nelson,Seattle Seahawks,LG,lead_block_rating,SECONDARY,94.0,80.27,4.08,3.36,HIGH
+22265,Trent McDuffie,Los Angeles Rams,CB,man_cover_rating,CORE,97.0,73.83,6.91,3.35,HIGH
+13101,Denzel Ward,Cleveland Browns,CB,man_cover_rating,CORE,97.0,73.83,6.91,3.35,HIGH
+21685,Malik Herring,Miami Dolphins,REDG,change_of_direction_rating,SECONDARY,53.0,69.28,4.87,-3.35,LOW
+17777,Joe Thuney,Chicago Bears,LG,pass_block_finesse_rating,CORE,94.0,73.43,6.17,3.34,HIGH
+22694,Jaxon Smith-Njigba,Seattle Seahawks,WR,route_run_med_rating,CORE,99.0,76.71,6.67,3.34,HIGH
+21286,Derrick Brown,Carolina Panthers,DT,tackle_rating,CORE,96.0,81.61,4.33,3.32,HIGH
+10698,Cam Heyward,Pittsburgh Steelers,DT,tackle_rating,CORE,96.0,81.61,4.33,3.32,HIGH
+20982,Nnamdi Madubuike,Baltimore Ravens,DT,tackle_rating,CORE,96.0,81.61,4.33,3.32,HIGH
+22093,Trey McBride,Arizona Cardinals,TE,cit_rating,CORE,93.0,77.83,4.57,3.32,HIGH
+21622,Feleipe Franks,Carolina Panthers,TE,pass_block_rating,CORE,49.0,59.04,3.02,-3.32,LOW
+22093,Trey McBride,Arizona Cardinals,TE,route_run_med_rating,CORE,83.0,61.33,6.52,3.32,HIGH
+22338,Kenneth Walker,Kansas City Chiefs,HB,break_tackle_rating,CORE,98.0,80.98,5.17,3.29,HIGH
+21586,Ja'Marr Chase,Cincinnati Bengals,WR,route_run_deep_rating,CORE,98.0,76.27,6.61,3.29,HIGH
+22349,Teagan Quitoriano,Arizona Cardinals,TE,accel_rating,SECONDARY,73.0,85.57,3.83,-3.28,LOW
+22811,Puka Nacua,Los Angeles Rams,WR,cit_rating,CORE,98.0,81.34,5.08,3.28,HIGH
+20480,Jake Bailey,Atlanta Falcons,P,tough_rating,SECONDARY,43.0,73.06,9.19,-3.27,LOW
+16336,Akheem Mesidor,Los Angeles Chargers,REDG,injury_rating,SECONDARY,78.0,88.72,3.28,-3.27,LOW
+22962,Tyler Lacy,Detroit Lions,REDG,speed_rating,CORE,69.0,82.65,4.18,-3.27,LOW
+20988,James Lynch,Chicago Bears,LEDG,speed_rating,CORE,71.0,82.69,3.59,-3.26,LOW
+22831,Will Mallory,Indianapolis Colts,TE,pass_block_power_rating,SECONDARY,46.0,57.64,3.57,-3.26,LOW
+14678,Brock Bowers,Las Vegas Raiders,TE,route_run_short_rating,CORE,87.0,66.71,6.23,3.26,HIGH
+15101,Travis Hunter,Jacksonville Jaguars,CB,stamina_rating,SECONDARY,99.0,88.64,3.19,3.25,HIGH
+1838,CJ Donaldson,New Orleans Saints,HB,change_of_direction_rating,CORE,69.0,83.63,4.5,-3.25,LOW
+12520,Myles Garrett,Los Angeles Rams,REDG,strength_rating,CORE,96.0,79.65,5.03,3.25,HIGH
+22824,Darnell Washington,Pittsburgh Steelers,TE,run_block_rating,CORE,75.0,61.15,4.26,3.25,HIGH
+22483,Ko Kieft,Tampa Bay Buccaneers,TE,speed_rating,SECONDARY,72.0,83.29,3.48,-3.25,LOW
+22089,Velus Jones Jr,Seattle Seahawks,HB,carry_rating,CORE,76.0,89.46,4.16,-3.24,LOW
+20933,Cody White,Minnesota Vikings,WR,accel_rating,CORE,84.0,91.54,2.33,-3.24,LOW
+12575,Carl Lawson,Indianapolis Colts,LEDG,injury_rating,SECONDARY,76.0,88.11,3.75,-3.23,LOW
+10852,Aaron Donald,Los Angeles Rams,DT,power_moves_rating,CORE,94.0,73.98,6.23,3.22,HIGH
+2279,Andrew DePaola,Minnesota Vikings,LS,run_block_power_rating,CORE,61.0,43.85,5.32,3.22,HIGH
+13203,Fred Warner,San Francisco 49ers,MIKE,zone_cover_rating,SECONDARY,86.0,66.26,6.13,3.22,HIGH
+15196,Tyler Batty,Minnesota Vikings,LEDG,impact_block_rating,SECONDARY,62.0,80.89,5.88,-3.21,LOW
+22811,Puka Nacua,Los Angeles Rams,WR,route_run_short_rating,CORE,98.0,76.65,6.65,3.21,HIGH
+20549,Jeffery Simmons,Chicago Bears,DT,block_shed_rating,CORE,93.0,77.15,4.97,3.19,HIGH
+21606,Amon-Ra St. Brown,Detroit Lions,WR,route_run_med_rating,CORE,98.0,76.71,6.67,3.19,HIGH
+20549,Jeffery Simmons,Chicago Bears,DT,finesse_moves_rating,CORE,93.0,67.76,7.93,3.18,HIGH
+20571,Maxx Crosby,Las Vegas Raiders,LEDG,stamina_rating,SECONDARY,97.0,80.74,5.12,3.18,HIGH
+13507,Charvarius Ward Sr,Indianapolis Colts,CB,accel_rating,CORE,85.0,91.84,2.16,-3.17,LOW
+21708,Nahshon Wright,NY Jets,CB,accel_rating,CORE,85.0,91.84,2.16,-3.17,LOW
+1343,Charles Woods,New England Patriots,CB,accel_rating,CORE,85.0,91.84,2.16,-3.17,LOW
+17676,Chris Jones,Kansas City Chiefs,DT,pursuit_rating,SECONDARY,92.0,78.1,4.38,3.17,HIGH
+12556,Christian McCaffrey,San Francisco 49ers,HB,bcv_rating,CORE,98.0,82.61,4.86,3.17,HIGH
+21540,Penei Sewell,Detroit Lions,LT,run_block_power_rating,CORE,99.0,75.73,7.33,3.17,HIGH
+14678,Brock Bowers,Las Vegas Raiders,TE,route_run_med_rating,CORE,82.0,61.33,6.52,3.17,HIGH
+21586,Ja'Marr Chase,Cincinnati Bengals,WR,release_rating,CORE,99.0,74.56,7.72,3.17,HIGH
+23123,Jon Gaines II,Arizona Cardinals,RG,impact_block_rating,CORE,68.0,83.56,4.92,-3.16,LOW
+13202,Jessie Bates III,Jacksonville Jaguars,FS,zone_cover_rating,CORE,94.0,73.58,6.48,3.15,HIGH
+21880,Naquan Jones,Houston Texans,DT,accel_rating,SECONDARY,55.0,75.91,6.66,-3.14,LOW
+22691,Jahmyr Gibbs,Detroit Lions,HB,juke_move_rating,CORE,97.0,82.5,4.62,3.14,HIGH
+23136,Caleb Murphy,Los Angeles Chargers,REDG,block_shed_rating,CORE,59.0,75.88,5.37,-3.14,LOW
+22694,Jaxon Smith-Njigba,Seattle Seahawks,WR,route_run_deep_rating,CORE,97.0,76.27,6.61,3.14,HIGH
+4683,Zemaiah Vaughn,Minnesota Vikings,CB,agility_rating,CORE,73.0,86.27,4.24,-3.13,LOW
+17777,Joe Thuney,Chicago Bears,LG,pass_block_power_rating,CORE,94.0,75.21,6.01,3.12,HIGH
+23134,Keaton Mitchell,Los Angeles Chargers,HB,truck_rating,CORE,48.0,77.11,9.37,-3.11,LOW
+22336,Ronnie Rivers,Los Angeles Rams,HB,truck_rating,CORE,48.0,77.11,9.37,-3.11,LOW
+20571,Maxx Crosby,Las Vegas Raiders,LEDG,tackle_rating,CORE,95.0,81.37,4.39,3.11,HIGH
+12636,Taylor Moton,Carolina Panthers,RT,injury_rating,SECONDARY,99.0,88.84,3.27,3.11,HIGH
+12530,Derek Barnett,Cleveland Browns,LEDG,accel_rating,CORE,74.0,86.45,4.02,-3.1,LOW
+22093,Trey McBride,Arizona Cardinals,TE,route_run_deep_rating,CORE,78.0,56.84,6.82,3.1,HIGH
+22811,Puka Nacua,Los Angeles Rams,WR,spec_catch_rating,CORE,99.0,82.34,5.37,3.1,HIGH
+21540,Penei Sewell,Detroit Lions,LT,run_block_rating,CORE,99.0,76.88,7.16,3.09,HIGH
+15151,Torricelli Simpkins III,Carolina Panthers,RG,agility_rating,SECONDARY,41.0,61.13,6.51,-3.09,LOW
+22093,Trey McBride,Arizona Cardinals,TE,release_rating,CORE,85.0,66.76,5.9,3.09,HIGH
+22703,Jalen Carter,Philadelphia Eagles,DT,hit_power_rating,CORE,90.0,79.96,3.26,3.08,HIGH
+10698,Cam Heyward,Pittsburgh Steelers,DT,stamina_rating,SECONDARY,94.0,78.69,4.98,3.08,HIGH
+12665,Mack Hollins,New England Patriots,WR,change_of_direction_rating,CORE,72.0,86.05,4.57,-3.08,LOW
+20961,Justin Jefferson,Minnesota Vikings,WR,cit_rating,CORE,97.0,81.34,5.08,3.08,HIGH
+13083,Orlando Brown Jr,Cincinnati Bengals,LT,accel_rating,SECONDARY,56.0,72.27,5.29,-3.07,LOW
+21764,Pat Surtain II,Denver Broncos,CB,man_cover_rating,CORE,95.0,73.83,6.91,3.06,HIGH
+17538,Jalen Ramsey,Pittsburgh Steelers,FS,man_cover_rating,CORE,88.0,69.52,6.05,3.06,HIGH
+22057,Brittain Brown,Chicago Bears,HB,accel_rating,CORE,84.0,90.97,2.27,-3.06,LOW
+22691,Jahmyr Gibbs,Detroit Lions,HB,speed_rating,CORE,98.0,89.75,2.7,3.06,HIGH
+17557,Derrick Henry,Baltimore Ravens,HB,stiff_arm_rating,CORE,98.0,75.21,7.46,3.06,HIGH
+12561,Deshaun Watson,Cleveland Browns,QB,injury_rating,SECONDARY,74.0,88.05,4.59,-3.06,LOW
+23284,Desjuan Johnson,Los Angeles Rams,REDG,agility_rating,SECONDARY,62.0,78.85,5.51,-3.06,LOW
+21905,Amen Ogbongbemiga,Detroit Lions,WILL,man_cover_rating,SECONDARY,41.0,60.56,6.4,-3.06,LOW
+21142,Zack Baun,Philadelphia Eagles,WILL,zone_cover_rating,SECONDARY,84.0,66.29,5.79,3.06,HIGH
+22694,Jaxon Smith-Njigba,Seattle Seahawks,WR,route_run_short_rating,CORE,97.0,76.65,6.65,3.06,HIGH
+21606,Amon-Ra St. Brown,Detroit Lions,WR,route_run_short_rating,CORE,97.0,76.65,6.65,3.06,HIGH
+13080,Derwin James Jr,Los Angeles Chargers,SS,strength_rating,SECONDARY,80.0,63.69,5.35,3.05,HIGH
+13091,Vita Vea,Tampa Bay Buccaneers,DT,impact_block_rating,SECONDARY,97.0,84.96,3.96,3.04,HIGH
+11673,Kelvin Beachum,Detroit Lions,LT,tough_rating,SECONDARY,71.0,85.53,4.78,-3.04,LOW
+13203,Fred Warner,San Francisco 49ers,MIKE,hit_power_rating,CORE,96.0,82.59,4.41,3.04,HIGH
+22104,Daniel Faalele,Jacksonville Jaguars,RT,agility_rating,SECONDARY,39.0,61.09,7.26,-3.04,LOW
+22694,Jaxon Smith-Njigba,Seattle Seahawks,WR,release_rating,CORE,98.0,74.56,7.72,3.04,HIGH
+21586,Ja'Marr Chase,Cincinnati Bengals,WR,route_run_med_rating,CORE,97.0,76.71,6.67,3.04,HIGH
+14624,Bucky Irving,Tampa Bay Buccaneers,HB,spin_move_rating,CORE,91.0,75.92,4.97,3.03,HIGH
+20835,Joey Slye,Tennessee Titans,K,strength_rating,SECONDARY,66.0,43.67,7.38,3.03,HIGH
+21682,Grant Stuard,Los Angeles Rams,WILL,agility_rating,SECONDARY,68.0,80.04,3.98,-3.03,LOW
+13202,Jessie Bates III,Jacksonville Jaguars,FS,pursuit_rating,CORE,93.0,77.16,5.25,3.02,HIGH
+20948,Joe Burrow,Cincinnati Bengals,QB,throw_acc_mid_rating,CORE,99.0,81.4,5.82,3.02,HIGH
+13128,Dallas Goedert,Philadelphia Eagles,TE,run_block_rating,CORE,74.0,61.15,4.26,3.02,HIGH
+22454,Jonathan Ford,Green Bay Packers,DT,speed_rating,SECONDARY,56.0,72.48,5.47,-3.01,LOW
+21821,Kayode Awosika,Los Angeles Chargers,RG,lead_block_rating,SECONDARY,62.0,81.81,6.58,-3.01,LOW
+21667,Divine Deablo,Atlanta Falcons,MIKE,press_rating,SECONDARY,72.0,48.69,7.76,3.0,HIGH

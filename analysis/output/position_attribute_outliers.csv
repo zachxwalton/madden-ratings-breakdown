@@ -1,0 +1,1082 @@
+player_id,player,team,position,attribute,value,position_mean,position_std_dev,z_score,direction
+21846,Ryan Neuzil,Baltimore Ravens,C,bcv_rating,51,17.47,8.92,3.76,High
+20372,Garrett Bradbury,Chicago Bears,C,bcv_rating,45,17.47,8.92,3.09,High
+14706,Zach Frazier,Pittsburgh Steelers,C,break_sack_rating,5,11.88,2.06,-3.35,Low
+22443,Sean Rhyan,Green Bay Packers,C,break_sack_rating,19,11.88,2.06,3.47,High
+22853,John Michael Schmitz Jr,NY Giants,C,break_sack_rating,19,11.88,2.06,3.47,High
+21846,Ryan Neuzil,Baltimore Ravens,C,break_tackle_rating,45,12.57,8.8,3.68,High
+21846,Ryan Neuzil,Baltimore Ravens,C,carry_rating,57,31.11,7.2,3.6,High
+20372,Garrett Bradbury,Chicago Bears,C,catch_rating,56,30.31,7.08,3.63,High
+21846,Ryan Neuzil,Baltimore Ravens,C,cit_rating,50,18.22,8.69,3.66,High
+17860,Ted Karras,Cincinnati Bengals,C,hit_power_rating,67,32.83,9.39,3.64,High
+21846,Ryan Neuzil,Baltimore Ravens,C,juke_move_rating,41,15.25,7.0,3.68,High
+22273,Cam Jurgens,Baltimore Ravens,C,juke_move_rating,42,15.25,7.0,3.82,High
+22875,Alex Forsyth,Denver Broncos,C,jump_rating,55,71.93,5.47,-3.09,Low
+21846,Ryan Neuzil,Baltimore Ravens,C,kick_acc_rating,52,17.76,6.88,4.98,High
+20979,Tyler Biadasz,Los Angeles Chargers,C,kick_acc_rating,43,17.76,6.88,3.67,High
+21846,Ryan Neuzil,Baltimore Ravens,C,kick_power_rating,57,19.76,7.68,4.85,High
+20979,Tyler Biadasz,Los Angeles Chargers,C,kick_power_rating,48,19.76,7.68,3.68,High
+12973,Lucas Patrick,Washington Commanders,C,kick_ret_rating,14,10.17,0.93,4.1,High
+20724,Nick Allegretti,Washington Commanders,C,kick_ret_rating,14,10.17,0.93,4.1,High
+22853,John Michael Schmitz Jr,NY Giants,C,kick_ret_rating,15,10.17,0.93,5.17,High
+17912,Jake Brendel,San Francisco 49ers,C,man_cover_rating,20,11.67,2.22,3.75,High
+21551,Creed Humphrey,Kansas City Chiefs,C,pass_block_power_rating,96,75.31,6.02,3.44,High
+22853,John Michael Schmitz Jr,NY Giants,C,play_action_rating,15,6.31,1.44,6.04,High
+12641,Dan Feeney,Tampa Bay Buccaneers,C,press_rating,15,10.14,1.0,4.87,High
+22875,Alex Forsyth,Denver Broncos,C,press_rating,15,10.14,1.0,4.87,High
+21846,Ryan Neuzil,Baltimore Ravens,C,release_rating,51,16.88,7.99,4.27,High
+20372,Garrett Bradbury,Chicago Bears,C,release_rating,41,16.88,7.99,3.02,High
+22273,Cam Jurgens,Baltimore Ravens,C,release_rating,42,16.88,7.99,3.15,High
+21846,Ryan Neuzil,Baltimore Ravens,C,route_run_deep_rating,39,7.36,5.96,5.31,High
+22273,Cam Jurgens,Baltimore Ravens,C,route_run_deep_rating,32,7.36,5.96,4.13,High
+21846,Ryan Neuzil,Baltimore Ravens,C,route_run_med_rating,44,9.12,7.27,4.79,High
+22273,Cam Jurgens,Baltimore Ravens,C,route_run_med_rating,36,9.12,7.27,3.7,High
+21337,Danny Pinter,Baltimore Ravens,C,route_run_med_rating,31,9.12,7.27,3.01,High
+21846,Ryan Neuzil,Baltimore Ravens,C,route_run_short_rating,46,15.46,7.16,4.27,High
+22273,Cam Jurgens,Baltimore Ravens,C,route_run_short_rating,39,15.46,7.16,3.29,High
+21846,Ryan Neuzil,Baltimore Ravens,C,spec_catch_rating,48,19,7.85,3.69,High
+21846,Ryan Neuzil,Baltimore Ravens,C,spin_move_rating,36,13.21,6.09,3.74,High
+22273,Cam Jurgens,Baltimore Ravens,C,spin_move_rating,38,13.21,6.09,4.07,High
+15155,Jonah Monheim,Jacksonville Jaguars,C,tackle_rating,10,33.69,7.42,-3.19,Low
+23117,Jake Andrews,Houston Texans,C,throw_acc_deep_rating,15,6.62,2.44,3.43,High
+22853,John Michael Schmitz Jr,NY Giants,C,throw_acc_deep_rating,18,6.62,2.44,4.66,High
+1149,Nick Samac,Minnesota Vikings,C,throw_acc_deep_rating,15,6.62,2.44,3.43,High
+22853,John Michael Schmitz Jr,NY Giants,C,throw_acc_mid_rating,24,6.96,3.23,5.28,High
+14747,Dylan McMahon,Los Angeles Rams,C,throw_acc_mid_rating,19,6.96,3.23,3.73,High
+23117,Jake Andrews,Houston Texans,C,throw_acc_short_rating,21,7.53,4.49,3.0,High
+22443,Sean Rhyan,Green Bay Packers,C,throw_acc_short_rating,21,7.53,4.49,3.0,High
+22853,John Michael Schmitz Jr,NY Giants,C,throw_acc_short_rating,28,7.53,4.49,4.56,High
+14747,Dylan McMahon,Los Angeles Rams,C,throw_acc_short_rating,21,7.53,4.49,3.0,High
+1149,Nick Samac,Minnesota Vikings,C,throw_acc_short_rating,21,7.53,4.49,3.0,High
+22853,John Michael Schmitz Jr,NY Giants,C,throw_on_run_rating,20,6.64,2.16,6.19,High
+22435,Luke Wattenberg,Denver Broncos,C,tough_rating,69,86.04,4.8,-3.55,Low
+13507,Charvarius Ward Sr,Indianapolis Colts,CB,accel_rating,85,91.84,2.16,-3.17,Low
+21708,Nahshon Wright,NY Jets,CB,accel_rating,85,91.84,2.16,-3.17,Low
+1343,Charles Woods,New England Patriots,CB,accel_rating,85,91.84,2.16,-3.17,Low
+4683,Zemaiah Vaughn,Minnesota Vikings,CB,agility_rating,73,86.27,4.24,-3.13,Low
+14923,Cooper DeJean,Philadelphia Eagles,CB,break_sack_rating,59,18.38,8.53,4.76,High
+22220,Cam Taylor-Britt,Indianapolis Colts,CB,break_sack_rating,48,18.38,8.53,3.47,High
+22278,Cobie Durant,Dallas Cowboys,CB,break_sack_rating,44,18.38,8.53,3.0,High
+15287,Trey Amos,Washington Commanders,CB,break_sack_rating,47,18.38,8.53,3.36,High
+22209,Alontae Taylor,Tennessee Titans,CB,break_sack_rating,46,18.38,8.53,3.24,High
+15324,Robert Longerbeam,Atlanta Falcons,CB,break_sack_rating,46,18.38,8.53,3.24,High
+23087,Rejzohn Wright,New Orleans Saints,CB,break_sack_rating,44,18.38,8.53,3.0,High
+21696,Tyson Campbell,Cleveland Browns,CB,break_tackle_rating,29,56,7.45,-3.62,Low
+14932,Quinyon Mitchell,Philadelphia Eagles,CB,carry_rating,75,60.01,4.76,3.15,High
+21696,Tyson Campbell,Cleveland Browns,CB,carry_rating,44,60.01,4.76,-3.36,Low
+13467,Tremon Smith,Houston Texans,CB,carry_rating,76,60.01,4.76,3.36,High
+15101,Travis Hunter,Jacksonville Jaguars,CB,cit_rating,83,59.33,6.33,3.74,High
+15101,Travis Hunter,Jacksonville Jaguars,CB,juke_move_rating,90,72.84,3.94,4.35,High
+22224,Marcus Jones,New England Patriots,CB,juke_move_rating,87,72.84,3.94,3.59,High
+23026,Christian Gonzalez,New England Patriots,CB,kick_acc_rating,42,17.16,5.52,4.5,High
+24432,Isaiah Rodgers,Minnesota Vikings,CB,kick_acc_rating,34,17.16,5.52,3.05,High
+22206,Roger McCreary,Detroit Lions,CB,kick_acc_rating,36,17.16,5.52,3.41,High
+23026,Christian Gonzalez,New England Patriots,CB,kick_power_rating,46,18.74,5.87,4.65,High
+24432,Isaiah Rodgers,Minnesota Vikings,CB,kick_power_rating,44,18.74,5.87,4.3,High
+22206,Roger McCreary,Detroit Lions,CB,kick_power_rating,42,18.74,5.87,3.96,High
+14923,Cooper DeJean,Philadelphia Eagles,CB,lead_block_rating,35,18.03,4.7,3.61,High
+22265,Trent McDuffie,Los Angeles Rams,CB,man_cover_rating,97,73.83,6.91,3.35,High
+13101,Denzel Ward,Cleveland Browns,CB,man_cover_rating,97,73.83,6.91,3.35,High
+21764,Pat Surtain II,Denver Broncos,CB,man_cover_rating,95,73.83,6.91,3.06,High
+1087,Tarheeb Still,Los Angeles Chargers,CB,pass_block_finesse_rating,8,31.51,6.2,-3.79,Low
+14925,Kool-Aid McKinstry,New Orleans Saints,CB,pass_block_finesse_rating,9,31.51,6.2,-3.63,Low
+14936,T.J. Tampa Jr,Baltimore Ravens,CB,pass_block_finesse_rating,10,31.51,6.2,-3.47,Low
+14986,Marcellas Dial Jr,Miami Dolphins,CB,pass_block_finesse_rating,11,31.51,6.2,-3.31,Low
+14924,Nate Wiggins,Baltimore Ravens,CB,pass_block_power_rating,11,30.33,6.39,-3.02,Low
+1087,Tarheeb Still,Los Angeles Chargers,CB,pass_block_power_rating,9,30.33,6.39,-3.34,Low
+14925,Kool-Aid McKinstry,New Orleans Saints,CB,pass_block_power_rating,10,30.33,6.39,-3.18,Low
+20599,Byron Murphy Jr,Minnesota Vikings,CB,pass_block_rating,10,31.56,5.76,-3.74,Low
+13348,Taron Johnson,Las Vegas Raiders,CB,pass_block_rating,10,31.56,5.76,-3.74,Low
+1087,Tarheeb Still,Los Angeles Chargers,CB,pass_block_rating,10,31.56,5.76,-3.74,Low
+22628,Dee Alford,Buffalo Bills,CB,pass_block_rating,13,31.56,5.76,-3.22,Low
+14966,Chau Smith-Wade,Carolina Panthers,CB,pass_block_rating,10,31.56,5.76,-3.74,Low
+14923,Cooper DeJean,Philadelphia Eagles,CB,play_action_rating,44,10.49,7.9,4.24,High
+22220,Cam Taylor-Britt,Indianapolis Colts,CB,play_action_rating,35,10.49,7.9,3.1,High
+22278,Cobie Durant,Dallas Cowboys,CB,play_action_rating,35,10.49,7.9,3.1,High
+15287,Trey Amos,Washington Commanders,CB,play_action_rating,42,10.49,7.9,3.99,High
+22209,Alontae Taylor,Tennessee Titans,CB,play_action_rating,38,10.49,7.9,3.48,High
+15324,Robert Longerbeam,Atlanta Falcons,CB,play_action_rating,41,10.49,7.9,3.86,High
+23087,Rejzohn Wright,New Orleans Saints,CB,play_action_rating,40,10.49,7.9,3.74,High
+23023,Devon Witherspoon,Seattle Seahawks,CB,pursuit_rating,86,72.85,3.83,3.43,High
+15101,Travis Hunter,Jacksonville Jaguars,CB,release_rating,79,32.88,10.08,4.57,High
+15101,Travis Hunter,Jacksonville Jaguars,CB,route_run_deep_rating,81,25.32,11.98,4.65,High
+15101,Travis Hunter,Jacksonville Jaguars,CB,route_run_med_rating,80,28.92,11.38,4.49,High
+15101,Travis Hunter,Jacksonville Jaguars,CB,route_run_short_rating,82,34.05,10.59,4.53,High
+14932,Quinyon Mitchell,Philadelphia Eagles,CB,run_block_finesse_rating,19,33.04,4.59,-3.06,Low
+21003,Amik Robertson,Washington Commanders,CB,run_block_finesse_rating,15,33.04,4.59,-3.93,Low
+1087,Tarheeb Still,Los Angeles Chargers,CB,run_block_finesse_rating,13,33.04,4.59,-4.36,Low
+14925,Kool-Aid McKinstry,New Orleans Saints,CB,run_block_finesse_rating,12,33.04,4.59,-4.58,Low
+14986,Marcellas Dial Jr,Miami Dolphins,CB,run_block_finesse_rating,15,33.04,4.59,-3.93,Low
+21003,Amik Robertson,Washington Commanders,CB,run_block_power_rating,15,31.88,5.04,-3.35,Low
+1087,Tarheeb Still,Los Angeles Chargers,CB,run_block_power_rating,14,31.88,5.04,-3.55,Low
+14925,Kool-Aid McKinstry,New Orleans Saints,CB,run_block_power_rating,14,31.88,5.04,-3.55,Low
+14986,Marcellas Dial Jr,Miami Dolphins,CB,run_block_power_rating,16,31.88,5.04,-3.15,Low
+20599,Byron Murphy Jr,Minnesota Vikings,CB,run_block_rating,18,33.49,4.41,-3.51,Low
+1087,Tarheeb Still,Los Angeles Chargers,CB,run_block_rating,15,33.49,4.41,-4.19,Low
+21351,L'Jarius Sneed,Kansas City Chiefs,CB,run_block_rating,18,33.49,4.41,-3.51,Low
+22628,Dee Alford,Buffalo Bills,CB,run_block_rating,18,33.49,4.41,-3.51,Low
+14966,Chau Smith-Wade,Carolina Panthers,CB,run_block_rating,15,33.49,4.41,-4.19,Low
+1223,Josh Wallace,Los Angeles Rams,CB,run_block_rating,15,33.49,4.41,-4.19,Low
+15101,Travis Hunter,Jacksonville Jaguars,CB,spec_catch_rating,86,65.06,5.81,3.6,High
+15101,Travis Hunter,Jacksonville Jaguars,CB,spin_move_rating,84,66.23,3.9,4.56,High
+22224,Marcus Jones,New England Patriots,CB,spin_move_rating,83,66.23,3.9,4.3,High
+21351,L'Jarius Sneed,Kansas City Chiefs,CB,spin_move_rating,80,66.23,3.9,3.53,High
+15101,Travis Hunter,Jacksonville Jaguars,CB,stamina_rating,99,88.64,3.19,3.25,High
+23062,JuJu Brents,Miami Dolphins,CB,stiff_arm_rating,70,38.69,7.87,3.98,High
+14954,Kris Abrams-Draine,Denver Broncos,CB,strength_rating,40,58.5,5.69,-3.25,Low
+14923,Cooper DeJean,Philadelphia Eagles,CB,throw_acc_deep_rating,47,10.33,7.76,4.72,High
+22220,Cam Taylor-Britt,Indianapolis Colts,CB,throw_acc_deep_rating,41,10.33,7.76,3.95,High
+22278,Cobie Durant,Dallas Cowboys,CB,throw_acc_deep_rating,34,10.33,7.76,3.05,High
+15287,Trey Amos,Washington Commanders,CB,throw_acc_deep_rating,42,10.33,7.76,4.08,High
+15324,Robert Longerbeam,Atlanta Falcons,CB,throw_acc_deep_rating,41,10.33,7.76,3.95,High
+23087,Rejzohn Wright,New Orleans Saints,CB,throw_acc_deep_rating,40,10.33,7.76,3.82,High
+14923,Cooper DeJean,Philadelphia Eagles,CB,throw_acc_mid_rating,53,11.75,8.93,4.62,High
+22220,Cam Taylor-Britt,Indianapolis Colts,CB,throw_acc_mid_rating,44,11.75,8.93,3.61,High
+22278,Cobie Durant,Dallas Cowboys,CB,throw_acc_mid_rating,39,11.75,8.93,3.05,High
+15287,Trey Amos,Washington Commanders,CB,throw_acc_mid_rating,45,11.75,8.93,3.72,High
+15324,Robert Longerbeam,Atlanta Falcons,CB,throw_acc_mid_rating,44,11.75,8.93,3.61,High
+23087,Rejzohn Wright,New Orleans Saints,CB,throw_acc_mid_rating,42,11.75,8.93,3.39,High
+14923,Cooper DeJean,Philadelphia Eagles,CB,throw_acc_short_rating,57,13.82,10.28,4.2,High
+22220,Cam Taylor-Britt,Indianapolis Colts,CB,throw_acc_short_rating,46,13.82,10.28,3.13,High
+15287,Trey Amos,Washington Commanders,CB,throw_acc_short_rating,49,13.82,10.28,3.42,High
+15324,Robert Longerbeam,Atlanta Falcons,CB,throw_acc_short_rating,48,13.82,10.28,3.33,High
+14923,Cooper DeJean,Philadelphia Eagles,CB,throw_on_run_rating,58,12.83,10.29,4.39,High
+22278,Cobie Durant,Dallas Cowboys,CB,throw_on_run_rating,45,12.83,10.29,3.13,High
+15287,Trey Amos,Washington Commanders,CB,throw_on_run_rating,50,12.83,10.29,3.61,High
+15324,Robert Longerbeam,Atlanta Falcons,CB,throw_on_run_rating,49,12.83,10.29,3.51,High
+14923,Cooper DeJean,Philadelphia Eagles,CB,throw_power_rating,55,27.27,6.65,4.17,High
+22220,Cam Taylor-Britt,Indianapolis Colts,CB,throw_power_rating,48,27.27,6.65,3.12,High
+15287,Trey Amos,Washington Commanders,CB,throw_power_rating,49,27.27,6.65,3.27,High
+15324,Robert Longerbeam,Atlanta Falcons,CB,throw_power_rating,48,27.27,6.65,3.12,High
+14923,Cooper DeJean,Philadelphia Eagles,CB,throw_under_pressure_rating,38,13.69,6.26,3.88,High
+15287,Trey Amos,Washington Commanders,CB,throw_under_pressure_rating,42,13.69,6.26,4.52,High
+15324,Robert Longerbeam,Atlanta Falcons,CB,throw_under_pressure_rating,41,13.69,6.26,4.36,High
+23087,Rejzohn Wright,New Orleans Saints,CB,throw_under_pressure_rating,33,13.69,6.26,3.08,High
+13169,Donte Jackson,Los Angeles Chargers,CB,tough_rating,67,82.9,4.83,-3.29,Low
+22280,Dallis Flowers,Chicago Bears,CB,tough_rating,68,82.9,4.83,-3.08,Low
+13507,Charvarius Ward Sr,Indianapolis Colts,CB,truck_rating,63,34.57,7.53,3.77,High
+14923,Cooper DeJean,Philadelphia Eagles,CB,truck_rating,58,34.57,7.53,3.11,High
+21790,Brandon Stephens,NY Jets,CB,truck_rating,59,34.57,7.53,3.24,High
+21880,Naquan Jones,Houston Texans,DT,accel_rating,55,75.91,6.66,-3.14,Low
+20549,Jeffery Simmons,Chicago Bears,DT,block_shed_rating,93,77.15,4.97,3.19,High
+21286,Derrick Brown,Carolina Panthers,DT,block_shed_rating,96,77.15,4.97,3.79,High
+20547,Quinnen Williams,Dallas Cowboys,DT,block_shed_rating,94,77.15,4.97,3.39,High
+21286,Derrick Brown,Carolina Panthers,DT,break_sack_rating,33,13.34,3.6,5.47,High
+22920,Zach Harrison,Atlanta Falcons,DT,break_sack_rating,26,13.34,3.6,3.52,High
+15208,JJ Pegues,Las Vegas Raiders,DT,break_sack_rating,36,13.34,3.6,6.3,High
+14869,Leonard Taylor III,New England Patriots,DT,break_sack_rating,26,13.34,3.6,3.52,High
+13091,Vita Vea,Tampa Bay Buccaneers,DT,break_tackle_rating,49,20.57,8.92,3.19,High
+13091,Vita Vea,Tampa Bay Buccaneers,DT,carry_rating,68,38.46,9.03,3.27,High
+23268,Scott Matlock,Los Angeles Chargers,DT,carry_rating,70,38.46,9.03,3.49,High
+21874,Chauncey Golston,NY Giants,DT,catch_rating,65,34.99,9.6,3.13,High
+23268,Scott Matlock,Los Angeles Chargers,DT,catch_rating,68,34.99,9.6,3.44,High
+23268,Scott Matlock,Los Angeles Chargers,DT,cit_rating,55,23.72,10.03,3.12,High
+15223,Tonka Hemingway,Las Vegas Raiders,DT,cit_rating,55,23.72,10.03,3.12,High
+15208,JJ Pegues,Las Vegas Raiders,DT,cit_rating,56,23.72,10.03,3.22,High
+20549,Jeffery Simmons,Chicago Bears,DT,finesse_moves_rating,93,67.76,7.93,3.18,High
+10698,Cam Heyward,Pittsburgh Steelers,DT,hit_power_rating,92,79.96,3.26,3.69,High
+22703,Jalen Carter,Philadelphia Eagles,DT,hit_power_rating,90,79.96,3.26,3.08,High
+13091,Vita Vea,Tampa Bay Buccaneers,DT,impact_block_rating,97,84.96,3.96,3.04,High
+22960,Dante Stills,Arizona Cardinals,DT,impact_block_rating,71,84.96,3.96,-3.52,Low
+21133,Javon Kinlaw,Washington Commanders,DT,injury_rating,75,88.56,3.32,-4.08,Low
+13091,Vita Vea,Tampa Bay Buccaneers,DT,juke_move_rating,59,26.19,9.54,3.44,High
+15243,Tyrion Ingram-Dawkins,Minnesota Vikings,DT,juke_move_rating,57,26.19,9.54,3.23,High
+22703,Jalen Carter,Philadelphia Eagles,DT,kick_acc_rating,43,17.65,5.55,4.57,High
+22703,Jalen Carter,Philadelphia Eagles,DT,kick_power_rating,51,18.71,5.83,5.54,High
+20549,Jeffery Simmons,Chicago Bears,DT,kick_ret_rating,48,13.56,7.51,4.59,High
+20552,Dexter Lawrence II,Cincinnati Bengals,DT,kick_ret_rating,40,13.56,7.51,3.52,High
+21524,Levi Onwuzurike,Detroit Lions,DT,kick_ret_rating,40,13.56,7.51,3.52,High
+22703,Jalen Carter,Philadelphia Eagles,DT,lead_block_rating,58,27.78,9.71,3.11,High
+23268,Scott Matlock,Los Angeles Chargers,DT,lead_block_rating,87,27.78,9.71,6.1,High
+14855,Braden Fiske,Los Angeles Rams,DT,man_cover_rating,39,20.39,6.13,3.04,High
+14873,Justin Eboigbe,Los Angeles Chargers,DT,man_cover_rating,41,20.39,6.13,3.36,High
+14866,Tyler Davis,Los Angeles Rams,DT,pass_block_finesse_rating,18,44.24,4.38,-5.99,Low
+14873,Justin Eboigbe,Los Angeles Chargers,DT,pass_block_finesse_rating,18,44.24,4.38,-5.99,Low
+14867,DeWayne Carter,Buffalo Bills,DT,pass_block_finesse_rating,18,44.24,4.38,-5.99,Low
+14860,McKinnley Jackson,San Francisco 49ers,DT,pass_block_finesse_rating,18,44.24,4.38,-5.99,Low
+14866,Tyler Davis,Los Angeles Rams,DT,pass_block_power_rating,25,44.37,3.96,-4.9,Low
+14873,Justin Eboigbe,Los Angeles Chargers,DT,pass_block_power_rating,25,44.37,3.96,-4.9,Low
+14867,DeWayne Carter,Buffalo Bills,DT,pass_block_power_rating,25,44.37,3.96,-4.9,Low
+14860,McKinnley Jackson,San Francisco 49ers,DT,pass_block_power_rating,25,44.37,3.96,-4.9,Low
+14869,Leonard Taylor III,New England Patriots,DT,pass_block_power_rating,28,44.37,3.96,-4.14,Low
+14866,Tyler Davis,Los Angeles Rams,DT,pass_block_rating,23,44.44,4.23,-5.07,Low
+14873,Justin Eboigbe,Los Angeles Chargers,DT,pass_block_rating,24,44.44,4.23,-4.84,Low
+14867,DeWayne Carter,Buffalo Bills,DT,pass_block_rating,23,44.44,4.23,-5.07,Low
+14860,McKinnley Jackson,San Francisco 49ers,DT,pass_block_rating,23,44.44,4.23,-5.07,Low
+23268,Scott Matlock,Los Angeles Chargers,DT,pass_block_rating,66,44.44,4.23,5.1,High
+21286,Derrick Brown,Carolina Panthers,DT,play_action_rating,25,7.59,4.11,4.24,High
+15174,Landon Jackson,Buffalo Bills,DT,play_action_rating,25,7.59,4.11,4.24,High
+15240,Joshua Farmer,New England Patriots,DT,play_action_rating,31,7.59,4.11,5.7,High
+15208,JJ Pegues,Las Vegas Raiders,DT,play_action_rating,35,7.59,4.11,6.68,High
+20549,Jeffery Simmons,Chicago Bears,DT,power_moves_rating,96,73.98,6.23,3.54,High
+10852,Aaron Donald,Los Angeles Rams,DT,power_moves_rating,94,73.98,6.23,3.22,High
+22920,Zach Harrison,Atlanta Falcons,DT,press_rating,44,17.79,6.78,3.87,High
+10197,Anterio Thompson,Atlanta Falcons,DT,press_rating,45,17.79,6.78,4.01,High
+22009,Sam Kamara,Cleveland Browns,DT,press_rating,45,17.79,6.78,4.01,High
+20549,Jeffery Simmons,Chicago Bears,DT,pursuit_rating,95,78.1,4.38,3.86,High
+17676,Chris Jones,Kansas City Chiefs,DT,pursuit_rating,92,78.1,4.38,3.17,High
+15209,Ty Robinson,Philadelphia Eagles,DT,release_rating,48,18.17,7.4,4.03,High
+15217,Vernon Broughton,New Orleans Saints,DT,release_rating,44,18.17,7.4,3.49,High
+23268,Scott Matlock,Los Angeles Chargers,DT,release_rating,48,18.17,7.4,4.03,High
+15223,Tonka Hemingway,Las Vegas Raiders,DT,release_rating,43,18.17,7.4,3.35,High
+20549,Jeffery Simmons,Chicago Bears,DT,route_run_deep_rating,30,8.53,7.1,3.03,High
+21286,Derrick Brown,Carolina Panthers,DT,route_run_deep_rating,33,8.53,7.1,3.45,High
+15209,Ty Robinson,Philadelphia Eagles,DT,route_run_deep_rating,42,8.53,7.1,4.72,High
+15243,Tyrion Ingram-Dawkins,Minnesota Vikings,DT,route_run_deep_rating,30,8.53,7.1,3.03,High
+15217,Vernon Broughton,New Orleans Saints,DT,route_run_deep_rating,38,8.53,7.1,4.15,High
+23268,Scott Matlock,Los Angeles Chargers,DT,route_run_deep_rating,39,8.53,7.1,4.29,High
+15223,Tonka Hemingway,Las Vegas Raiders,DT,route_run_deep_rating,32,8.53,7.1,3.31,High
+21286,Derrick Brown,Carolina Panthers,DT,route_run_med_rating,38,11.2,8.11,3.31,High
+15209,Ty Robinson,Philadelphia Eagles,DT,route_run_med_rating,45,11.2,8.11,4.17,High
+15217,Vernon Broughton,New Orleans Saints,DT,route_run_med_rating,42,11.2,8.11,3.8,High
+23268,Scott Matlock,Los Angeles Chargers,DT,route_run_med_rating,48,11.2,8.11,4.54,High
+15223,Tonka Hemingway,Las Vegas Raiders,DT,route_run_med_rating,37,11.2,8.11,3.18,High
+20549,Jeffery Simmons,Chicago Bears,DT,route_run_short_rating,40,16.56,7.79,3.01,High
+21286,Derrick Brown,Carolina Panthers,DT,route_run_short_rating,42,16.56,7.79,3.27,High
+15209,Ty Robinson,Philadelphia Eagles,DT,route_run_short_rating,48,16.56,7.79,4.04,High
+15243,Tyrion Ingram-Dawkins,Minnesota Vikings,DT,route_run_short_rating,40,16.56,7.79,3.01,High
+15217,Vernon Broughton,New Orleans Saints,DT,route_run_short_rating,45,16.56,7.79,3.65,High
+23268,Scott Matlock,Los Angeles Chargers,DT,route_run_short_rating,58,16.56,7.79,5.32,High
+15223,Tonka Hemingway,Las Vegas Raiders,DT,route_run_short_rating,42,16.56,7.79,3.27,High
+22703,Jalen Carter,Philadelphia Eagles,DT,run_block_finesse_rating,51,45.23,1.8,3.21,High
+1857,Lee Hunter,Carolina Panthers,DT,run_block_finesse_rating,52,45.23,1.8,3.76,High
+16292,Caleb Banks,Minnesota Vikings,DT,run_block_finesse_rating,51,45.23,1.8,3.21,High
+21339,Broderick Washington Jr,Baltimore Ravens,DT,run_block_finesse_rating,54,45.23,1.8,4.88,High
+21889,T.J. Slaton Jr,Cincinnati Bengals,DT,run_block_finesse_rating,54,45.23,1.8,4.88,High
+23268,Scott Matlock,Los Angeles Chargers,DT,run_block_finesse_rating,58,45.23,1.8,7.1,High
+14869,Leonard Taylor III,New England Patriots,DT,run_block_finesse_rating,38,45.23,1.8,-4.02,Low
+22703,Jalen Carter,Philadelphia Eagles,DT,run_block_power_rating,56,45.39,2.64,4.02,High
+21339,Broderick Washington Jr,Baltimore Ravens,DT,run_block_power_rating,56,45.39,2.64,4.02,High
+21889,T.J. Slaton Jr,Cincinnati Bengals,DT,run_block_power_rating,61,45.39,2.64,5.91,High
+23268,Scott Matlock,Los Angeles Chargers,DT,run_block_power_rating,61,45.39,2.64,5.91,High
+14869,Leonard Taylor III,New England Patriots,DT,run_block_power_rating,28,45.39,2.64,-6.58,Low
+22703,Jalen Carter,Philadelphia Eagles,DT,run_block_rating,55,45.43,2.89,3.32,High
+22933,Kobie Turner,Los Angeles Rams,DT,run_block_rating,55,45.43,2.89,3.32,High
+21339,Broderick Washington Jr,Baltimore Ravens,DT,run_block_rating,57,45.43,2.89,4.01,High
+21889,T.J. Slaton Jr,Cincinnati Bengals,DT,run_block_rating,58,45.43,2.89,4.36,High
+23268,Scott Matlock,Los Angeles Chargers,DT,run_block_rating,70,45.43,2.89,8.52,High
+14869,Leonard Taylor III,New England Patriots,DT,run_block_rating,30,45.43,2.89,-5.35,Low
+23268,Scott Matlock,Los Angeles Chargers,DT,spec_catch_rating,56,24.51,10.07,3.13,High
+22454,Jonathan Ford,Green Bay Packers,DT,speed_rating,56,72.48,5.47,-3.01,Low
+21286,Derrick Brown,Carolina Panthers,DT,spin_move_rating,50,22.74,8.31,3.28,High
+15243,Tyrion Ingram-Dawkins,Minnesota Vikings,DT,spin_move_rating,48,22.74,8.31,3.04,High
+10698,Cam Heyward,Pittsburgh Steelers,DT,stamina_rating,94,78.69,4.98,3.08,High
+22920,Zach Harrison,Atlanta Falcons,DT,stiff_arm_rating,64,34.68,9.04,3.24,High
+21286,Derrick Brown,Carolina Panthers,DT,tackle_rating,96,81.61,4.33,3.32,High
+10698,Cam Heyward,Pittsburgh Steelers,DT,tackle_rating,96,81.61,4.33,3.32,High
+20982,Nnamdi Madubuike,Baltimore Ravens,DT,tackle_rating,96,81.61,4.33,3.32,High
+21286,Derrick Brown,Carolina Panthers,DT,throw_acc_deep_rating,27,7.04,3.54,5.63,High
+14872,Darius Robinson,Arizona Cardinals,DT,throw_acc_deep_rating,27,7.04,3.54,5.63,High
+15240,Joshua Farmer,New England Patriots,DT,throw_acc_deep_rating,25,7.04,3.54,5.07,High
+15189,Elijah Roberts,Tampa Bay Buccaneers,DT,throw_acc_deep_rating,21,7.04,3.54,3.94,High
+15208,JJ Pegues,Las Vegas Raiders,DT,throw_acc_deep_rating,31,7.04,3.54,6.76,High
+21286,Derrick Brown,Carolina Panthers,DT,throw_acc_mid_rating,30,7.36,3.52,6.43,High
+14872,Darius Robinson,Arizona Cardinals,DT,throw_acc_mid_rating,19,7.36,3.52,3.31,High
+15208,JJ Pegues,Las Vegas Raiders,DT,throw_acc_mid_rating,34,7.36,3.52,7.57,High
+21286,Derrick Brown,Carolina Panthers,DT,throw_acc_short_rating,35,8.14,4.77,5.63,High
+15244,Jordan Phillips,Miami Dolphins,DT,throw_acc_short_rating,27,8.14,4.77,3.96,High
+15240,Joshua Farmer,New England Patriots,DT,throw_acc_short_rating,27,8.14,4.77,3.96,High
+15208,JJ Pegues,Las Vegas Raiders,DT,throw_acc_short_rating,38,8.14,4.77,6.26,High
+21286,Derrick Brown,Carolina Panthers,DT,throw_on_run_rating,36,7.59,4.32,6.57,High
+15239,Derrick Harmon,Pittsburgh Steelers,DT,throw_on_run_rating,21,7.59,4.32,3.1,High
+15174,Landon Jackson,Buffalo Bills,DT,throw_on_run_rating,25,7.59,4.32,4.02,High
+22920,Zach Harrison,Atlanta Falcons,DT,throw_on_run_rating,22,7.59,4.32,3.33,High
+15208,JJ Pegues,Las Vegas Raiders,DT,throw_on_run_rating,38,7.59,4.32,7.03,High
+21286,Derrick Brown,Carolina Panthers,DT,throw_power_rating,41,21.5,5.38,3.62,High
+15208,JJ Pegues,Las Vegas Raiders,DT,throw_power_rating,46,21.5,5.38,4.55,High
+21286,Derrick Brown,Carolina Panthers,DT,throw_under_pressure_rating,31,12.65,3.93,4.67,High
+15174,Landon Jackson,Buffalo Bills,DT,throw_under_pressure_rating,27,12.65,3.93,3.65,High
+15208,JJ Pegues,Las Vegas Raiders,DT,throw_under_pressure_rating,39,12.65,3.93,6.7,High
+13091,Vita Vea,Tampa Bay Buccaneers,DT,truck_rating,68,36.73,9.61,3.25,High
+14855,Braden Fiske,Los Angeles Rams,DT,zone_cover_rating,51,25.4,7.71,3.32,High
+20526,Andrew Beck,NY Jets,FB,kick_acc_rating,65,23.44,13.84,3.0,High
+12959,Patrick Ricard,NY Giants,FB,power_moves_rating,74,34.06,12.71,3.14,High
+16411,Bud Clark,Seattle Seahawks,FS,break_sack_rating,45,18.08,8.31,3.24,High
+23381,Ty Okada,Seattle Seahawks,FS,break_sack_rating,45,18.08,8.31,3.24,High
+10184,Cole Wisniewski,Philadelphia Eagles,FS,break_sack_rating,44,18.08,8.31,3.12,High
+17752,Kevin Byard III,New England Patriots,FS,carry_rating,78,61.65,4.81,3.4,High
+16386,Skyler Thomas,Chicago Bears,FS,cit_rating,25,56.12,9.34,-3.33,Low
+10242,Jacob Thomas,Minnesota Vikings,FS,cit_rating,26,56.12,9.34,-3.23,Low
+4822,Maximus Pulley,Los Angeles Rams,FS,cit_rating,26,56.12,9.34,-3.23,Low
+10232,Xavier Nwankpa,Kansas City Chiefs,FS,cit_rating,26,56.12,9.34,-3.23,Low
+22226,Kyle Hamilton,Baltimore Ravens,FS,finesse_moves_rating,68,41.51,8.56,3.1,High
+1265,Thomas Harper,Detroit Lions,FS,injury_rating,77,88.43,3.38,-3.38,Low
+22396,Dane Belton,NY Jets,FS,kick_acc_rating,37,17.55,4.7,4.14,High
+22396,Dane Belton,NY Jets,FS,kick_power_rating,42,19.25,4.67,4.87,High
+14935,Kamren Kinchens,Los Angeles Rams,FS,lead_block_rating,42,21.02,5.94,3.53,High
+17538,Jalen Ramsey,Pittsburgh Steelers,FS,man_cover_rating,88,69.52,6.05,3.06,High
+14958,Cole Bishop,Buffalo Bills,FS,pass_block_finesse_rating,14,33.7,4.04,-4.88,Low
+15000,Dadrion Taylor-Demerson,Arizona Cardinals,FS,pass_block_finesse_rating,15,33.7,4.04,-4.63,Low
+14958,Cole Bishop,Buffalo Bills,FS,pass_block_power_rating,13,33.8,4.14,-5.02,Low
+15000,Dadrion Taylor-Demerson,Arizona Cardinals,FS,pass_block_power_rating,14,33.8,4.14,-4.78,Low
+17752,Kevin Byard III,New England Patriots,FS,pass_block_rating,12,32.21,6.57,-3.08,Low
+22211,Coby Bryant,Chicago Bears,FS,pass_block_rating,10,32.21,6.57,-3.38,Low
+17713,Eric Murray,Jacksonville Jaguars,FS,pass_block_rating,10,32.21,6.57,-3.38,Low
+13710,Jonathan Owens,Indianapolis Colts,FS,pass_block_rating,12,32.21,6.57,-3.08,Low
+16411,Bud Clark,Seattle Seahawks,FS,play_action_rating,34,10.49,7.33,3.21,High
+23381,Ty Okada,Seattle Seahawks,FS,play_action_rating,41,10.49,7.33,4.16,High
+1251,Chris Roland-Wallace,Kansas City Chiefs,FS,play_action_rating,35,10.49,7.33,3.34,High
+10184,Cole Wisniewski,Philadelphia Eagles,FS,play_action_rating,36,10.49,7.33,3.48,High
+11440,Harrison Smith,Minnesota Vikings,FS,power_moves_rating,64,37.13,8.64,3.11,High
+17538,Jalen Ramsey,Pittsburgh Steelers,FS,press_rating,98,67.51,6.03,5.05,High
+22226,Kyle Hamilton,Baltimore Ravens,FS,press_rating,88,67.51,6.03,3.4,High
+13202,Jessie Bates III,Jacksonville Jaguars,FS,pursuit_rating,93,77.16,5.25,3.02,High
+1251,Chris Roland-Wallace,Kansas City Chiefs,FS,release_rating,61,29.56,10.35,3.04,High
+1251,Chris Roland-Wallace,Kansas City Chiefs,FS,route_run_deep_rating,58,22.26,10.22,3.5,High
+1251,Chris Roland-Wallace,Kansas City Chiefs,FS,route_run_med_rating,60,26.65,10.67,3.13,High
+1251,Chris Roland-Wallace,Kansas City Chiefs,FS,route_run_short_rating,62,32.52,9.79,3.01,High
+22227,Kerby Joseph,Detroit Lions,FS,run_block_finesse_rating,24,34.35,3.18,-3.25,Low
+14958,Cole Bishop,Buffalo Bills,FS,run_block_finesse_rating,18,34.35,3.18,-5.14,Low
+15000,Dadrion Taylor-Demerson,Arizona Cardinals,FS,run_block_finesse_rating,19,34.35,3.18,-4.83,Low
+21000,Isaiah Simmons,Carolina Panthers,FS,run_block_finesse_rating,45,34.35,3.18,3.35,High
+14958,Cole Bishop,Buffalo Bills,FS,run_block_power_rating,19,34.35,3.49,-4.4,Low
+20631,Andrew Wingard,Arizona Cardinals,FS,run_block_power_rating,45,34.35,3.49,3.05,High
+15000,Dadrion Taylor-Demerson,Arizona Cardinals,FS,run_block_power_rating,15,34.35,3.49,-5.54,Low
+21000,Isaiah Simmons,Carolina Panthers,FS,run_block_power_rating,45,34.35,3.49,3.05,High
+17752,Kevin Byard III,New England Patriots,FS,run_block_rating,16,33.1,5.52,-3.1,Low
+22211,Coby Bryant,Chicago Bears,FS,run_block_rating,15,33.1,5.52,-3.28,Low
+17713,Eric Murray,Jacksonville Jaguars,FS,run_block_rating,15,33.1,5.52,-3.28,Low
+21414,P.J. Locke,Dallas Cowboys,FS,run_block_rating,16,33.1,5.52,-3.1,Low
+13710,Jonathan Owens,Indianapolis Colts,FS,run_block_rating,16,33.1,5.52,-3.1,Low
+17752,Kevin Byard III,New England Patriots,FS,throw_acc_deep_rating,36,10.31,7.83,3.28,High
+16411,Bud Clark,Seattle Seahawks,FS,throw_acc_deep_rating,37,10.31,7.83,3.41,High
+23381,Ty Okada,Seattle Seahawks,FS,throw_acc_deep_rating,40,10.31,7.83,3.79,High
+10184,Cole Wisniewski,Philadelphia Eagles,FS,throw_acc_deep_rating,39,10.31,7.83,3.66,High
+16411,Bud Clark,Seattle Seahawks,FS,throw_acc_mid_rating,40,11.1,8.91,3.24,High
+23381,Ty Okada,Seattle Seahawks,FS,throw_acc_mid_rating,46,11.1,8.91,3.92,High
+10184,Cole Wisniewski,Philadelphia Eagles,FS,throw_acc_mid_rating,43,11.1,8.91,3.58,High
+23381,Ty Okada,Seattle Seahawks,FS,throw_acc_short_rating,51,12.97,10.34,3.68,High
+10184,Cole Wisniewski,Philadelphia Eagles,FS,throw_acc_short_rating,45,12.97,10.34,3.1,High
+23381,Ty Okada,Seattle Seahawks,FS,throw_on_run_rating,51,12.61,9.54,4.02,High
+23381,Ty Okada,Seattle Seahawks,FS,throw_power_rating,52,28.25,5.68,4.18,High
+16411,Bud Clark,Seattle Seahawks,FS,throw_under_pressure_rating,37,14.52,6.19,3.63,High
+10184,Cole Wisniewski,Philadelphia Eagles,FS,throw_under_pressure_rating,42,14.52,6.19,4.44,High
+22241,Isaiah Pola-Mao,Las Vegas Raiders,FS,tough_rating,66,84.83,5.24,-3.6,Low
+13202,Jessie Bates III,Jacksonville Jaguars,FS,zone_cover_rating,94,73.58,6.48,3.15,High
+22057,Brittain Brown,Chicago Bears,HB,accel_rating,84,90.97,2.27,-3.06,Low
+12556,Christian McCaffrey,San Francisco 49ers,HB,bcv_rating,98,82.61,4.86,3.17,High
+15052,LeQuint Allen Jr,Jacksonville Jaguars,HB,block_shed_rating,58,30.66,6.82,4.01,High
+14999,Sione Vaki,Detroit Lions,HB,block_shed_rating,61,30.66,6.82,4.45,High
+14807,Cam Skattebo,NY Giants,HB,break_sack_rating,57,26.91,6.62,4.54,High
+15037,RJ Harvey,Denver Broncos,HB,break_sack_rating,49,26.91,6.62,3.34,High
+14999,Sione Vaki,Detroit Lions,HB,break_sack_rating,51,26.91,6.62,3.64,High
+22338,Kenneth Walker,Kansas City Chiefs,HB,break_tackle_rating,98,80.98,5.17,3.29,High
+22089,Velus Jones Jr,Seattle Seahawks,HB,carry_rating,76,89.46,4.16,-3.24,Low
+12556,Christian McCaffrey,San Francisco 49ers,HB,catch_rating,83,69.05,3.92,3.56,High
+1838,CJ Donaldson,New Orleans Saints,HB,change_of_direction_rating,69,83.63,4.5,-3.25,Low
+22089,Velus Jones Jr,Seattle Seahawks,HB,cit_rating,78,55.39,6.83,3.31,High
+12551,Alvin Kamara,New Orleans Saints,HB,finesse_moves_rating,48,17.28,9.6,3.2,High
+12664,James Conner,Arizona Cardinals,HB,finesse_moves_rating,49,17.28,9.6,3.31,High
+14999,Sione Vaki,Detroit Lions,HB,finesse_moves_rating,52,17.28,9.6,3.62,High
+14999,Sione Vaki,Detroit Lions,HB,hit_power_rating,78,30.77,8.88,5.32,High
+14999,Sione Vaki,Detroit Lions,HB,impact_block_rating,65,40.89,6.8,3.55,High
+22691,Jahmyr Gibbs,Detroit Lions,HB,juke_move_rating,97,82.5,4.62,3.14,High
+22690,Bijan Robinson,Atlanta Falcons,HB,juke_move_rating,98,82.5,4.62,3.36,High
+14807,Cam Skattebo,NY Giants,HB,kick_acc_rating,58,19.1,7.86,4.95,High
+21571,Kenny Gainwell,Tampa Bay Buccaneers,HB,kick_acc_rating,45,19.1,7.86,3.3,High
+14626,Ray Davis,Buffalo Bills,HB,kick_acc_rating,55,19.1,7.86,4.57,High
+14807,Cam Skattebo,NY Giants,HB,kick_power_rating,66,22.09,8.09,5.43,High
+21571,Kenny Gainwell,Tampa Bay Buccaneers,HB,kick_power_rating,47,22.09,8.09,3.08,High
+14626,Ray Davis,Buffalo Bills,HB,kick_power_rating,58,22.09,8.09,4.44,High
+15052,LeQuint Allen Jr,Jacksonville Jaguars,HB,man_cover_rating,48,18.72,8.18,3.58,High
+14999,Sione Vaki,Detroit Lions,HB,man_cover_rating,57,18.72,8.18,4.68,High
+15034,Brashard Smith,Kansas City Chiefs,HB,pass_block_finesse_rating,12,32.76,6.68,-3.11,Low
+22737,Chris Rodriguez Jr,Jacksonville Jaguars,HB,pass_block_finesse_rating,54,32.76,6.68,3.18,High
+22737,Chris Rodriguez Jr,Jacksonville Jaguars,HB,pass_block_power_rating,55,35.05,6.63,3.01,High
+22089,Velus Jones Jr,Seattle Seahawks,HB,pass_block_rating,30,52.64,5.55,-4.08,Low
+14807,Cam Skattebo,NY Giants,HB,play_action_rating,51,19.5,7.31,4.31,High
+15037,RJ Harvey,Denver Broncos,HB,play_action_rating,45,19.5,7.31,3.49,High
+14999,Sione Vaki,Detroit Lions,HB,play_rec_rating,64,23.2,8.74,4.67,High
+14999,Sione Vaki,Detroit Lions,HB,power_moves_rating,43,16.22,8.16,3.28,High
+14999,Sione Vaki,Detroit Lions,HB,press_rating,59,20.75,7.46,5.13,High
+15052,LeQuint Allen Jr,Jacksonville Jaguars,HB,pursuit_rating,65,36.35,7.56,3.79,High
+14999,Sione Vaki,Detroit Lions,HB,pursuit_rating,77,36.35,7.56,5.37,High
+12556,Christian McCaffrey,San Francisco 49ers,HB,release_rating,76,53.07,7.48,3.07,High
+12551,Alvin Kamara,New Orleans Saints,HB,release_rating,78,53.07,7.48,3.33,High
+12556,Christian McCaffrey,San Francisco 49ers,HB,route_run_med_rating,78,56.6,6.44,3.32,High
+12556,Christian McCaffrey,San Francisco 49ers,HB,route_run_short_rating,82,63.17,5.84,3.22,High
+22089,Velus Jones Jr,Seattle Seahawks,HB,spec_catch_rating,77,55.39,6.99,3.09,High
+22691,Jahmyr Gibbs,Detroit Lions,HB,speed_rating,98,89.75,2.7,3.06,High
+22691,Jahmyr Gibbs,Detroit Lions,HB,spin_move_rating,93,75.92,4.97,3.43,High
+22690,Bijan Robinson,Atlanta Falcons,HB,spin_move_rating,94,75.92,4.97,3.64,High
+14624,Bucky Irving,Tampa Bay Buccaneers,HB,spin_move_rating,91,75.92,4.97,3.03,High
+17557,Derrick Henry,Baltimore Ravens,HB,stiff_arm_rating,98,75.21,7.46,3.06,High
+22336,Ronnie Rivers,Los Angeles Rams,HB,stiff_arm_rating,50,75.21,7.46,-3.38,Low
+15052,LeQuint Allen Jr,Jacksonville Jaguars,HB,tackle_rating,55,33.71,6.63,3.21,High
+14999,Sione Vaki,Detroit Lions,HB,tackle_rating,69,33.71,6.63,5.32,High
+14807,Cam Skattebo,NY Giants,HB,throw_acc_deep_rating,52,17.04,7.5,4.66,High
+15037,RJ Harvey,Denver Broncos,HB,throw_acc_deep_rating,48,17.04,7.5,4.13,High
+14807,Cam Skattebo,NY Giants,HB,throw_acc_mid_rating,55,21.76,8.14,4.08,High
+15037,RJ Harvey,Denver Broncos,HB,throw_acc_mid_rating,50,21.76,8.14,3.47,High
+14807,Cam Skattebo,NY Giants,HB,throw_acc_short_rating,58,26.26,9.02,3.52,High
+15037,RJ Harvey,Denver Broncos,HB,throw_acc_short_rating,54,26.26,9.02,3.07,High
+14807,Cam Skattebo,NY Giants,HB,throw_on_run_rating,59,22.46,9.58,3.81,High
+15037,RJ Harvey,Denver Broncos,HB,throw_on_run_rating,54,22.46,9.58,3.29,High
+14807,Cam Skattebo,NY Giants,HB,throw_power_rating,63,32.31,9.24,3.32,High
+15037,RJ Harvey,Denver Broncos,HB,throw_power_rating,68,32.31,9.24,3.86,High
+1873,Eli Heidenreich,Pittsburgh Steelers,HB,throw_power_rating,61,32.31,9.24,3.1,High
+14807,Cam Skattebo,NY Giants,HB,throw_under_pressure_rating,50,20.2,7.7,3.87,High
+23134,Keaton Mitchell,Los Angeles Chargers,HB,truck_rating,48,77.11,9.37,-3.11,Low
+22336,Ronnie Rivers,Los Angeles Rams,HB,truck_rating,48,77.11,9.37,-3.11,Low
+22089,Velus Jones Jr,Seattle Seahawks,HB,truck_rating,41,77.11,9.37,-3.85,Low
+15052,LeQuint Allen Jr,Jacksonville Jaguars,HB,zone_cover_rating,53,23.38,8.61,3.44,High
+14999,Sione Vaki,Detroit Lions,HB,zone_cover_rating,70,23.38,8.61,5.41,High
+2772,Jason Myers,Seattle Seahawks,K,agility_rating,47,61.78,4.58,-3.23,Low
+5002,Andre Szmyt,Cleveland Browns,K,break_sack_rating,25,14.75,2.43,4.22,High
+5002,Andre Szmyt,Cleveland Browns,K,carry_rating,64,33.94,8.75,3.43,High
+11814,Justin Tucker,Kansas City Chiefs,K,catch_rating,52,30.92,6.79,3.1,High
+11814,Justin Tucker,Kansas City Chiefs,K,cit_rating,27,13.11,3.78,3.68,High
+20835,Joey Slye,Tennessee Titans,K,hit_power_rating,55,18.06,8.33,4.44,High
+2200,Cairo Santos,Chicago Bears,K,play_rec_rating,29,14.72,4.14,3.44,High
+16237,Dominic Zvada,NY Giants,K,press_rating,14,10.08,0.69,5.66,High
+11814,Justin Tucker,Kansas City Chiefs,K,spec_catch_rating,68,15.78,9.3,5.61,High
+21170,Tyler Bass,Buffalo Bills,K,speed_rating,85,73.61,3.64,3.13,High
+20835,Joey Slye,Tennessee Titans,K,strength_rating,66,43.67,7.38,3.03,High
+16237,Dominic Zvada,NY Giants,K,throw_acc_short_rating,22,32.11,2.85,-3.55,Low
+2772,Jason Myers,Seattle Seahawks,K,zone_cover_rating,25,14.28,3.31,3.24,High
+12530,Derek Barnett,Cleveland Browns,LEDG,accel_rating,74,86.45,4.02,-3.1,Low
+21495,Zaven Collins,Arizona Cardinals,LEDG,break_sack_rating,45,16.34,6.69,4.28,High
+22181,Dominique Robinson,Houston Texans,LEDG,break_sack_rating,47,16.34,6.69,4.58,High
+22938,Byron Young,Los Angeles Rams,LEDG,break_tackle_rating,54,29.25,8.18,3.02,High
+15196,Tyler Batty,Minnesota Vikings,LEDG,impact_block_rating,62,80.89,5.88,-3.21,Low
+12575,Carl Lawson,Indianapolis Colts,LEDG,injury_rating,76,88.11,3.75,-3.23,Low
+10133,Wesley Bailey,Los Angeles Rams,LEDG,injury_rating,74,88.11,3.75,-3.77,Low
+12562,T.J. Watt,Pittsburgh Steelers,LEDG,kick_acc_rating,50,18.99,8.11,3.82,High
+20988,James Lynch,Chicago Bears,LEDG,kick_acc_rating,56,18.99,8.11,4.56,High
+12562,T.J. Watt,Pittsburgh Steelers,LEDG,kick_power_rating,57,21.66,9.13,3.87,High
+20988,James Lynch,Chicago Bears,LEDG,kick_power_rating,71,21.66,9.13,5.4,High
+22938,Byron Young,Los Angeles Rams,LEDG,kick_ret_rating,45,14.99,8.86,3.39,High
+22661,Sam Okuayinonu,San Francisco 49ers,LEDG,pass_block_finesse_rating,30,43.73,3.14,-4.37,Low
+22661,Sam Okuayinonu,San Francisco 49ers,LEDG,pass_block_power_rating,30,43.68,3.37,-4.07,Low
+14882,Eric Watts,Miami Dolphins,LEDG,pass_block_power_rating,30,43.68,3.37,-4.07,Low
+14882,Eric Watts,Miami Dolphins,LEDG,pass_block_rating,32,43.78,3.13,-3.76,Low
+22181,Dominique Robinson,Houston Texans,LEDG,play_action_rating,41,9.88,7.06,4.41,High
+20571,Maxx Crosby,Las Vegas Raiders,LEDG,pursuit_rating,98,82.11,4.38,3.63,High
+22145,Aidan Hutchinson,Detroit Lions,LEDG,release_rating,52,20.08,8.67,3.68,High
+22145,Aidan Hutchinson,Detroit Lions,LEDG,route_run_deep_rating,38,11.18,8.39,3.2,High
+22181,Dominique Robinson,Houston Texans,LEDG,route_run_deep_rating,37,11.18,8.39,3.08,High
+22145,Aidan Hutchinson,Detroit Lions,LEDG,route_run_med_rating,44,14.46,9.35,3.16,High
+22145,Aidan Hutchinson,Detroit Lions,LEDG,route_run_short_rating,50,19.52,9.19,3.32,High
+22661,Sam Okuayinonu,San Francisco 49ers,LEDG,run_block_finesse_rating,35,44.51,1.92,-4.96,Low
+14882,Eric Watts,Miami Dolphins,LEDG,run_block_finesse_rating,33,44.51,1.92,-6.0,Low
+22661,Sam Okuayinonu,San Francisco 49ers,LEDG,run_block_power_rating,35,44.52,1.75,-5.44,Low
+14882,Eric Watts,Miami Dolphins,LEDG,run_block_power_rating,36,44.52,1.75,-4.87,Low
+15198,Abdul Carter,NY Giants,LEDG,run_block_rating,40,44.57,1.46,-3.14,Low
+22926,Lukas Van Ness,Green Bay Packers,LEDG,run_block_rating,40,44.57,1.46,-3.14,Low
+22700,Nolan Smith Jr,Philadelphia Eagles,LEDG,run_block_rating,40,44.57,1.46,-3.14,Low
+14880,Brennan Jackson,Las Vegas Raiders,LEDG,run_block_rating,40,44.57,1.46,-3.14,Low
+22661,Sam Okuayinonu,San Francisco 49ers,LEDG,run_block_rating,40,44.57,1.46,-3.14,Low
+14882,Eric Watts,Miami Dolphins,LEDG,run_block_rating,37,44.57,1.46,-5.2,Low
+22955,Truman Jones,Tennessee Titans,LEDG,run_block_rating,40,44.57,1.46,-3.14,Low
+20988,James Lynch,Chicago Bears,LEDG,speed_rating,71,82.69,3.59,-3.26,Low
+20571,Maxx Crosby,Las Vegas Raiders,LEDG,stamina_rating,97,80.74,5.12,3.18,High
+14750,Laiatu Latu,Indianapolis Colts,LEDG,stiff_arm_rating,10,38.89,8.62,-3.35,Low
+20571,Maxx Crosby,Las Vegas Raiders,LEDG,tackle_rating,95,81.37,4.39,3.11,High
+21495,Zaven Collins,Arizona Cardinals,LEDG,throw_acc_deep_rating,31,8.72,5.95,3.74,High
+22914,Myles Murphy,Cincinnati Bengals,LEDG,throw_acc_deep_rating,27,8.72,5.95,3.07,High
+22181,Dominique Robinson,Houston Texans,LEDG,throw_acc_deep_rating,42,8.72,5.95,5.59,High
+22181,Dominique Robinson,Houston Texans,LEDG,throw_acc_mid_rating,50,10.49,8.03,4.92,High
+22914,Myles Murphy,Cincinnati Bengals,LEDG,throw_acc_short_rating,42,11.85,9.56,3.15,High
+22181,Dominique Robinson,Houston Texans,LEDG,throw_acc_short_rating,55,11.85,9.56,4.51,High
+21495,Zaven Collins,Arizona Cardinals,LEDG,throw_on_run_rating,42,10.33,8.22,3.85,High
+22181,Dominique Robinson,Houston Texans,LEDG,throw_on_run_rating,52,10.33,8.22,5.07,High
+22914,Myles Murphy,Cincinnati Bengals,LEDG,throw_power_rating,51,24.27,7.68,3.48,High
+22181,Dominique Robinson,Houston Texans,LEDG,throw_power_rating,62,24.27,7.68,4.91,High
+21495,Zaven Collins,Arizona Cardinals,LEDG,throw_under_pressure_rating,37,14.78,5.8,3.83,High
+22181,Dominique Robinson,Houston Texans,LEDG,throw_under_pressure_rating,39,14.78,5.8,4.17,High
+20532,David Edwards,New Orleans Saints,LG,bcv_rating,49,18.34,8.69,3.53,High
+22870,Atonio Mafi,Tennessee Titans,LG,block_shed_rating,55,28.33,8.21,3.25,High
+20532,David Edwards,New Orleans Saints,LG,break_sack_rating,30,13.16,5.17,3.26,High
+13208,Wyatt Teller,Houston Texans,LG,break_sack_rating,35,13.16,5.17,4.23,High
+16316,Carver Willis,San Francisco 49ers,LG,break_sack_rating,32,13.16,5.17,3.65,High
+14749,Donovan Jennings,Green Bay Packers,LG,break_sack_rating,33,13.16,5.17,3.84,High
+21100,Ben Bartch,Detroit Lions,LG,catch_rating,54,29.04,8.06,3.1,High
+22870,Atonio Mafi,Tennessee Titans,LG,hit_power_rating,69,33.69,10.18,3.47,High
+22890,T.J. Bass,Dallas Cowboys,LG,juke_move_rating,41,15,7.86,3.31,High
+15154,Hayden Conner,Arizona Cardinals,LG,jump_rating,52,71.54,6.39,-3.06,Low
+15133,Jalen Rivers,Cincinnati Bengals,LG,kick_ret_rating,24,10.31,2.05,6.66,High
+15154,Hayden Conner,Arizona Cardinals,LG,kick_ret_rating,20,10.31,2.05,4.72,High
+13081,Quenton Nelson,Seattle Seahawks,LG,lead_block_rating,94,80.27,4.08,3.36,High
+14749,Donovan Jennings,Green Bay Packers,LG,man_cover_rating,22,11.36,2.37,4.49,High
+17777,Joe Thuney,Chicago Bears,LG,pass_block_finesse_rating,94,73.43,6.17,3.34,High
+17777,Joe Thuney,Chicago Bears,LG,pass_block_power_rating,94,75.21,6.01,3.12,High
+17777,Joe Thuney,Chicago Bears,LG,pass_block_rating,94,74.59,5.75,3.37,High
+20532,David Edwards,New Orleans Saints,LG,play_action_rating,25,7.01,3.91,4.6,High
+13208,Wyatt Teller,Houston Texans,LG,play_action_rating,22,7.01,3.91,3.83,High
+16316,Carver Willis,San Francisco 49ers,LG,play_action_rating,26,7.01,3.91,4.86,High
+22870,Atonio Mafi,Tennessee Titans,LG,play_rec_rating,56,22.83,8.8,3.77,High
+22870,Atonio Mafi,Tennessee Titans,LG,power_moves_rating,66,23.71,13.16,3.21,High
+22128,Dylan Parham,NY Jets,LG,press_rating,18,10.3,1.51,5.11,High
+14705,Kingsley Suamataia,Kansas City Chiefs,LG,press_rating,15,10.3,1.51,3.12,High
+21657,Dillon Radunz,New Orleans Saints,LG,press_rating,15,10.3,1.51,3.12,High
+14749,Donovan Jennings,Green Bay Packers,LG,press_rating,16,10.3,1.51,3.78,High
+22870,Atonio Mafi,Tennessee Titans,LG,pursuit_rating,60,30.06,8.3,3.61,High
+22137,Cole Strange,Los Angeles Chargers,LG,release_rating,44,16.7,7.25,3.77,High
+22890,T.J. Bass,Dallas Cowboys,LG,release_rating,42,16.7,7.25,3.49,High
+22128,Dylan Parham,NY Jets,LG,route_run_deep_rating,29,8.07,6.27,3.34,High
+22137,Cole Strange,Los Angeles Chargers,LG,route_run_deep_rating,30,8.07,6.27,3.5,High
+22890,T.J. Bass,Dallas Cowboys,LG,route_run_deep_rating,30,8.07,6.27,3.5,High
+22137,Cole Strange,Los Angeles Chargers,LG,route_run_med_rating,34,9.83,7.87,3.07,High
+22890,T.J. Bass,Dallas Cowboys,LG,route_run_med_rating,37,9.83,7.87,3.45,High
+21100,Ben Bartch,Detroit Lions,LG,route_run_short_rating,40,16.39,7.55,3.13,High
+22890,T.J. Bass,Dallas Cowboys,LG,route_run_short_rating,42,16.39,7.55,3.39,High
+13081,Quenton Nelson,Seattle Seahawks,LG,run_block_finesse_rating,96,75.57,6.06,3.37,High
+13081,Quenton Nelson,Seattle Seahawks,LG,run_block_power_rating,98,75.74,6.4,3.48,High
+13081,Quenton Nelson,Seattle Seahawks,LG,run_block_rating,97,75.87,5.95,3.55,High
+22890,T.J. Bass,Dallas Cowboys,LG,spin_move_rating,35,13.53,6.8,3.16,High
+14749,Donovan Jennings,Green Bay Packers,LG,spin_move_rating,46,13.53,6.8,4.78,High
+22870,Atonio Mafi,Tennessee Titans,LG,tackle_rating,67,32.86,7.63,4.48,High
+20532,David Edwards,New Orleans Saints,LG,throw_acc_deep_rating,27,6.81,3.94,5.13,High
+13208,Wyatt Teller,Houston Texans,LG,throw_acc_deep_rating,19,6.81,3.94,3.1,High
+16316,Carver Willis,San Francisco 49ers,LG,throw_acc_deep_rating,28,6.81,3.94,5.38,High
+20532,David Edwards,New Orleans Saints,LG,throw_acc_mid_rating,34,7.23,5.03,5.33,High
+13208,Wyatt Teller,Houston Texans,LG,throw_acc_mid_rating,24,7.23,5.03,3.34,High
+16316,Carver Willis,San Francisco 49ers,LG,throw_acc_mid_rating,32,7.23,5.03,4.93,High
+20532,David Edwards,New Orleans Saints,LG,throw_acc_short_rating,40,7.7,5.92,5.46,High
+13208,Wyatt Teller,Houston Texans,LG,throw_acc_short_rating,27,7.7,5.92,3.26,High
+16316,Carver Willis,San Francisco 49ers,LG,throw_acc_short_rating,35,7.7,5.92,4.61,High
+20532,David Edwards,New Orleans Saints,LG,throw_on_run_rating,31,7.24,4.61,5.16,High
+13208,Wyatt Teller,Houston Texans,LG,throw_on_run_rating,26,7.24,4.61,4.07,High
+16316,Carver Willis,San Francisco 49ers,LG,throw_on_run_rating,25,7.24,4.61,3.85,High
+14705,Kingsley Suamataia,Kansas City Chiefs,LG,throw_power_rating,78,21.8,8.99,6.25,High
+20532,David Edwards,New Orleans Saints,LG,throw_under_pressure_rating,27,12,4.05,3.7,High
+13208,Wyatt Teller,Houston Texans,LG,throw_under_pressure_rating,27,12,4.05,3.7,High
+22131,Chris Paul,Washington Commanders,LG,tough_rating,72,86.46,4.26,-3.39,Low
+22128,Dylan Parham,NY Jets,LG,zone_cover_rating,25,12.57,3.3,3.76,High
+14749,Donovan Jennings,Green Bay Packers,LG,zone_cover_rating,27,12.57,3.3,4.37,High
+16153,Julian Ashby,New England Patriots,LS,break_tackle_rating,51,23.61,8.87,3.09,High
+10539,J.J. Jansen,Carolina Panthers,LS,jump_rating,42,72.55,7.98,-3.83,Low
+21400,Ross Matiscik,Jacksonville Jaguars,LS,kick_acc_rating,36,18.18,5.19,3.43,High
+2279,Andrew DePaola,Minnesota Vikings,LS,run_block_power_rating,61,43.85,5.32,3.22,High
+2279,Andrew DePaola,Minnesota Vikings,LS,run_block_rating,69,49.27,4.98,3.96,High
+17900,Casey Kreiter,Arizona Cardinals,LS,throw_power_rating,10,31.91,7.02,-3.12,Low
+13083,Orlando Brown Jr,Cincinnati Bengals,LT,accel_rating,56,72.27,5.29,-3.07,Low
+13479,Jordan Mailata,Philadelphia Eagles,LT,bcv_rating,62,18.96,10.69,4.03,High
+22851,Blake Freeland,NY Jets,LT,bcv_rating,52,18.96,10.69,3.09,High
+22851,Blake Freeland,NY Jets,LT,break_sack_rating,52,12.99,4.77,8.18,High
+22851,Blake Freeland,NY Jets,LT,break_tackle_rating,49,15.62,9.62,3.47,High
+13479,Jordan Mailata,Philadelphia Eagles,LT,carry_rating,64,33.27,9.76,3.15,High
+1732,David Quessenberry,Los Angeles Rams,LT,carry_rating,64,33.27,9.76,3.15,High
+1732,David Quessenberry,Los Angeles Rams,LT,catch_rating,62,30.35,9.74,3.25,High
+13083,Orlando Brown Jr,Cincinnati Bengals,LT,change_of_direction_rating,40,54.38,4.02,-3.58,Low
+13479,Jordan Mailata,Philadelphia Eagles,LT,cit_rating,55,21.43,10.52,3.19,High
+1732,David Quessenberry,Los Angeles Rams,LT,cit_rating,57,21.43,10.52,3.38,High
+22851,Blake Freeland,NY Jets,LT,cit_rating,53,21.43,10.52,3.0,High
+13479,Jordan Mailata,Philadelphia Eagles,LT,juke_move_rating,51,15.88,8.95,3.93,High
+22851,Blake Freeland,NY Jets,LT,juke_move_rating,44,15.88,8.95,3.14,High
+13083,Orlando Brown Jr,Cincinnati Bengals,LT,jump_rating,53,73.16,5.78,-3.49,Low
+16252,Logan Taylor,Los Angeles Chargers,LT,kick_acc_rating,36,16.04,5.8,3.44,High
+16354,Isaiah World,Los Angeles Chargers,LT,kick_power_rating,42,18.2,6.69,3.56,High
+15166,Cameron Williams,Atlanta Falcons,LT,kick_ret_rating,14,10.2,1.09,3.49,High
+22851,Blake Freeland,NY Jets,LT,kick_ret_rating,15,10.2,1.09,4.41,High
+1333,Frank Crum,Denver Broncos,LT,kick_ret_rating,15,10.2,1.09,4.41,High
+21652,James Hudson III,Tennessee Titans,LT,kick_ret_rating,14,10.2,1.09,3.49,High
+14717,Javon Foster,Cincinnati Bengals,LT,man_cover_rating,20,11.96,2.58,3.11,High
+16149,Marcus Bryant,New England Patriots,LT,man_cover_rating,27,11.96,2.58,5.83,High
+22851,Blake Freeland,NY Jets,LT,play_action_rating,42,6.7,4.24,8.32,High
+22849,Broderick Jones,Dallas Cowboys,LT,play_rec_rating,57,22.84,9.4,3.63,High
+14701,Tyler Guyton,Dallas Cowboys,LT,press_rating,13,10.12,0.73,3.93,High
+14700,Troy Fautanu,Pittsburgh Steelers,LT,press_rating,13,10.12,0.73,3.93,High
+22869,Wanya Morris,Indianapolis Colts,LT,press_rating,13,10.12,0.73,3.93,High
+14734,Nathan Thomas,Houston Texans,LT,release_rating,50,18.75,9.0,3.47,High
+22851,Blake Freeland,NY Jets,LT,release_rating,57,18.75,9.0,4.25,High
+14734,Nathan Thomas,Houston Texans,LT,route_run_deep_rating,35,9.16,7.8,3.31,High
+23141,Asim Richards,New Orleans Saints,LT,route_run_deep_rating,35,9.16,7.8,3.31,High
+22851,Blake Freeland,NY Jets,LT,route_run_deep_rating,45,9.16,7.8,4.59,High
+14734,Nathan Thomas,Houston Texans,LT,route_run_med_rating,40,11.51,9.26,3.08,High
+23141,Asim Richards,New Orleans Saints,LT,route_run_med_rating,40,11.51,9.26,3.08,High
+22851,Blake Freeland,NY Jets,LT,route_run_med_rating,48,11.51,9.26,3.94,High
+22851,Blake Freeland,NY Jets,LT,route_run_short_rating,51,18.94,8.33,3.85,High
+21540,Penei Sewell,Detroit Lions,LT,run_block_power_rating,99,75.73,7.33,3.17,High
+21540,Penei Sewell,Detroit Lions,LT,run_block_rating,99,76.88,7.16,3.09,High
+14734,Nathan Thomas,Houston Texans,LT,spec_catch_rating,59,22.69,11.01,3.3,High
+13479,Jordan Mailata,Philadelphia Eagles,LT,spin_move_rating,37,14.02,7.23,3.18,High
+14734,Nathan Thomas,Houston Texans,LT,spin_move_rating,39,14.02,7.23,3.45,High
+22851,Blake Freeland,NY Jets,LT,spin_move_rating,40,14.02,7.23,3.59,High
+22851,Blake Freeland,NY Jets,LT,throw_acc_deep_rating,39,6.78,3.96,8.15,High
+22851,Blake Freeland,NY Jets,LT,throw_acc_mid_rating,46,7.17,4.89,7.95,High
+22851,Blake Freeland,NY Jets,LT,throw_acc_short_rating,48,7.62,5.55,7.27,High
+22851,Blake Freeland,NY Jets,LT,throw_on_run_rating,43,6.73,4.33,8.38,High
+22851,Blake Freeland,NY Jets,LT,throw_power_rating,54,19.59,7.09,4.85,High
+22851,Blake Freeland,NY Jets,LT,throw_under_pressure_rating,35,11.59,3.74,6.26,High
+11673,Kelvin Beachum,Detroit Lions,LT,tough_rating,71,85.53,4.78,-3.04,Low
+13479,Jordan Mailata,Philadelphia Eagles,LT,truck_rating,74,29.19,9.22,4.86,High
+11673,Kelvin Beachum,Detroit Lions,LT,zone_cover_rating,25,13.36,2.96,3.93,High
+14717,Javon Foster,Cincinnati Bengals,LT,zone_cover_rating,26,13.36,2.96,4.27,High
+1806,Jacob Rodriguez,Miami Dolphins,MIKE,break_sack_rating,56,18.92,9.65,3.84,High
+15031,Trevin Wallace,NY Jets,MIKE,break_sack_rating,51,18.92,9.65,3.33,High
+23003,SirVocea Dennis,Tampa Bay Buccaneers,MIKE,break_sack_rating,53,18.92,9.65,3.53,High
+22458,Leo Chenal,Washington Commanders,MIKE,break_tackle_rating,67,35.72,9.97,3.14,High
+15255,Jalen McLeod,Jacksonville Jaguars,MIKE,catch_rating,34,62.34,7.94,-3.57,Low
+11567,Bobby Wagner,Detroit Lions,MIKE,cit_rating,15,46.67,10.48,-3.02,Low
+2560,Denzel Perryman,Los Angeles Chargers,MIKE,cit_rating,15,46.67,10.48,-3.02,Low
+1317,Joe Andreessen,Buffalo Bills,MIKE,cit_rating,15,46.67,10.48,-3.02,Low
+13203,Fred Warner,San Francisco 49ers,MIKE,hit_power_rating,96,82.59,4.41,3.04,High
+20693,Blake Cashman,Minnesota Vikings,MIKE,injury_rating,74,88.59,3.51,-4.16,Low
+21145,Malik Harrison,NY Giants,MIKE,kick_acc_rating,46,18.09,5.7,4.9,High
+15259,Karene Reid,Denver Broncos,MIKE,kick_acc_rating,43,18.09,5.7,4.37,High
+21145,Malik Harrison,NY Giants,MIKE,kick_power_rating,55,19.67,6.5,5.44,High
+15259,Karene Reid,Denver Broncos,MIKE,kick_power_rating,47,19.67,6.5,4.21,High
+21667,Divine Deablo,Atlanta Falcons,MIKE,kick_ret_rating,54,15.95,11.23,3.39,High
+15031,Trevin Wallace,NY Jets,MIKE,kick_ret_rating,50,15.95,11.23,3.03,High
+16204,West Weeks,Indianapolis Colts,MIKE,lead_block_rating,56,25.64,7.43,4.08,High
+14909,Cedric Gray,Tennessee Titans,MIKE,pass_block_finesse_rating,23,42.8,4.85,-4.09,Low
+14922,Tatum Bethune,Tennessee Titans,MIKE,pass_block_finesse_rating,25,42.8,4.85,-3.67,Low
+14909,Cedric Gray,Tennessee Titans,MIKE,pass_block_power_rating,24,42.87,4.79,-3.94,Low
+14922,Tatum Bethune,Tennessee Titans,MIKE,pass_block_power_rating,25,42.87,4.79,-3.73,Low
+1806,Jacob Rodriguez,Miami Dolphins,MIKE,pass_block_rating,69,44.78,6.71,3.61,High
+1839,Josiah Trotter,Tampa Bay Buccaneers,MIKE,pass_block_rating,68,44.78,6.71,3.46,High
+1806,Jacob Rodriguez,Miami Dolphins,MIKE,play_action_rating,41,10.02,8.36,3.71,High
+15031,Trevin Wallace,NY Jets,MIKE,play_action_rating,37,10.02,8.36,3.23,High
+23003,SirVocea Dennis,Tampa Bay Buccaneers,MIKE,play_action_rating,45,10.02,8.36,4.19,High
+21667,Divine Deablo,Atlanta Falcons,MIKE,press_rating,72,48.69,7.76,3.0,High
+21667,Divine Deablo,Atlanta Falcons,MIKE,release_rating,56,21.62,8.89,3.87,High
+21667,Divine Deablo,Atlanta Falcons,MIKE,route_run_deep_rating,45,14.13,9.76,3.16,High
+20999,Patrick Queen,Pittsburgh Steelers,MIKE,route_run_short_rating,55,23.19,9.86,3.23,High
+14909,Cedric Gray,Tennessee Titans,MIKE,run_block_finesse_rating,27,44.34,4.15,-4.17,Low
+14909,Cedric Gray,Tennessee Titans,MIKE,run_block_power_rating,23,45.26,6.56,-3.39,Low
+1806,Jacob Rodriguez,Miami Dolphins,MIKE,run_block_power_rating,66,45.26,6.56,3.16,High
+1839,Josiah Trotter,Tampa Bay Buccaneers,MIKE,run_block_power_rating,69,45.26,6.56,3.62,High
+14909,Cedric Gray,Tennessee Titans,MIKE,run_block_rating,28,44.03,3.03,-5.3,Low
+1806,Jacob Rodriguez,Miami Dolphins,MIKE,throw_acc_deep_rating,42,10.27,8.9,3.56,High
+15031,Trevin Wallace,NY Jets,MIKE,throw_acc_deep_rating,42,10.27,8.9,3.56,High
+23003,SirVocea Dennis,Tampa Bay Buccaneers,MIKE,throw_acc_deep_rating,42,10.27,8.9,3.56,High
+1806,Jacob Rodriguez,Miami Dolphins,MIKE,throw_acc_mid_rating,44,11.27,10.12,3.24,High
+15031,Trevin Wallace,NY Jets,MIKE,throw_acc_mid_rating,44,11.27,10.12,3.24,High
+23003,SirVocea Dennis,Tampa Bay Buccaneers,MIKE,throw_acc_mid_rating,44,11.27,10.12,3.24,High
+20582,Mack Wilson Sr,Arizona Cardinals,MIKE,throw_acc_short_rating,48,12.57,11.77,3.01,High
+1806,Jacob Rodriguez,Miami Dolphins,MIKE,throw_on_run_rating,48,12.05,11.6,3.1,High
+23003,SirVocea Dennis,Tampa Bay Buccaneers,MIKE,throw_on_run_rating,53,12.05,11.6,3.53,High
+1806,Jacob Rodriguez,Miami Dolphins,MIKE,throw_power_rating,74,26.23,9.51,5.02,High
+1806,Jacob Rodriguez,Miami Dolphins,MIKE,throw_under_pressure_rating,46,14.44,7.34,4.3,High
+21985,Caleb Johnson,Houston Texans,MIKE,tough_rating,67,86.67,4.56,-4.31,Low
+15031,Trevin Wallace,NY Jets,MIKE,truck_rating,67,43.02,7.38,3.25,High
+13203,Fred Warner,San Francisco 49ers,MIKE,zone_cover_rating,86,66.26,6.13,3.22,High
+15007,Austin McNamara,NY Jets,P,bcv_rating,53,21.06,10.01,3.19,High
+11594,Bryan Anger,Dallas Cowboys,P,catch_rating,65,33.29,9.48,3.35,High
+20821,A.J. Cole,Las Vegas Raiders,P,cit_rating,37,15.71,6.99,3.05,High
+11594,Bryan Anger,Dallas Cowboys,P,cit_rating,43,15.71,6.99,3.91,High
+11594,Bryan Anger,Dallas Cowboys,P,finesse_moves_rating,14,10.2,0.72,5.28,High
+13391,Michael Dickson,Seattle Seahawks,P,jump_rating,31,65.94,10.73,-3.26,Low
+15007,Austin McNamara,NY Jets,P,kick_ret_rating,50,11.14,6.76,5.75,High
+11594,Bryan Anger,Dallas Cowboys,P,power_moves_rating,12,10.14,0.43,4.32,High
+15007,Austin McNamara,NY Jets,P,press_rating,22,10.57,2.21,5.16,High
+17818,Riley Dixon,Tampa Bay Buccaneers,P,pursuit_rating,62,31.17,8.01,3.85,High
+20821,A.J. Cole,Las Vegas Raiders,P,release_rating,22,14.23,2.1,3.7,High
+20821,A.J. Cole,Las Vegas Raiders,P,route_run_deep_rating,24,12.71,3.2,3.53,High
+20821,A.J. Cole,Las Vegas Raiders,P,route_run_med_rating,31,13.34,3.82,4.62,High
+20821,A.J. Cole,Las Vegas Raiders,P,route_run_short_rating,38,13.97,4.86,4.94,High
+20821,A.J. Cole,Las Vegas Raiders,P,spec_catch_rating,41,17.97,7.47,3.08,High
+15007,Austin McNamara,NY Jets,P,spin_move_rating,48,16.31,8.92,3.55,High
+15007,Austin McNamara,NY Jets,P,stiff_arm_rating,41,15.74,8.07,3.13,High
+20481,Mitch Wishnowsky,New England Patriots,P,tackle_rating,52,30.94,6.63,3.18,High
+15007,Austin McNamara,NY Jets,P,throw_acc_deep_rating,51,24.34,8.87,3.0,High
+15007,Austin McNamara,NY Jets,P,throw_on_run_rating,40,22.91,4.85,3.53,High
+2335,Tress Way,Washington Commanders,P,throw_under_pressure_rating,34,18.2,4.78,3.31,High
+20480,Jake Bailey,Atlanta Falcons,P,tough_rating,43,73.06,9.19,-3.27,Low
+14609,Bo Nix,Denver Broncos,QB,cit_rating,59,24.04,11.38,3.07,High
+21555,Trey Lance,Los Angeles Chargers,QB,hit_power_rating,50,21.95,8.38,3.35,High
+12561,Deshaun Watson,Cleveland Browns,QB,injury_rating,74,88.05,4.59,-3.06,Low
+1805,Behren Morton,New England Patriots,QB,kick_acc_rating,74,23.92,9.87,5.07,High
+1805,Behren Morton,New England Patriots,QB,kick_power_rating,79,26.9,11.75,4.44,High
+21560,Justin Fields,Kansas City Chiefs,QB,kick_ret_rating,62,17.7,10.1,4.38,High
+1876,Haynes King,Carolina Panthers,QB,man_cover_rating,36,15.62,6.63,3.07,High
+14799,Quinn Ewers,Jacksonville Jaguars,QB,man_cover_rating,38,15.62,6.63,3.37,High
+16248,Taylen Green,Cleveland Browns,QB,pass_block_finesse_rating,46,18.17,7.2,3.87,High
+16248,Taylen Green,Cleveland Browns,QB,pass_block_power_rating,45,18.32,7.56,3.53,High
+16265,Cade Klubnik,NY Jets,QB,pass_block_rating,44,18.67,7.61,3.33,High
+1876,Haynes King,Carolina Panthers,QB,pass_block_rating,52,18.67,7.61,4.38,High
+16248,Taylen Green,Cleveland Browns,QB,pass_block_rating,47,18.67,7.61,3.72,High
+16211,Drew Allar,Pittsburgh Steelers,QB,play_rec_rating,68,22.03,10.55,4.36,High
+16248,Taylen Green,Cleveland Browns,QB,play_rec_rating,66,22.03,10.55,4.17,High
+14778,Cam Ward,Tennessee Titans,QB,press_rating,33,13.09,5.66,3.52,High
+14770,Shedeur Sanders,Cleveland Browns,QB,press_rating,32,13.09,5.66,3.34,High
+14795,Riley Leonard,Indianapolis Colts,QB,press_rating,32,13.09,5.66,3.34,High
+21555,Trey Lance,Los Angeles Chargers,QB,press_rating,32,13.09,5.66,3.34,High
+21555,Trey Lance,Los Angeles Chargers,QB,pursuit_rating,54,30.71,7.34,3.17,High
+16248,Taylen Green,Cleveland Browns,QB,release_rating,49,19.93,6.88,4.22,High
+28334,Josh Johnson,Arizona Cardinals,QB,release_rating,43,19.93,6.88,3.35,High
+16248,Taylen Green,Cleveland Browns,QB,route_run_deep_rating,55,15.75,6.66,5.89,High
+16248,Taylen Green,Cleveland Browns,QB,route_run_med_rating,57,18.11,6.48,6.0,High
+16248,Taylen Green,Cleveland Browns,QB,route_run_short_rating,60,23.07,8.98,4.11,High
+16248,Taylen Green,Cleveland Browns,QB,run_block_finesse_rating,40,17.06,7.44,3.08,High
+1876,Haynes King,Carolina Panthers,QB,run_block_rating,49,21.78,7.19,3.79,High
+21555,Trey Lance,Los Angeles Chargers,QB,tackle_rating,52,27.82,7.74,3.12,High
+20948,Joe Burrow,Cincinnati Bengals,QB,throw_acc_mid_rating,99,81.4,5.82,3.02,High
+28334,Josh Johnson,Arizona Cardinals,QB,tough_rating,70,89.36,5.18,-3.74,Low
+14788,Tyler Shough,New Orleans Saints,QB,zone_cover_rating,47,19.39,8.21,3.36,High
+16143,Dillon Gabriel,Cleveland Browns,QB,zone_cover_rating,48,19.39,8.21,3.49,High
+23284,Desjuan Johnson,Los Angeles Rams,REDG,agility_rating,62,78.85,5.51,-3.06,Low
+21476,Micah Parsons,Green Bay Packers,REDG,bcv_rating,71,39.36,10.48,3.02,High
+12520,Myles Garrett,Los Angeles Rams,REDG,block_shed_rating,96,75.88,5.37,3.75,High
+23136,Caleb Murphy,Los Angeles Chargers,REDG,block_shed_rating,59,75.88,5.37,-3.14,Low
+22142,Nik Bonitto,Denver Broncos,REDG,break_sack_rating,41,15.18,4.86,5.31,High
+15184,Collin Oliver,Green Bay Packers,REDG,break_sack_rating,30,15.18,4.86,3.05,High
+21685,Malik Herring,Miami Dolphins,REDG,change_of_direction_rating,53,69.28,4.87,-3.35,Low
+16336,Akheem Mesidor,Los Angeles Chargers,REDG,injury_rating,78,88.72,3.28,-3.27,Low
+21476,Micah Parsons,Green Bay Packers,REDG,juke_move_rating,71,40.57,9.88,3.08,High
+21476,Micah Parsons,Green Bay Packers,REDG,kick_ret_rating,60,16.77,10.25,4.22,High
+15199,Mykel Williams,San Francisco 49ers,REDG,lead_block_rating,52,23.41,8.69,3.29,High
+22952,Yaya Diaby,Tampa Bay Buccaneers,REDG,pass_block_finesse_rating,35,44.2,2.92,-3.15,Low
+22982,Nick Herbig,Pittsburgh Steelers,REDG,pass_block_finesse_rating,35,44.2,2.92,-3.15,Low
+22916,Felix Anudike-Uzomah,Kansas City Chiefs,REDG,pass_block_finesse_rating,35,44.2,2.92,-3.15,Low
+4737,BJ Green II,Jacksonville Jaguars,REDG,pass_block_finesse_rating,30,44.2,2.92,-4.86,Low
+23136,Caleb Murphy,Los Angeles Chargers,REDG,pass_block_finesse_rating,35,44.2,2.92,-3.15,Low
+22952,Yaya Diaby,Tampa Bay Buccaneers,REDG,pass_block_power_rating,35,44.24,2.99,-3.09,Low
+22982,Nick Herbig,Pittsburgh Steelers,REDG,pass_block_power_rating,35,44.24,2.99,-3.09,Low
+22916,Felix Anudike-Uzomah,Kansas City Chiefs,REDG,pass_block_power_rating,35,44.24,2.99,-3.09,Low
+4737,BJ Green II,Jacksonville Jaguars,REDG,pass_block_power_rating,30,44.24,2.99,-4.76,Low
+23136,Caleb Murphy,Los Angeles Chargers,REDG,pass_block_power_rating,35,44.24,2.99,-3.09,Low
+22952,Yaya Diaby,Tampa Bay Buccaneers,REDG,pass_block_rating,35,44.27,2.72,-3.41,Low
+22982,Nick Herbig,Pittsburgh Steelers,REDG,pass_block_rating,35,44.27,2.72,-3.41,Low
+22916,Felix Anudike-Uzomah,Kansas City Chiefs,REDG,pass_block_rating,35,44.27,2.72,-3.41,Low
+4737,BJ Green II,Jacksonville Jaguars,REDG,pass_block_rating,35,44.27,2.72,-3.41,Low
+23136,Caleb Murphy,Los Angeles Chargers,REDG,pass_block_rating,35,44.27,2.72,-3.41,Low
+22142,Nik Bonitto,Denver Broncos,REDG,play_action_rating,26,8.57,4.88,3.57,High
+15199,Mykel Williams,San Francisco 49ers,REDG,play_action_rating,25,8.57,4.88,3.37,High
+16279,Wesley Williams,Jacksonville Jaguars,REDG,play_action_rating,25,8.57,4.88,3.37,High
+12520,Myles Garrett,Los Angeles Rams,REDG,power_moves_rating,99,73.53,6.82,3.73,High
+12520,Myles Garrett,Los Angeles Rams,REDG,pursuit_rating,97,81.66,4.5,3.41,High
+22937,Keion White,San Francisco 49ers,REDG,release_rating,51,20.95,9.16,3.28,High
+22937,Keion White,San Francisco 49ers,REDG,route_run_deep_rating,41,11.4,9.49,3.12,High
+16360,George Gumbs Jr,Indianapolis Colts,REDG,route_run_deep_rating,45,11.4,9.49,3.54,High
+22937,Keion White,San Francisco 49ers,REDG,route_run_med_rating,49,14.44,10.44,3.31,High
+16360,George Gumbs Jr,Indianapolis Colts,REDG,route_run_med_rating,48,14.44,10.44,3.22,High
+22937,Keion White,San Francisco 49ers,REDG,route_run_short_rating,53,20.02,10.19,3.24,High
+16360,George Gumbs Jr,Indianapolis Colts,REDG,route_run_short_rating,53,20.02,10.19,3.24,High
+22937,Keion White,San Francisco 49ers,REDG,run_block_finesse_rating,50,44.7,1.72,3.07,High
+4737,BJ Green II,Jacksonville Jaguars,REDG,run_block_finesse_rating,35,44.7,1.72,-5.63,Low
+15199,Mykel Williams,San Francisco 49ers,REDG,run_block_power_rating,52,44.75,1.85,3.93,High
+4737,BJ Green II,Jacksonville Jaguars,REDG,run_block_power_rating,35,44.75,1.85,-5.28,Low
+15199,Mykel Williams,San Francisco 49ers,REDG,run_block_rating,50,44.66,1.77,3.02,High
+22937,Keion White,San Francisco 49ers,REDG,run_block_rating,50,44.66,1.77,3.02,High
+16223,Ethan Burke,Baltimore Ravens,REDG,run_block_rating,36,44.66,1.77,-4.9,Low
+22962,Tyler Lacy,Detroit Lions,REDG,speed_rating,69,82.65,4.18,-3.27,Low
+12520,Myles Garrett,Los Angeles Rams,REDG,strength_rating,96,79.65,5.03,3.25,High
+12520,Myles Garrett,Los Angeles Rams,REDG,throw_acc_deep_rating,27,7.65,3.99,4.85,High
+22142,Nik Bonitto,Denver Broncos,REDG,throw_acc_deep_rating,25,7.65,3.99,4.35,High
+12520,Myles Garrett,Los Angeles Rams,REDG,throw_acc_mid_rating,30,9,5.6,3.75,High
+22142,Nik Bonitto,Denver Broncos,REDG,throw_acc_mid_rating,30,9,5.6,3.75,High
+12520,Myles Garrett,Los Angeles Rams,REDG,throw_acc_short_rating,31,9.84,6.47,3.27,High
+22142,Nik Bonitto,Denver Broncos,REDG,throw_acc_short_rating,32,9.84,6.47,3.42,High
+22142,Nik Bonitto,Denver Broncos,REDG,throw_on_run_rating,35,9.22,5.83,4.42,High
+12520,Myles Garrett,Los Angeles Rams,REDG,throw_power_rating,55,22.85,6.58,4.89,High
+22142,Nik Bonitto,Denver Broncos,REDG,throw_under_pressure_rating,28,13.9,4.27,3.3,High
+16253,Cashius Howell,Cincinnati Bengals,REDG,throw_under_pressure_rating,28,13.9,4.27,3.3,High
+12387,Kyle Van Noy,Minnesota Vikings,REDG,tough_rating,65,85.1,5.0,-4.02,Low
+15151,Torricelli Simpkins III,Carolina Panthers,RG,agility_rating,41,61.13,6.51,-3.09,Low
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,bcv_rating,44,16.56,7.35,3.73,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,break_sack_rating,53,12.77,5.48,7.34,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,break_tackle_rating,39,13.06,8.48,3.06,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,carry_rating,55,29.9,7.72,3.25,High
+21533,Sam Cosmi,Washington Commanders,RG,catch_rating,54,28.13,7.64,3.39,High
+21533,Sam Cosmi,Washington Commanders,RG,cit_rating,55,19.44,9.56,3.72,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,cit_rating,49,19.44,9.56,3.09,High
+23123,Jon Gaines II,Arizona Cardinals,RG,impact_block_rating,68,83.56,4.92,-3.16,Low
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,juke_move_rating,41,14.29,7.08,3.77,High
+15126,Tate Ratledge,Detroit Lions,RG,kick_acc_rating,56,17.24,7.7,5.03,High
+15126,Tate Ratledge,Detroit Lions,RG,kick_power_rating,59,18.5,7.89,5.14,High
+22643,Josh Sills,NY Giants,RG,kick_power_rating,43,18.5,7.89,3.11,High
+14713,Dominick Puni,San Francisco 49ers,RG,kick_ret_rating,5,9.82,1.27,-3.78,Low
+21537,Teven Jenkins,Cleveland Browns,RG,kick_ret_rating,15,9.82,1.27,4.06,High
+14716,Isaiah Adams,Arizona Cardinals,RG,kick_ret_rating,5,9.82,1.27,-3.78,Low
+23358,Alex Palczewski,Denver Broncos,RG,kick_ret_rating,5,9.82,1.27,-3.78,Low
+21821,Kayode Awosika,Los Angeles Chargers,RG,lead_block_rating,62,81.81,6.58,-3.01,Low
+16289,Austin Barber,Cleveland Browns,RG,man_cover_rating,25,12.19,3.08,4.16,High
+15132,Miles Frazier,Detroit Lions,RG,man_cover_rating,22,12.19,3.08,3.19,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,play_action_rating,35,6.94,4.28,6.56,High
+14716,Isaiah Adams,Arizona Cardinals,RG,play_action_rating,21,6.94,4.28,3.29,High
+16289,Austin Barber,Cleveland Browns,RG,press_rating,20,10.19,1.69,5.81,High
+21533,Sam Cosmi,Washington Commanders,RG,release_rating,39,15.76,6.78,3.43,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,release_rating,49,15.76,6.78,4.91,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,route_run_deep_rating,33,7.5,5.46,4.67,High
+15132,Miles Frazier,Detroit Lions,RG,route_run_deep_rating,26,7.5,5.46,3.39,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,route_run_med_rating,37,8.98,6.9,4.06,High
+15132,Miles Frazier,Detroit Lions,RG,route_run_med_rating,30,8.98,6.9,3.04,High
+21533,Sam Cosmi,Washington Commanders,RG,route_run_short_rating,38,16.35,7.19,3.01,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,route_run_short_rating,42,16.35,7.19,3.57,High
+21533,Sam Cosmi,Washington Commanders,RG,spec_catch_rating,50,20.95,9.07,3.2,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,spin_move_rating,35,13.02,5.64,3.9,High
+15129,Wyatt Milum,Jacksonville Jaguars,RG,spin_move_rating,30,13.02,5.64,3.01,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,stiff_arm_rating,47,19.77,9.02,3.02,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,throw_acc_deep_rating,41,7,5.02,6.77,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,throw_acc_mid_rating,43,7.37,5.61,6.36,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,throw_acc_short_rating,45,7.9,6.44,5.76,High
+14716,Isaiah Adams,Arizona Cardinals,RG,throw_acc_short_rating,31,7.9,6.44,3.59,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,throw_on_run_rating,43,6.92,4.88,7.39,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,throw_power_rating,46,19.19,6.1,4.39,High
+22858,Cody Mauch,Tampa Bay Buccaneers,RG,throw_under_pressure_rating,41,11.42,4.82,6.13,High
+1814,Garrett DiGiorgio,Jacksonville Jaguars,RG,zone_cover_rating,32,13.61,4.53,4.06,High
+22104,Daniel Faalele,Jacksonville Jaguars,RT,agility_rating,39,61.09,7.26,-3.04,Low
+1119,Tylan Grable,Buffalo Bills,RT,bcv_rating,52,20,10.5,3.05,High
+14694,Joe Alt,Los Angeles Chargers,RT,break_sack_rating,49,14.11,7.37,4.73,High
+1119,Tylan Grable,Buffalo Bills,RT,break_sack_rating,49,14.11,7.37,4.73,High
+14694,Joe Alt,Los Angeles Chargers,RT,cit_rating,54,20.17,9.49,3.57,High
+21649,Spencer Brown,Buffalo Bills,RT,cit_rating,49,20.17,9.49,3.04,High
+1119,Tylan Grable,Buffalo Bills,RT,cit_rating,49,20.17,9.49,3.04,High
+12636,Taylor Moton,Carolina Panthers,RT,injury_rating,99,88.84,3.27,3.11,High
+1119,Tylan Grable,Buffalo Bills,RT,juke_move_rating,46,15.72,9.32,3.25,High
+20366,Chuma Edoga,Baltimore Ravens,RT,kick_power_rating,40,17.45,6.63,3.4,High
+15127,Anthony Belton,Green Bay Packers,RT,kick_ret_rating,23,10.72,3.26,3.77,High
+16150,Mason Richman,Seattle Seahawks,RT,kick_ret_rating,31,10.72,3.26,6.22,High
+20965,Austin Jackson,Miami Dolphins,RT,man_cover_rating,22,11.72,2.21,4.66,High
+14694,Joe Alt,Los Angeles Chargers,RT,play_action_rating,31,7.17,5.4,4.41,High
+20397,Tytus Howard,Cleveland Browns,RT,play_action_rating,27,7.17,5.4,3.67,High
+1119,Tylan Grable,Buffalo Bills,RT,play_action_rating,35,7.17,5.4,5.16,High
+15163,Josh Conerly Jr,Washington Commanders,RT,press_rating,24,10.61,2.21,6.06,High
+20965,Austin Jackson,Miami Dolphins,RT,press_rating,18,10.61,2.21,3.35,High
+14694,Joe Alt,Los Angeles Chargers,RT,release_rating,47,17.73,9.11,3.21,High
+20732,Justin Skule,Tampa Bay Buccaneers,RT,release_rating,47,17.73,9.11,3.21,High
+1119,Tylan Grable,Buffalo Bills,RT,release_rating,51,17.73,9.11,3.65,High
+22112,Luke Goedeke,Tampa Bay Buccaneers,RT,route_run_deep_rating,33,8.36,6.42,3.84,High
+22112,Luke Goedeke,Tampa Bay Buccaneers,RT,route_run_med_rating,39,10.59,8.32,3.42,High
+22112,Luke Goedeke,Tampa Bay Buccaneers,RT,route_run_short_rating,44,18.69,8.08,3.13,High
+1119,Tylan Grable,Buffalo Bills,RT,route_run_short_rating,43,18.69,8.08,3.01,High
+14694,Joe Alt,Los Angeles Chargers,RT,spec_catch_rating,56,21.33,10.45,3.32,High
+1119,Tylan Grable,Buffalo Bills,RT,spec_catch_rating,55,21.33,10.45,3.22,High
+2658,Bobby Hart,Seattle Seahawks,RT,speed_rating,49,67.92,4.91,-3.86,Low
+14698,Amarius Mims,Cincinnati Bengals,RT,spin_move_rating,43,14.64,8.52,3.33,High
+1119,Tylan Grable,Buffalo Bills,RT,spin_move_rating,44,14.64,8.52,3.45,High
+14694,Joe Alt,Los Angeles Chargers,RT,throw_acc_deep_rating,38,7.55,6.96,4.37,High
+20397,Tytus Howard,Cleveland Browns,RT,throw_acc_deep_rating,31,7.55,6.96,3.37,High
+1119,Tylan Grable,Buffalo Bills,RT,throw_acc_deep_rating,45,7.55,6.96,5.38,High
+14694,Joe Alt,Los Angeles Chargers,RT,throw_acc_mid_rating,43,8.2,7.92,4.39,High
+20397,Tytus Howard,Cleveland Browns,RT,throw_acc_mid_rating,37,8.2,7.92,3.63,High
+1119,Tylan Grable,Buffalo Bills,RT,throw_acc_mid_rating,48,8.2,7.92,5.02,High
+14694,Joe Alt,Los Angeles Chargers,RT,throw_acc_short_rating,45,8.78,8.96,4.04,High
+20397,Tytus Howard,Cleveland Browns,RT,throw_acc_short_rating,45,8.78,8.96,4.04,High
+1119,Tylan Grable,Buffalo Bills,RT,throw_acc_short_rating,52,8.78,8.96,4.82,High
+14694,Joe Alt,Los Angeles Chargers,RT,throw_on_run_rating,35,7.72,6.9,3.95,High
+20397,Tytus Howard,Cleveland Browns,RT,throw_on_run_rating,40,7.72,6.9,4.68,High
+1119,Tylan Grable,Buffalo Bills,RT,throw_on_run_rating,39,7.72,6.9,4.53,High
+14694,Joe Alt,Los Angeles Chargers,RT,throw_power_rating,54,21.34,10.18,3.21,High
+20397,Tytus Howard,Cleveland Browns,RT,throw_power_rating,53,21.34,10.18,3.11,High
+1119,Tylan Grable,Buffalo Bills,RT,throw_power_rating,57,21.34,10.18,3.5,High
+14694,Joe Alt,Los Angeles Chargers,RT,throw_under_pressure_rating,31,11.69,5.72,3.38,High
+15163,Josh Conerly Jr,Washington Commanders,RT,throw_under_pressure_rating,30,11.69,5.72,3.2,High
+1119,Tylan Grable,Buffalo Bills,RT,throw_under_pressure_rating,35,11.69,5.72,4.08,High
+1119,Tylan Grable,Buffalo Bills,RT,truck_rating,58,29.38,8.26,3.47,High
+20965,Austin Jackson,Miami Dolphins,RT,zone_cover_rating,31,13.41,3.27,5.37,High
+16324,Jaden Dugger,San Francisco 49ers,SAM,run_block_power_rating,67,44.61,6.87,3.26,High
+21478,Chazz Surratt,Seattle Seahawks,SAM,throw_power_rating,67,28.61,12.47,3.08,High
+23028,Garrett Williams,Arizona Cardinals,SS,break_sack_rating,53,17.59,7.71,4.59,High
+21471,Ifeatu Melifonwu,Tampa Bay Buccaneers,SS,break_sack_rating,44,17.59,7.71,3.43,High
+17756,Miles Killebrew,Tampa Bay Buccaneers,SS,carry_rating,76,61.55,4.58,3.16,High
+1817,Wydett Williams Jr,Arizona Cardinals,SS,cit_rating,23,57.72,6.87,-5.05,Low
+21161,Kyle Dugger,Cincinnati Bengals,SS,impact_block_rating,82,58.29,7.16,3.31,High
+16387,Kyle Louis,Miami Dolphins,SS,juke_move_rating,56,69.53,4.28,-3.16,Low
+20629,Amani Hooker,Buffalo Bills,SS,kick_acc_rating,44,18,5.71,4.55,High
+20629,Amani Hooker,Buffalo Bills,SS,kick_power_rating,55,19.86,6.01,5.85,High
+14931,Tyler Nubin,NY Giants,SS,lead_block_rating,45,22.62,6.68,3.35,High
+23045,Jammie Robinson,Atlanta Falcons,SS,lead_block_rating,44,22.62,6.68,3.2,High
+16387,Kyle Louis,Miami Dolphins,SS,pass_block_finesse_rating,51,34.1,3.46,4.89,High
+14967,Kitan Oladapo,Green Bay Packers,SS,pass_block_finesse_rating,21,34.1,3.46,-3.79,Low
+16387,Kyle Louis,Miami Dolphins,SS,pass_block_power_rating,49,33.97,3.26,4.6,High
+14967,Kitan Oladapo,Green Bay Packers,SS,pass_block_power_rating,23,33.97,3.26,-3.36,Low
+16387,Kyle Louis,Miami Dolphins,SS,pass_block_rating,50,33.58,4.32,3.8,High
+21353,Daniel Thomas,Cleveland Browns,SS,pass_block_rating,12,33.58,4.32,-5.0,Low
+23028,Garrett Williams,Arizona Cardinals,SS,play_action_rating,45,11.23,8.38,4.03,High
+13080,Derwin James Jr,Los Angeles Chargers,SS,power_moves_rating,69,37.95,7.7,4.04,High
+16387,Kyle Louis,Miami Dolphins,SS,press_rating,45,68.59,6.24,-3.78,Low
+23034,JL Skinner,Denver Broncos,SS,release_rating,65,31.19,10.33,3.27,High
+16387,Kyle Louis,Miami Dolphins,SS,run_block_finesse_rating,50,35.04,2.21,6.78,High
+16387,Kyle Louis,Miami Dolphins,SS,run_block_power_rating,56,34.97,2.95,7.14,High
+15316,Jordan Hancock,Buffalo Bills,SS,run_block_power_rating,25,34.97,2.95,-3.39,Low
+17756,Miles Killebrew,Tampa Bay Buccaneers,SS,run_block_rating,19,34.53,3.65,-4.25,Low
+21353,Daniel Thomas,Cleveland Browns,SS,run_block_rating,16,34.53,3.65,-5.08,Low
+16187,Lorenzo Styles Jr,New Orleans Saints,SS,speed_rating,97,88.97,2.28,3.52,High
+16387,Kyle Louis,Miami Dolphins,SS,spin_move_rating,31,61.33,5.45,-5.57,Low
+23034,JL Skinner,Denver Broncos,SS,stiff_arm_rating,72,45.18,6.88,3.9,High
+13080,Derwin James Jr,Los Angeles Chargers,SS,strength_rating,80,63.69,5.35,3.05,High
+23028,Garrett Williams,Arizona Cardinals,SS,throw_acc_deep_rating,44,10.72,7.68,4.33,High
+23028,Garrett Williams,Arizona Cardinals,SS,throw_acc_mid_rating,48,11.77,9.17,3.95,High
+23028,Garrett Williams,Arizona Cardinals,SS,throw_acc_short_rating,52,13.91,10.6,3.59,High
+23028,Garrett Williams,Arizona Cardinals,SS,throw_on_run_rating,51,13.08,9.73,3.9,High
+23028,Garrett Williams,Arizona Cardinals,SS,throw_power_rating,51,27.01,6.33,3.79,High
+21471,Ifeatu Melifonwu,Tampa Bay Buccaneers,SS,throw_power_rating,46,27.01,6.33,3.0,High
+21488,Talanoa Hufanga,Denver Broncos,SS,throw_under_pressure_rating,34,14.45,6.17,3.17,High
+23028,Garrett Williams,Arizona Cardinals,SS,throw_under_pressure_rating,35,14.45,6.17,3.33,High
+15316,Jordan Hancock,Buffalo Bills,SS,throw_under_pressure_rating,35,14.45,6.17,3.33,High
+22483,Ko Kieft,Tampa Bay Buccaneers,TE,accel_rating,69,85.57,3.83,-4.33,Low
+17651,Nick Vannett,Baltimore Ravens,TE,accel_rating,72,85.57,3.83,-3.55,Low
+22349,Teagan Quitoriano,Arizona Cardinals,TE,accel_rating,73,85.57,3.83,-3.28,Low
+4729,Nick Kallerup,Seattle Seahawks,TE,agility_rating,65,78.84,4.43,-3.12,Low
+16355,Eli Stowers,Philadelphia Eagles,TE,break_sack_rating,70,22.74,11.93,3.96,High
+22351,Jelani Woods,NY Jets,TE,break_sack_rating,66,22.74,11.93,3.63,High
+22848,Brayden Willis,San Francisco 49ers,TE,break_sack_rating,62,22.74,11.93,3.29,High
+21622,Feleipe Franks,Carolina Panthers,TE,break_sack_rating,65,22.74,11.93,3.54,High
+4812,Tanner Arkin,Green Bay Packers,TE,carry_rating,64,72.88,2.78,-3.19,Low
+22093,Trey McBride,Arizona Cardinals,TE,cit_rating,93,77.83,4.57,3.32,High
+22779,Elijah Higgins,Arizona Cardinals,TE,impact_block_rating,43,64.41,4.99,-4.29,Low
+21561,Pat Freiermuth,Pittsburgh Steelers,TE,kick_acc_rating,62,20.09,7.75,5.41,High
+21622,Feleipe Franks,Carolina Panthers,TE,kick_acc_rating,53,20.09,7.75,4.25,High
+21561,Pat Freiermuth,Pittsburgh Steelers,TE,kick_power_rating,72,23.07,8.19,5.98,High
+21622,Feleipe Franks,Carolina Panthers,TE,kick_power_rating,61,23.07,8.19,4.63,High
+21058,Juwan Johnson,New Orleans Saints,TE,lead_block_rating,31,55.51,6.27,-3.91,Low
+20358,Josh Oliver,Minnesota Vikings,TE,lead_block_rating,78,55.51,6.27,3.59,High
+22779,Elijah Higgins,Arizona Cardinals,TE,lead_block_rating,23,55.51,6.27,-5.19,Low
+21327,Charlie Woerner,Atlanta Falcons,TE,man_cover_rating,50,19.78,9.49,3.19,High
+16372,Jaren Kanak,Tennessee Titans,TE,man_cover_rating,56,19.78,9.49,3.82,High
+22779,Elijah Higgins,Arizona Cardinals,TE,pass_block_finesse_rating,47,57.25,3.16,-3.24,Low
+22831,Will Mallory,Indianapolis Colts,TE,pass_block_power_rating,46,57.64,3.57,-3.26,Low
+21622,Feleipe Franks,Carolina Panthers,TE,pass_block_rating,49,59.04,3.02,-3.32,Low
+16355,Eli Stowers,Philadelphia Eagles,TE,play_action_rating,76,17.03,14.54,4.06,High
+21622,Feleipe Franks,Carolina Panthers,TE,play_action_rating,75,17.03,14.54,3.99,High
+16372,Jaren Kanak,Tennessee Titans,TE,play_rec_rating,61,27.37,10.28,3.27,High
+21327,Charlie Woerner,Atlanta Falcons,TE,press_rating,50,19.05,7.67,4.04,High
+16372,Jaren Kanak,Tennessee Titans,TE,press_rating,52,19.05,7.67,4.3,High
+22093,Trey McBride,Arizona Cardinals,TE,release_rating,85,66.76,5.9,3.09,High
+22093,Trey McBride,Arizona Cardinals,TE,route_run_deep_rating,78,56.84,6.82,3.1,High
+22093,Trey McBride,Arizona Cardinals,TE,route_run_med_rating,83,61.33,6.52,3.32,High
+14678,Brock Bowers,Las Vegas Raiders,TE,route_run_med_rating,82,61.33,6.52,3.17,High
+22093,Trey McBride,Arizona Cardinals,TE,route_run_short_rating,88,66.71,6.23,3.42,High
+14678,Brock Bowers,Las Vegas Raiders,TE,route_run_short_rating,87,66.71,6.23,3.26,High
+13128,Dallas Goedert,Philadelphia Eagles,TE,run_block_finesse_rating,73,59.77,3.93,3.37,High
+22824,Darnell Washington,Pittsburgh Steelers,TE,run_block_finesse_rating,74,59.77,3.93,3.62,High
+12836,George Kittle,San Francisco 49ers,TE,run_block_power_rating,76,58.84,4.73,3.63,High
+12836,George Kittle,San Francisco 49ers,TE,run_block_rating,77,61.15,4.26,3.72,High
+13128,Dallas Goedert,Philadelphia Eagles,TE,run_block_rating,74,61.15,4.26,3.02,High
+22824,Darnell Washington,Pittsburgh Steelers,TE,run_block_rating,75,61.15,4.26,3.25,High
+22483,Ko Kieft,Tampa Bay Buccaneers,TE,speed_rating,72,83.29,3.48,-3.25,Low
+15120,Harold Fannin Jr,Cleveland Browns,TE,throw_acc_deep_rating,60,14.86,13.41,3.37,High
+16355,Eli Stowers,Philadelphia Eagles,TE,throw_acc_deep_rating,67,14.86,13.41,3.89,High
+22351,Jelani Woods,NY Jets,TE,throw_acc_deep_rating,62,14.86,13.41,3.52,High
+21622,Feleipe Franks,Carolina Panthers,TE,throw_acc_deep_rating,74,14.86,13.41,4.41,High
+15120,Harold Fannin Jr,Cleveland Browns,TE,throw_acc_mid_rating,63,18.84,13.35,3.31,High
+16355,Eli Stowers,Philadelphia Eagles,TE,throw_acc_mid_rating,69,18.84,13.35,3.76,High
+22351,Jelani Woods,NY Jets,TE,throw_acc_mid_rating,61,18.84,13.35,3.16,High
+21622,Feleipe Franks,Carolina Panthers,TE,throw_acc_mid_rating,71,18.84,13.35,3.91,High
+16355,Eli Stowers,Philadelphia Eagles,TE,throw_acc_short_rating,74,23.64,14.0,3.6,High
+22351,Jelani Woods,NY Jets,TE,throw_acc_short_rating,67,23.64,14.0,3.1,High
+21622,Feleipe Franks,Carolina Panthers,TE,throw_acc_short_rating,78,23.64,14.0,3.88,High
+16355,Eli Stowers,Philadelphia Eagles,TE,throw_on_run_rating,72,19.68,13.56,3.86,High
+22351,Jelani Woods,NY Jets,TE,throw_on_run_rating,66,19.68,13.56,3.42,High
+21622,Feleipe Franks,Carolina Panthers,TE,throw_on_run_rating,70,19.68,13.56,3.71,High
+15120,Harold Fannin Jr,Cleveland Browns,TE,throw_power_rating,77,32.41,13.3,3.35,High
+16355,Eli Stowers,Philadelphia Eagles,TE,throw_power_rating,86,32.41,13.3,4.03,High
+22351,Jelani Woods,NY Jets,TE,throw_power_rating,79,32.41,13.3,3.5,High
+21622,Feleipe Franks,Carolina Panthers,TE,throw_power_rating,89,32.41,13.3,4.25,High
+16355,Eli Stowers,Philadelphia Eagles,TE,throw_under_pressure_rating,68,19.22,11.86,4.11,High
+21622,Feleipe Franks,Carolina Panthers,TE,throw_under_pressure_rating,69,19.22,11.86,4.2,High
+12673,Pharaoh Brown,Indianapolis Colts,TE,tough_rating,71,85.62,4.48,-3.26,Low
+12836,George Kittle,San Francisco 49ers,TE,truck_rating,84,66.56,5.28,3.3,High
+21058,Juwan Johnson,New Orleans Saints,TE,truck_rating,50,66.56,5.28,-3.14,Low
+21561,Pat Freiermuth,Pittsburgh Steelers,TE,truck_rating,83,66.56,5.28,3.12,High
+21622,Feleipe Franks,Carolina Panthers,TE,truck_rating,49,66.56,5.28,-3.33,Low
+21327,Charlie Woerner,Atlanta Falcons,TE,zone_cover_rating,57,24.6,9.76,3.32,High
+16372,Jaren Kanak,Tennessee Titans,TE,zone_cover_rating,62,24.6,9.76,3.83,High
+21682,Grant Stuard,Los Angeles Rams,WILL,agility_rating,68,80.04,3.98,-3.03,Low
+21142,Zack Baun,Philadelphia Eagles,WILL,break_sack_rating,52,19.18,9.82,3.34,High
+4621,Austin Keys,Washington Commanders,WILL,catch_rating,35,60.37,7.92,-3.2,Low
+12524,Jamal Adams,Minnesota Vikings,WILL,injury_rating,76,87.69,3.07,-3.8,Low
+22183,Devin Lloyd,Carolina Panthers,WILL,kick_acc_rating,38,17.87,5.93,3.39,High
+23000,Daiyan Henley,Los Angeles Chargers,WILL,kick_acc_rating,44,17.87,5.93,4.4,High
+22183,Devin Lloyd,Carolina Panthers,WILL,kick_power_rating,41,19.76,6.16,3.45,High
+23000,Daiyan Henley,Los Angeles Chargers,WILL,kick_power_rating,51,19.76,6.16,5.07,High
+21682,Grant Stuard,Los Angeles Rams,WILL,kick_ret_rating,70,19.5,14.63,3.45,High
+21905,Amen Ogbongbemiga,Detroit Lions,WILL,man_cover_rating,41,60.56,6.4,-3.06,Low
+14917,Omar Speights,Los Angeles Rams,WILL,pass_block_finesse_rating,23,41.77,5.55,-3.38,Low
+14907,Tyrice Knight,Seattle Seahawks,WILL,pass_block_finesse_rating,23,41.77,5.55,-3.38,Low
+14904,Payton Wilson,Pittsburgh Steelers,WILL,pass_block_power_rating,25,41.75,5.52,-3.03,Low
+14917,Omar Speights,Los Angeles Rams,WILL,pass_block_power_rating,21,41.75,5.52,-3.76,Low
+14907,Tyrice Knight,Seattle Seahawks,WILL,pass_block_power_rating,25,41.75,5.52,-3.03,Low
+21142,Zack Baun,Philadelphia Eagles,WILL,play_action_rating,41,10.35,8.23,3.73,High
+16383,Bryce Boettcher,Indianapolis Colts,WILL,play_action_rating,38,10.35,8.23,3.36,High
+14916,Jordan Magee,Washington Commanders,WILL,play_action_rating,37,10.35,8.23,3.24,High
+14959,James Williams Sr,Tennessee Titans,WILL,press_rating,81,50.13,9.14,3.38,High
+23000,Daiyan Henley,Los Angeles Chargers,WILL,release_rating,62,23.51,9.15,4.21,High
+14917,Omar Speights,Los Angeles Rams,WILL,run_block_finesse_rating,20,43.89,6.03,-3.96,Low
+14907,Tyrice Knight,Seattle Seahawks,WILL,run_block_finesse_rating,25,43.89,6.03,-3.13,Low
+16377,Kendal Daniels,Atlanta Falcons,WILL,run_block_power_rating,71,44.94,8.19,3.18,High
+20728,Quincy Williams,Cleveland Browns,WILL,run_block_rating,29,43.23,4.15,-3.43,Low
+14907,Tyrice Knight,Seattle Seahawks,WILL,run_block_rating,27,43.23,4.15,-3.91,Low
+20749,Kaden Elliss,New Orleans Saints,WILL,throw_acc_deep_rating,37,10.55,8.77,3.02,High
+16383,Bryce Boettcher,Indianapolis Colts,WILL,throw_acc_deep_rating,41,10.55,8.77,3.47,High
+14916,Jordan Magee,Washington Commanders,WILL,throw_acc_deep_rating,42,10.55,8.77,3.58,High
+16383,Bryce Boettcher,Indianapolis Colts,WILL,throw_acc_mid_rating,43,11.68,10.03,3.12,High
+14916,Jordan Magee,Washington Commanders,WILL,throw_acc_mid_rating,46,11.68,10.03,3.42,High
+14916,Jordan Magee,Washington Commanders,WILL,throw_acc_short_rating,50,13.15,11.57,3.19,High
+21142,Zack Baun,Philadelphia Eagles,WILL,throw_on_run_rating,45,11.96,10.96,3.01,High
+21500,Jeremiah Owusu-Koramoah,Cleveland Browns,WILL,throw_on_run_rating,47,11.96,10.96,3.2,High
+20749,Kaden Elliss,New Orleans Saints,WILL,throw_power_rating,66,26.15,8.59,4.64,High
+14916,Jordan Magee,Washington Commanders,WILL,throw_power_rating,54,26.15,8.59,3.24,High
+21142,Zack Baun,Philadelphia Eagles,WILL,throw_under_pressure_rating,40,14.36,7.55,3.39,High
+20749,Kaden Elliss,New Orleans Saints,WILL,throw_under_pressure_rating,47,14.36,7.55,4.32,High
+14902,Edgerrin Cooper,Green Bay Packers,WILL,throw_under_pressure_rating,38,14.36,7.55,3.13,High
+23001,Dee Winters,Dallas Cowboys,WILL,tough_rating,73,86.11,3.73,-3.51,Low
+21142,Zack Baun,Philadelphia Eagles,WILL,zone_cover_rating,84,66.29,5.79,3.06,High
+21905,Amen Ogbongbemiga,Detroit Lions,WILL,zone_cover_rating,46,66.29,5.79,-3.5,Low
+20933,Cody White,Minnesota Vikings,WR,accel_rating,84,91.54,2.33,-3.24,Low
+21586,Ja'Marr Chase,Cincinnati Bengals,WR,bcv_rating,98,82.4,5.1,3.06,High
+10823,Davante Adams,Los Angeles Rams,WR,block_shed_rating,52,29.59,7.38,3.04,High
+20843,Gunner Olszewski,NY Giants,WR,block_shed_rating,53,29.59,7.38,3.17,High
+15097,Tetairoa McMillan,Carolina Panthers,WR,break_sack_rating,52,27.07,7.76,3.21,High
+21582,Tutu Atwell,Los Angeles Rams,WR,break_sack_rating,57,27.07,7.76,3.86,High
+22507,Britain Covey,Philadelphia Eagles,WR,break_sack_rating,56,27.07,7.76,3.73,High
+21586,Ja'Marr Chase,Cincinnati Bengals,WR,break_tackle_rating,88,74.84,4.35,3.02,High
+20348,Deebo Samuel Sr,San Francisco 49ers,WR,break_tackle_rating,89,74.84,4.35,3.25,High
+21582,Tutu Atwell,Los Angeles Rams,WR,carry_rating,63,72.85,2.63,-3.74,Low
+12665,Mack Hollins,New England Patriots,WR,change_of_direction_rating,72,86.05,4.57,-3.08,Low
+22811,Puka Nacua,Los Angeles Rams,WR,cit_rating,98,81.34,5.08,3.28,High
+20961,Justin Jefferson,Minnesota Vikings,WR,cit_rating,97,81.34,5.08,3.08,High
+12665,Mack Hollins,New England Patriots,WR,hit_power_rating,59,27.78,9.07,3.44,High
+20843,Gunner Olszewski,NY Giants,WR,hit_power_rating,58,27.78,9.07,3.33,High
+10857,Mike Evans,San Francisco 49ers,WR,impact_block_rating,63,43.3,6.37,3.09,High
+13087,Courtland Sutton,Denver Broncos,WR,impact_block_rating,63,43.3,6.37,3.09,High
+505,Keenan Allen,San Francisco 49ers,WR,impact_block_rating,65,43.3,6.37,3.41,High
+20961,Justin Jefferson,Minnesota Vikings,WR,juke_move_rating,95,79.73,5.04,3.03,High
+15054,Emeka Egbuka,Tampa Bay Buccaneers,WR,kick_acc_rating,47,19.95,6.24,4.34,High
+20932,CeeDee Lamb,Dallas Cowboys,WR,kick_power_rating,48,22.64,6.21,4.08,High
+20433,Jakobi Meyers,Jacksonville Jaguars,WR,kick_power_rating,45,22.64,6.21,3.6,High
+15054,Emeka Egbuka,Tampa Bay Buccaneers,WR,kick_power_rating,50,22.64,6.21,4.4,High
+10176,Brenen Thompson,Los Angeles Chargers,WR,kick_power_rating,47,22.64,6.21,3.92,High
+1853,Skyler Bell,Buffalo Bills,WR,kick_power_rating,46,22.64,6.21,3.76,High
+10857,Mike Evans,San Francisco 49ers,WR,lead_block_rating,49,26.76,5.87,3.79,High
+15083,Jordan Watkins,San Francisco 49ers,WR,man_cover_rating,60,21.48,10.66,3.61,High
+22084,Bo Melton,Green Bay Packers,WR,man_cover_rating,64,21.48,10.66,3.99,High
+15073,KeAndre Lambert-Smith,Los Angeles Chargers,WR,man_cover_rating,57,21.48,10.66,3.33,High
+15087,Arian Smith,NY Jets,WR,man_cover_rating,68,21.48,10.66,4.36,High
+20843,Gunner Olszewski,NY Giants,WR,man_cover_rating,58,21.48,10.66,3.43,High
+16231,Jordyn Tyson,New Orleans Saints,WR,pass_block_finesse_rating,40,20.33,5.46,3.6,High
+16231,Jordyn Tyson,New Orleans Saints,WR,pass_block_power_rating,42,22.37,6.26,3.13,High
+12614,Chris Godwin Jr,Tampa Bay Buccaneers,WR,pass_block_rating,57,30.14,6.6,4.07,High
+12665,Mack Hollins,New England Patriots,WR,pass_block_rating,55,30.14,6.6,3.76,High
+14646,Keon Coleman,Buffalo Bills,WR,pass_block_rating,52,30.14,6.6,3.31,High
+21582,Tutu Atwell,Los Angeles Rams,WR,play_action_rating,54,20.1,10.41,3.26,High
+22772,Dontayvion Wicks,Philadelphia Eagles,WR,play_rec_rating,83,24.38,9.11,6.43,High
+22084,Bo Melton,Green Bay Packers,WR,play_rec_rating,60,24.38,9.11,3.91,High
+20843,Gunner Olszewski,NY Giants,WR,play_rec_rating,53,24.38,9.11,3.14,High
+16327,Chris Bell,Miami Dolphins,WR,power_moves_rating,44,15.34,7.55,3.8,High
+22084,Bo Melton,Green Bay Packers,WR,press_rating,63,20.79,7.86,5.37,High
+20843,Gunner Olszewski,NY Giants,WR,press_rating,54,20.79,7.86,4.22,High
+12665,Mack Hollins,New England Patriots,WR,pursuit_rating,68,35.19,8.0,4.1,High
+22084,Bo Melton,Green Bay Packers,WR,pursuit_rating,61,35.19,8.0,3.22,High
+20843,Gunner Olszewski,NY Giants,WR,pursuit_rating,62,35.19,8.0,3.35,High
+21586,Ja'Marr Chase,Cincinnati Bengals,WR,release_rating,99,74.56,7.72,3.17,High
+22694,Jaxon Smith-Njigba,Seattle Seahawks,WR,release_rating,98,74.56,7.72,3.04,High
+21586,Ja'Marr Chase,Cincinnati Bengals,WR,route_run_deep_rating,98,76.27,6.61,3.29,High
+22694,Jaxon Smith-Njigba,Seattle Seahawks,WR,route_run_deep_rating,97,76.27,6.61,3.14,High
+21586,Ja'Marr Chase,Cincinnati Bengals,WR,route_run_med_rating,97,76.71,6.67,3.04,High
+22694,Jaxon Smith-Njigba,Seattle Seahawks,WR,route_run_med_rating,99,76.71,6.67,3.34,High
+21606,Amon-Ra St. Brown,Detroit Lions,WR,route_run_med_rating,98,76.71,6.67,3.19,High
+22694,Jaxon Smith-Njigba,Seattle Seahawks,WR,route_run_short_rating,97,76.65,6.65,3.06,High
+22811,Puka Nacua,Los Angeles Rams,WR,route_run_short_rating,98,76.65,6.65,3.21,High
+21606,Amon-Ra St. Brown,Detroit Lions,WR,route_run_short_rating,97,76.65,6.65,3.06,High
+13377,Braxton Berrios,NY Giants,WR,run_block_finesse_rating,7,25.87,6.28,-3.01,Low
+22787,Mitchell Tinsley,Cincinnati Bengals,WR,run_block_finesse_rating,45,25.87,6.28,3.05,High
+22811,Puka Nacua,Los Angeles Rams,WR,spec_catch_rating,99,82.34,5.37,3.1,High
+2454,Stefon Diggs,Washington Commanders,WR,spin_move_rating,87,73.15,4.48,3.09,High
+21582,Tutu Atwell,Los Angeles Rams,WR,strength_rating,40,62.76,7.06,-3.22,Low
+20945,Quez Watkins,Indianapolis Colts,WR,strength_rating,41,62.76,7.06,-3.08,Low
+22507,Britain Covey,Philadelphia Eagles,WR,strength_rating,41,62.76,7.06,-3.08,Low
+1885,Antonio Williams,Washington Commanders,WR,throw_acc_deep_rating,59,19.59,12.48,3.16,High
+15097,Tetairoa McMillan,Carolina Panthers,WR,throw_on_run_rating,69,25.14,13.71,3.2,High
+15097,Tetairoa McMillan,Carolina Panthers,WR,throw_power_rating,79,37.03,13.81,3.04,High
+15097,Tetairoa McMillan,Carolina Panthers,WR,throw_under_pressure_rating,53,25.37,8.44,3.27,High
+1885,Antonio Williams,Washington Commanders,WR,throw_under_pressure_rating,52,25.37,8.44,3.15,High
+14666,Luke McCaffrey,Washington Commanders,WR,throw_under_pressure_rating,51,25.37,8.44,3.04,High
+20348,Deebo Samuel Sr,San Francisco 49ers,WR,truck_rating,83,48.87,11.36,3.0,High
+22084,Bo Melton,Green Bay Packers,WR,zone_cover_rating,69,26.21,9.89,4.33,High
+15073,KeAndre Lambert-Smith,Los Angeles Chargers,WR,zone_cover_rating,66,26.21,9.89,4.02,High
+15065,Dont'e Thornton Jr,Las Vegas Raiders,WR,zone_cover_rating,56,26.21,9.89,3.01,High
+20843,Gunner Olszewski,NY Giants,WR,zone_cover_rating,60,26.21,9.89,3.42,High

@@ -1,0 +1,9 @@
+position,attribute,classification,player_count,std_dev,flag_reason
+FB,hit_power_rating,SECONDARY,16,15.37,HIGH_VARIABILITY
+K,break_sack_rating,CORE,36,2.4,CORE_LOW_VARIABILITY
+K,kick_power_rating,CORE,36,1.69,CORE_LOW_VARIABILITY
+LS,finesse_moves_rating,SECONDARY,33,17.5,HIGH_VARIABILITY
+LS,hit_power_rating,SECONDARY,33,14.88,HIGH_VARIABILITY
+LS,injury_rating,CORE,33,2.14,CORE_LOW_VARIABILITY
+P,kick_power_rating,CORE,35,2.12,CORE_LOW_VARIABILITY
+QB,awareness_rating,CORE,96,14.92,HIGH_VARIABILITY

@@ -1,0 +1,6 @@
+ea_ratings_page.html
+ratings.js
+chunks/
+*.bak
+.venv/
+MVS_HANDOFF_REPORT.txt

@@ -1,0 +1,1990 @@
+player_id,full_name,position,team_name,overall,pred_overall,mvs_delta,pos_scarcity,aapv
+12426,Chris Manhertz,TE,NY Giants,71,61.69,9.31,1.0484,9.76
+12979,Zach Wood,LS,New Orleans Saints,79,72.16,6.84,1.0836,7.42
+22824,Darnell Washington,TE,Pittsburgh Steelers,78,72.66,5.34,1.0484,5.6
+22665,Mitchell Fraboni,LS,Denver Broncos,68,63.05,4.95,1.0836,5.37
+12498,Tyler Ott,LS,Washington Commanders,73,68.47,4.53,1.0836,4.91
+17777,Joe Thuney,LG,Chicago Bears,96,91.64,4.36,1.0191,4.44
+12627,Samaje Perine,HB,Cincinnati Bengals,77,72.55,4.45,0.9713,4.32
+10207,Rocco Underwood,LS,Philadelphia Eagles,65,61.07,3.93,1.0836,4.25
+11215,Kirk Cousins,QB,Minnesota Vikings,81,77.05,3.95,1.0343,4.09
+1072,Tip Reiman,TE,Arizona Cardinals,65,61.12,3.88,1.0484,4.07
+16187,Lorenzo Styles Jr,SS,New Orleans Saints,66,62.19,3.81,0.9871,3.76
+16385,Kenyon Sadiq,TE,NY Jets,76,72.43,3.57,1.0484,3.74
+22247,Riq Woolen,CB,Philadelphia Eagles,80,76.43,3.57,0.9856,3.52
+12836,George Kittle,TE,San Francisco 49ers,97,93.69,3.31,1.0484,3.47
+20358,Josh Oliver,TE,Minnesota Vikings,73,69.82,3.18,1.0484,3.34
+22848,Brayden Willis,TE,San Francisco 49ers,63,59.82,3.18,1.0484,3.34
+4812,Tanner Arkin,TE,Green Bay Packers,61,57.93,3.07,1.0484,3.22
+24432,Isaiah Rodgers,CB,Minnesota Vikings,87,83.8,3.2,0.9856,3.15
+12349,Jake Matthews,LT,Atlanta Falcons,87,83.84,3.16,0.9955,3.14
+16206,Zachariah Branch,WR,Atlanta Falcons,73,69.92,3.08,0.9769,3.01
+22599,KaVontae Turpin,WR,Dallas Cowboys,76,72.94,3.06,0.9769,2.99
+13087,Courtland Sutton,WR,Denver Broncos,83,79.94,3.06,0.9769,2.99
+16248,Taylen Green,QB,Cleveland Browns,65,62.15,2.85,1.0343,2.95
+20376,Elgton Jenkins,C,Cleveland Browns,81,78.16,2.84,1.0277,2.92
+22240,Tycen Anderson,SS,Denver Broncos,65,62.04,2.96,0.9871,2.92
+22068,Drake London,WR,Atlanta Falcons,93,90.02,2.98,0.9769,2.91
+22928,Adetomiwa Adebawore,DT,Indianapolis Colts,78,75.12,2.88,1.0033,2.89
+28334,Josh Johnson,QB,Arizona Cardinals,62,59.24,2.76,1.0343,2.85
+22504,Liam McCullough,LS,Atlanta Falcons,64,61.39,2.61,1.0836,2.82
+1865,Treydan Stukes,FS,Las Vegas Raiders,76,73.22,2.78,0.9993,2.78
+22089,Velus Jones Jr,HB,Seattle Seahawks,68,65.18,2.82,0.9713,2.74
+15330,Caleb Ransaw,FS,Jacksonville Jaguars,73,70.27,2.73,0.9993,2.73
+22843,Luke Schoonmaker,TE,Dallas Cowboys,69,66.42,2.58,1.0484,2.71
+4669,Adin Huntington,DT,Cleveland Browns,69,66.31,2.69,1.0033,2.7
+22732,Zach Charbonnet,HB,Seattle Seahawks,84,81.24,2.76,0.9713,2.68
+14807,Cam Skattebo,HB,NY Giants,83,80.25,2.75,0.9713,2.67
+17541,Laremy Tunsil,LT,Washington Commanders,93,90.33,2.67,0.9955,2.66
+1334,Hogan Hatten,LS,Detroit Lions,78,75.58,2.42,1.0836,2.62
+23381,Ty Okada,FS,Seattle Seahawks,75,72.41,2.59,0.9993,2.59
+23031,DJ Turner II,CB,Cincinnati Bengals,83,80.43,2.57,0.9856,2.53
+23052,Deonte Banks,CB,NY Giants,84,81.45,2.55,0.9856,2.51
+22825,Luke Musgrave,TE,Green Bay Packers,70,67.65,2.35,1.0484,2.47
+23053,Quan Martin,FS,Washington Commanders,77,74.54,2.46,0.9993,2.46
+14696,Taliese Fuaga,RT,New Orleans Saints,76,73.59,2.41,1.0034,2.42
+20962,Tee Higgins,WR,Cincinnati Bengals,89,86.53,2.47,0.9769,2.41
+20511,Noah Fant,TE,New Orleans Saints,74,71.71,2.29,1.0484,2.4
+4685,Austin Brinkman,LS,Houston Texans,65,62.8,2.2,1.0836,2.38
+22851,Blake Freeland,LT,NY Jets,65,62.63,2.37,0.9955,2.36
+22507,Britain Covey,WR,Philadelphia Eagles,65,62.61,2.39,0.9769,2.34
+21705,Eric Stokes,CB,Las Vegas Raiders,78,75.67,2.33,0.9856,2.3
+20051,Matthew Stafford,QB,Los Angeles Rams,95,92.8,2.2,1.0343,2.28
+22209,Alontae Taylor,CB,Tennessee Titans,77,74.7,2.3,0.9856,2.27
+1084,Giovanni Manu,LT,Detroit Lions,67,64.72,2.28,0.9955,2.27
+15361,Kevin Winston Jr,FS,Tennessee Titans,75,72.73,2.27,0.9993,2.27
+16343,Zavion Thomas,WR,Chicago Bears,73,70.73,2.27,0.9769,2.22
+22375,Jameson Williams,WR,Detroit Lions,86,83.73,2.27,0.9769,2.22
+10176,Brenen Thompson,WR,Los Angeles Chargers,72,69.75,2.25,0.9769,2.2
+22398,Nick Cross,SS,Washington Commanders,82,79.8,2.2,0.9871,2.17
+21400,Ross Matiscik,LS,Jacksonville Jaguars,72,70.0,2.0,1.0836,2.17
+2725,James Winchester,LS,Kansas City Chiefs,75,73.01,1.99,1.0836,2.16
+14924,Nate Wiggins,CB,Baltimore Ravens,84,81.82,2.18,0.9856,2.15
+22093,Trey McBride,TE,Arizona Cardinals,99,96.95,2.05,1.0484,2.15
+22936,Moro Ojomo,DT,Philadelphia Eagles,78,75.87,2.13,1.0033,2.14
+20990,Joshua Uche,REDG,Miami Dolphins,76,73.82,2.18,0.9803,2.14
+16170,Daylen Everette,CB,Pittsburgh Steelers,74,71.86,2.14,0.9856,2.11
+22886,Olusegun Oluwatimi,C,Seattle Seahawks,66,63.96,2.04,1.0277,2.1
+14698,Amarius Mims,RT,Cincinnati Bengals,87,84.91,2.09,1.0034,2.1
+15035,Kyle Monangai,HB,Chicago Bears,80,77.84,2.16,0.9713,2.1
+14753,Chop Robinson,LEDG,Miami Dolphins,80,77.87,2.13,0.9795,2.09
+22055,Brian Robinson Jr,HB,Atlanta Falcons,78,75.86,2.14,0.9713,2.08
+15258,Kain Medrano,WILL,Washington Commanders,66,63.97,2.03,1.0199,2.07
+16355,Eli Stowers,TE,Philadelphia Eagles,71,69.04,1.96,1.0484,2.05
+13039,Reid Ferguson,LS,Buffalo Bills,71,69.11,1.89,1.0836,2.05
+17900,Casey Kreiter,LS,Arizona Cardinals,70,68.13,1.87,1.0836,2.02
+22707,Kelee Ringo,CB,Philadelphia Eagles,73,70.95,2.05,0.9856,2.02
+16312,Jalon Daniels,QB,Tampa Bay Buccaneers,64,62.06,1.94,1.0343,2.01
+28422,Bo Richter,REDG,Minnesota Vikings,69,66.96,2.04,0.9803,2.0
+1827,Mansoor Delane,CB,Kansas City Chiefs,84,81.97,2.03,0.9856,2.0
+10857,Mike Evans,WR,San Francisco 49ers,90,87.98,2.02,0.9769,1.98
+15048,Jordan James,HB,San Francisco 49ers,71,68.97,2.03,0.9713,1.97
+20964,Andrew Thomas,LT,NY Giants,95,93.03,1.97,0.9955,1.96
+20433,Jakobi Meyers,WR,Jacksonville Jaguars,82,80.02,1.98,0.9769,1.94
+22315,Tyler Allgeier,HB,Arizona Cardinals,82,80.01,1.99,0.9713,1.93
+10177,Kaden Wetjen,WR,Pittsburgh Steelers,68,66.02,1.98,0.9769,1.93
+22051,Kyren Williams,HB,Los Angeles Rams,88,86.02,1.98,0.9713,1.92
+22962,Tyler Lacy,REDG,Detroit Lions,66,64.04,1.96,0.9803,1.92
+17557,Derrick Henry,HB,Baltimore Ravens,94,92.03,1.97,0.9713,1.91
+22072,Chris Olave,WR,New Orleans Saints,91,89.06,1.94,0.9769,1.9
+15119,Elijah Arroyo,TE,Seattle Seahawks,71,69.2,1.8,1.0484,1.89
+22434,Zach Bako-Bewele,RT,Green Bay Packers,86,84.12,1.88,1.0034,1.88
+22085,Alec Pierce,WR,Indianapolis Colts,84,82.08,1.92,0.9769,1.88
+15257,Carson Bruener,MIKE,Pittsburgh Steelers,64,62.15,1.85,1.0083,1.87
+14650,Xavier Worthy,WR,Kansas City Chiefs,77,75.1,1.9,0.9769,1.85
+22351,Jelani Woods,TE,NY Jets,67,65.24,1.76,1.0484,1.84
+22919,Will McDonald IV,LEDG,NY Jets,78,76.12,1.88,0.9795,1.84
+14611,Spencer Rattler,QB,New Orleans Saints,69,67.23,1.77,1.0343,1.83
+4626,Shaun Dolac,MIKE,Los Angeles Rams,69,67.22,1.78,1.0083,1.8
+14800,Jalen Milroe,QB,Seattle Seahawks,66,64.27,1.73,1.0343,1.79
+23377,D.J. Montgomery,WR,Indianapolis Colts,64,62.16,1.84,0.9769,1.79
+13098,Kolton Miller,LT,Las Vegas Raiders,92,90.2,1.8,0.9955,1.79
+15291,Darien Porter,CB,Las Vegas Raiders,74,72.19,1.81,0.9856,1.78
+17540,Jared Goff,QB,Detroit Lions,88,86.27,1.73,1.0343,1.78
+22604,Joey Blount,FS,Arizona Cardinals,63,61.23,1.77,0.9993,1.77
+1853,Skyler Bell,WR,Buffalo Bills,71,69.19,1.81,0.9769,1.77
+22779,Elijah Higgins,TE,Arizona Cardinals,69,67.33,1.67,1.0484,1.75
+17538,Jalen Ramsey,FS,Pittsburgh Steelers,92,90.25,1.75,0.9993,1.74
+22971,Isaiah McGuire,LEDG,Cleveland Browns,76,74.22,1.78,0.9795,1.74
+15205,Shemar Turner,REDG,Chicago Bears,72,70.23,1.77,0.9803,1.73
+16183,Arvell Reese,WILL,NY Giants,86,84.32,1.68,1.0199,1.72
+23029,Emmanuel Forbes Jr,CB,Los Angeles Rams,77,75.26,1.74,0.9856,1.72
+10878,Ben Mann,LS,NY Giants,65,63.42,1.58,1.0836,1.71
+12665,Mack Hollins,WR,New England Patriots,78,76.26,1.74,0.9769,1.7
+20948,Joe Burrow,QB,Cincinnati Bengals,98,96.36,1.64,1.0343,1.7
+20397,Tytus Howard,RT,Cleveland Browns,80,78.32,1.68,1.0034,1.68
+4736,Easton Mascarenas-Arnold,WILL,Cleveland Browns,64,62.35,1.65,1.0199,1.68
+22842,Brenton Strange,TE,Jacksonville Jaguars,80,78.41,1.59,1.0484,1.67
+14624,Bucky Irving,HB,Tampa Bay Buccaneers,90,88.29,1.71,0.9713,1.66
+16253,Cashius Howell,REDG,Cincinnati Bengals,77,75.32,1.68,0.9803,1.65
+15096,Matthew Golden,WR,Green Bay Packers,85,83.32,1.68,0.9769,1.64
+16178,Max Bredeson,FB,Minnesota Vikings,71,69.4,1.6,1.0256,1.64
+16370,Jeremiyah Love,HB,Arizona Cardinals,81,79.32,1.68,0.9713,1.63
+20430,Kyler Murray,QB,Minnesota Vikings,72,70.42,1.58,1.0343,1.63
+21139,Anfernee Jennings,LEDG,New Orleans Saints,75,73.35,1.65,0.9795,1.62
+1864,D'Angelo Ponds,CB,NY Jets,75,73.36,1.64,0.9856,1.62
+13083,Orlando Brown Jr,LT,Cincinnati Bengals,79,77.38,1.62,0.9955,1.61
+16278,Aaron Hall,DT,Carolina Panthers,68,66.4,1.6,1.0033,1.61
+16242,Keionte Scott,CB,Tampa Bay Buccaneers,73,71.38,1.62,0.9856,1.59
+22285,Zyon McCollum,CB,Tampa Bay Buccaneers,84,82.39,1.61,0.9856,1.59
+22810,Michael Wilson,WR,Arizona Cardinals,83,81.38,1.62,0.9769,1.58
+14500,Caleb Williams,QB,Chicago Bears,94,92.47,1.53,1.0343,1.58
+16156,Micah Robinson,CB,Tennessee Titans,67,65.41,1.59,0.9856,1.57
+4820,Erick Hunter,MIKE,New England Patriots,64,62.45,1.55,1.0083,1.56
+14962,Malik Mustapha,SS,San Francisco 49ers,78,76.42,1.58,0.9871,1.56
+14789,Kyle McCord,QB,Miami Dolphins,65,63.49,1.51,1.0343,1.56
+20732,Justin Skule,RT,Tampa Bay Buccaneers,67,65.46,1.54,1.0034,1.55
+23026,Christian Gonzalez,CB,New England Patriots,93,91.44,1.56,0.9856,1.54
+15102,Tyler Warren,TE,Indianapolis Colts,81,79.55,1.45,1.0484,1.52
+22644,Josh Blackwell,CB,Chicago Bears,65,63.46,1.54,0.9856,1.52
+22640,Brenden Schooler,SS,New England Patriots,66,64.47,1.53,0.9871,1.51
+15065,Dont'e Thornton Jr,WR,Las Vegas Raiders,68,66.46,1.54,0.9769,1.51
+23134,Keaton Mitchell,HB,Los Angeles Chargers,76,74.45,1.55,0.9713,1.5
+20583,Devin Bush,WILL,Chicago Bears,86,84.53,1.47,1.0199,1.5
+22054,James Cook III,HB,Buffalo Bills,93,91.46,1.54,0.9713,1.5
+1875,Jonah Coleman,HB,Denver Broncos,80,78.46,1.54,0.9713,1.5
+12545,Garett Bolles,LT,Denver Broncos,96,94.51,1.49,0.9955,1.49
+22704,Trenton Simpson,WILL,Baltimore Ravens,79,77.54,1.46,1.0199,1.49
+1082,Decamerion Richardson,CB,New Orleans Saints,69,67.49,1.51,0.9856,1.49
+17567,Dak Prescott,QB,Dallas Cowboys,91,89.57,1.43,1.0343,1.48
+21283,Khalid Kareem,REDG,San Francisco 49ers,67,65.49,1.51,0.9803,1.48
+1839,Josiah Trotter,MIKE,Tampa Bay Buccaneers,79,77.53,1.47,1.0083,1.48
+12551,Alvin Kamara,HB,New Orleans Saints,79,77.47,1.53,0.9713,1.48
+23023,Devon Witherspoon,CB,Seattle Seahawks,94,92.5,1.5,0.9856,1.48
+21151,Jeremy Chinn,SS,Las Vegas Raiders,82,80.5,1.5,0.9871,1.48
+16164,Oscar Delp,TE,New Orleans Saints,67,65.6,1.4,1.0484,1.47
+21920,Milton Williams,DT,New England Patriots,86,84.54,1.46,1.0033,1.46
+22446,Ryan Van Demark,LT,Minnesota Vikings,64,62.53,1.47,0.9955,1.46
+21554,Sam Ehlinger,QB,Denver Broncos,57,55.61,1.39,1.0343,1.44
+21500,Jeremiah Owusu-Koramoah,WILL,Cleveland Browns,81,79.59,1.41,1.0199,1.44
+23269,Erick Hallett II,SS,Tennessee Titans,66,64.54,1.46,0.9871,1.44
+21017,Antoine Winfield Jr,FS,Tampa Bay Buccaneers,93,91.58,1.42,0.9993,1.42
+1806,Jacob Rodriguez,MIKE,Miami Dolphins,81,79.59,1.41,1.0083,1.42
+21642,Landon Dickerson,LG,Philadelphia Eagles,81,79.61,1.39,1.0191,1.42
+4733,Isaiah Stalbird,WILL,New Orleans Saints,65,63.62,1.38,1.0199,1.41
+22856,Luke Wypler,C,Cleveland Browns,66,64.64,1.36,1.0277,1.4
+16353,Nate Boerkircher,TE,Jacksonville Jaguars,71,69.67,1.33,1.0484,1.4
+16191,Kendrick Law,WR,Detroit Lions,70,68.58,1.42,0.9769,1.39
+15071,Chimere Dike,WR,Tennessee Titans,74,72.57,1.43,0.9769,1.39
+20723,Keisean Nixon,CB,Green Bay Packers,79,77.6,1.4,0.9856,1.38
+22642,Tony Adams,SS,Tennessee Titans,75,73.6,1.4,0.9871,1.38
+22280,Dallis Flowers,CB,Chicago Bears,66,64.6,1.4,0.9856,1.38
+15190,Que Robinson,LEDG,Denver Broncos,72,70.6,1.4,0.9795,1.37
+12959,Patrick Ricard,FB,NY Giants,84,82.67,1.33,1.0256,1.37
+14944,Javon Bullard,SS,Green Bay Packers,78,76.62,1.38,0.9871,1.36
+22874,Jarrett Patterson,C,San Francisco 49ers,70,68.68,1.32,1.0277,1.36
+16405,Sam Roush,TE,Chicago Bears,65,63.72,1.28,1.0484,1.35
+15198,Abdul Carter,LEDG,NY Giants,87,85.62,1.38,0.9795,1.35
+22103,Trevor Penning,LG,Los Angeles Chargers,71,69.67,1.33,1.0191,1.35
+4729,Nick Kallerup,TE,Seattle Seahawks,60,58.72,1.28,1.0484,1.34
+4707,Charles Demmings,CB,Minnesota Vikings,69,67.64,1.36,0.9856,1.34
+20534,Jawaan Taylor,RT,Atlanta Falcons,75,73.67,1.33,1.0034,1.33
+22915,Bryan Bresee,DT,New Orleans Saints,75,73.68,1.32,1.0033,1.33
+22220,Cam Taylor-Britt,CB,Indianapolis Colts,80,78.66,1.34,0.9856,1.32
+4614,JJ Roberts,SS,Tampa Bay Buccaneers,64,62.66,1.34,0.9871,1.32
+16349,Brandon Cisse,CB,Green Bay Packers,72,70.68,1.32,0.9856,1.31
+22509,Tristin McCollum,FS,Las Vegas Raiders,62,60.69,1.31,0.9993,1.31
+12908,Thomas Hennessy,LS,NY Jets,72,70.8,1.2,1.0836,1.3
+21581,Javonte Williams,HB,Dallas Cowboys,86,84.67,1.33,0.9713,1.3
+22396,Dane Belton,FS,NY Jets,79,77.7,1.3,0.9993,1.3
+1599,Kyle Juszczyk,FB,San Francisco 49ers,88,86.74,1.26,1.0256,1.29
+21791,Marcelino McCrary-Ball,WILL,NY Jets,64,62.74,1.26,1.0199,1.28
+4715,Keyon Martin,CB,Baltimore Ravens,65,63.71,1.29,0.9856,1.28
+21337,Danny Pinter,C,Baltimore Ravens,66,64.75,1.25,1.0277,1.28
+22106,Max Mitchell,LT,NY Jets,66,64.72,1.28,0.9955,1.27
+13332,Avonte Maddox,FS,Detroit Lions,72,70.73,1.27,0.9993,1.27
+12549,Budda Baker,SS,Arizona Cardinals,87,85.73,1.27,0.9871,1.26
+14648,Brian Thomas Jr,WR,Jacksonville Jaguars,79,77.71,1.29,0.9769,1.26
+15034,Brashard Smith,HB,Kansas City Chiefs,74,72.7,1.3,0.9713,1.26
+21072,Van Jefferson,WR,Washington Commanders,74,72.71,1.29,0.9769,1.26
+20353,DK Metcalf,WR,Pittsburgh Steelers,82,80.71,1.29,0.9769,1.26
+15104,Jackson Hawes,TE,Buffalo Bills,68,66.8,1.2,1.0484,1.26
+22048,Malik Willis,QB,Miami Dolphins,72,70.8,1.2,1.0343,1.25
+10193,Dillon Thieneman,SS,Chicago Bears,78,76.74,1.26,0.9871,1.25
+16200,Justin Jefferson,MIKE,Cleveland Browns,67,65.77,1.23,1.0083,1.24
+14678,Brock Bowers,TE,Las Vegas Raiders,96,94.82,1.18,1.0484,1.24
+22345,John FitzPatrick,TE,Kansas City Chiefs,63,61.82,1.18,1.0484,1.24
+21696,Tyson Campbell,CB,Cleveland Browns,80,78.74,1.26,0.9856,1.24
+20566,Brian Burns,REDG,NY Giants,88,86.75,1.25,0.9803,1.23
+21508,Osa Odighizuwa,DT,San Francisco 49ers,79,77.78,1.22,1.0033,1.23
+21351,L'Jarius Sneed,CB,Kansas City Chiefs,79,77.76,1.24,0.9856,1.23
+21729,Kene Nwangwu,HB,NY Jets,67,65.73,1.27,0.9713,1.23
+14652,Xavier Legette,WR,Carolina Panthers,74,72.75,1.25,0.9769,1.22
+4683,Zemaiah Vaughn,CB,Minnesota Vikings,65,63.77,1.23,0.9856,1.21
+16376,De'Zhaun Stribling,WR,San Francisco 49ers,76,74.76,1.24,0.9769,1.21
+20988,James Lynch,LEDG,Chicago Bears,67,65.77,1.23,0.9795,1.21
+22208,Akayleb Evans,CB,Carolina Panthers,71,69.78,1.22,0.9856,1.2
+21540,Penei Sewell,LT,Detroit Lions,98,96.8,1.2,0.9955,1.2
+12589,Evan Engram,TE,Denver Broncos,78,76.87,1.13,1.0484,1.19
+1379,Tyler Owens,SS,Washington Commanders,67,65.79,1.21,0.9871,1.19
+22136,Spencer Burford,LG,Las Vegas Raiders,70,68.83,1.17,1.0191,1.19
+22332,Jordan Mason,HB,Minnesota Vikings,79,77.79,1.21,0.9713,1.18
+21092,Adam Trautman,TE,Denver Broncos,71,69.88,1.12,1.0484,1.18
+15350,Marques Sigle,SS,San Francisco 49ers,76,74.82,1.18,0.9871,1.17
+22927,Byron Young,DT,Philadelphia Eagles,69,67.84,1.16,1.0033,1.16
+21152,Ashtyn Davis,FS,San Francisco 49ers,73,71.84,1.16,0.9993,1.16
+1395,Winston Reid,WILL,Cleveland Browns,67,65.86,1.14,1.0199,1.16
+13080,Derwin James Jr,SS,Los Angeles Chargers,93,91.83,1.17,0.9871,1.16
+22278,Cobie Durant,CB,Dallas Cowboys,79,77.82,1.18,0.9856,1.16
+4639,Willie Lampkin IV,LG,Philadelphia Eagles,63,61.87,1.13,1.0191,1.15
+22192,Terrel Bernard,MIKE,Buffalo Bills,85,83.86,1.14,1.0083,1.15
+17670,Javon Hargrave,DT,Green Bay Packers,80,78.85,1.15,1.0033,1.15
+1120,Michael Jerrell,LT,Atlanta Falcons,65,63.86,1.14,0.9955,1.14
+21560,Justin Fields,QB,Kansas City Chiefs,70,68.91,1.09,1.0343,1.13
+23007,Ben VanSumeren,FB,Kansas City Chiefs,67,65.89,1.11,1.0256,1.13
+14697,JC Latham,RT,Tennessee Titans,81,79.88,1.12,1.0034,1.13
+22691,Jahmyr Gibbs,HB,Detroit Lions,98,96.84,1.16,0.9713,1.13
+14630,Will Shipley,HB,Philadelphia Eagles,74,72.83,1.17,0.9713,1.13
+22336,Ronnie Rivers,HB,Los Angeles Rams,69,67.85,1.15,0.9713,1.12
+17756,Miles Killebrew,SS,Tampa Bay Buccaneers,67,65.87,1.13,0.9871,1.12
+22716,Aidan O'Connell,QB,Las Vegas Raiders,67,65.92,1.08,1.0343,1.12
+16387,Kyle Louis,SS,Miami Dolphins,71,69.87,1.13,0.9871,1.12
+14768,Brandon Dorlus,DT,Atlanta Falcons,77,75.88,1.12,1.0033,1.12
+23015,Dorian Williams,WILL,Buffalo Bills,76,74.91,1.09,1.0199,1.11
+14958,Cole Bishop,FS,Buffalo Bills,79,77.9,1.1,0.9993,1.1
+14961,Kamal Hadden,CB,Green Bay Packers,67,65.88,1.12,0.9856,1.1
+20444,Drue Tranquill,WILL,Kansas City Chiefs,90,88.93,1.07,1.0199,1.09
+14995,Donte Kent,CB,Pittsburgh Steelers,68,66.89,1.11,0.9856,1.09
+15282,Shavon Revel Jr,CB,Dallas Cowboys,72,70.89,1.11,0.9856,1.09
+22368,Wan'Dale Robinson,WR,Tennessee Titans,82,80.89,1.11,0.9769,1.09
+15045,Omarion Hampton,HB,Los Angeles Chargers,82,80.89,1.11,0.9713,1.08
+15346,Craig Woodson,SS,New England Patriots,81,79.9,1.1,0.9871,1.08
+23330,Segun Olubi,MIKE,Las Vegas Raiders,65,63.93,1.07,1.0083,1.08
+20999,Patrick Queen,MIKE,Pittsburgh Steelers,80,78.94,1.06,1.0083,1.07
+13128,Dallas Goedert,TE,Philadelphia Eagles,89,87.97,1.03,1.0484,1.07
+23370,Trevor Nowaske,SAM,Detroit Lions,64,63.0,1.0,1.0676,1.07
+14959,James Williams Sr,WILL,Tennessee Titans,66,64.95,1.05,1.0199,1.07
+22226,Kyle Hamilton,FS,Baltimore Ravens,91,89.94,1.06,0.9993,1.06
+22763,Josh Downs,WR,Kansas City Chiefs,81,79.91,1.09,0.9769,1.06
+21104,Terence Steele,RT,Dallas Cowboys,74,72.94,1.06,1.0034,1.06
+20335,Easton Stick,QB,Tampa Bay Buccaneers,62,60.97,1.03,1.0343,1.06
+14784,Brady Cook,QB,Miami Dolphins,63,61.98,1.02,1.0343,1.06
+1872,Toriano Pride Jr,CB,Cleveland Browns,67,65.92,1.08,0.9856,1.06
+20938,Jalen Reagor,WR,Miami Dolphins,70,68.91,1.09,0.9769,1.06
+21327,Charlie Woerner,TE,Atlanta Falcons,66,65.0,1.0,1.0484,1.05
+13084,Minkah Fitzpatrick,SS,NY Jets,90,88.94,1.06,0.9871,1.05
+23298,Brandon Pili,DT,Seattle Seahawks,63,61.96,1.04,1.0033,1.04
+22422,Devin Cochran,RT,Detroit Lions,59,57.97,1.03,1.0034,1.04
+14631,Braelon Allen,HB,NY Jets,82,80.92,1.08,0.9713,1.04
+21454,Deommodore Lenoir,CB,San Francisco 49ers,82,80.94,1.06,0.9856,1.04
+14963,Nehemiah Pritchett,CB,Seattle Seahawks,74,72.95,1.05,0.9856,1.04
+20631,Andrew Wingard,FS,Arizona Cardinals,77,75.97,1.03,0.9993,1.03
+12520,Myles Garrett,REDG,Los Angeles Rams,99,97.95,1.05,0.9803,1.03
+16225,Michael Taaffe,FS,Miami Dolphins,72,70.97,1.03,0.9993,1.03
+21160,Akeem Davis-Gaither,MIKE,Indianapolis Colts,75,73.98,1.02,1.0083,1.03
+4824,Justin Barron,MIKE,Dallas Cowboys,64,62.98,1.02,1.0083,1.03
+23272,Ameer Speed,CB,Dallas Cowboys,65,63.96,1.04,0.9856,1.03
+16411,Bud Clark,FS,Seattle Seahawks,75,73.98,1.02,0.9993,1.02
+22492,Rodney Thomas II,FS,Seattle Seahawks,71,69.98,1.02,0.9993,1.02
+23127,Jordan Howden,FS,New Orleans Saints,77,75.98,1.02,0.9993,1.02
+22976,Mike Morris,DT,Seattle Seahawks,69,67.98,1.02,1.0033,1.02
+15000,Dadrion Taylor-Demerson,FS,Arizona Cardinals,72,70.98,1.02,0.9993,1.02
+15247,Smael Mondon Jr,WILL,Philadelphia Eagles,69,68.01,0.99,1.0199,1.01
+15324,Robert Longerbeam,CB,Atlanta Falcons,69,67.97,1.03,0.9856,1.01
+10199,Jordan van den Berg,DT,Chicago Bears,68,67.0,1.0,1.0033,1.01
+21130,Trevis Gipson Sr,LEDG,Carolina Panthers,71,69.97,1.03,0.9795,1.01
+22175,John Ridgeway III,DT,New Orleans Saints,66,65.0,1.0,1.0033,1.0
+13101,Denzel Ward,CB,Cleveland Browns,96,94.98,1.02,0.9856,1.0
+21541,Rashawn Slater,LT,Los Angeles Chargers,91,90.0,1.0,0.9955,1.0
+15097,Tetairoa McMillan,WR,Carolina Panthers,88,86.98,1.02,0.9769,1.0
+21690,Patrick Jones II,REDG,Carolina Panthers,72,70.99,1.01,0.9803,0.99
+22978,Brenton Cox,LEDG,Green Bay Packers,71,69.98,1.02,0.9795,0.99
+22819,Derius Davis,WR,Los Angeles Chargers,70,69.0,1.0,0.9769,0.98
+22371,Tyquan Thornton,WR,Kansas City Chiefs,76,74.99,1.01,0.9769,0.98
+1822,Caleb Lomu,RT,New England Patriots,76,75.02,0.98,1.0034,0.98
+15266,Carson Schwesinger,MIKE,Cleveland Browns,86,85.03,0.97,1.0083,0.98
+15200,Mike Green,REDG,Baltimore Ravens,78,77.01,0.99,0.9803,0.97
+1866,Deion Burks,WR,Indianapolis Colts,69,68.01,0.99,0.9769,0.97
+16368,Jadarian Price,HB,Seattle Seahawks,76,75.0,1.0,0.9713,0.97
+14902,Edgerrin Cooper,WILL,Green Bay Packers,80,79.05,0.95,1.0199,0.97
+1820,Dallen Bentley,TE,Denver Broncos,63,62.08,0.92,1.0484,0.97
+1087,Tarheeb Still,CB,Los Angeles Chargers,80,79.01,0.99,0.9856,0.97
+16216,Drew Shelton,RT,Dallas Cowboys,68,67.04,0.96,1.0034,0.96
+21316,Jordyn Brooks,WILL,Miami Dolphins,88,87.06,0.94,1.0199,0.96
+22694,Jaxon Smith-Njigba,WR,Seattle Seahawks,99,98.03,0.97,0.9769,0.95
+21606,Amon-Ra St. Brown,WR,Detroit Lions,95,94.03,0.97,0.9769,0.95
+21599,Elijah Moore,WR,Philadelphia Eagles,73,72.03,0.97,0.9769,0.95
+22740,Chase Brown,HB,Cincinnati Bengals,82,81.03,0.97,0.9713,0.95
+14760,T'Vondre Sweat,DT,NY Jets,79,78.06,0.94,1.0033,0.95
+14953,Max Melton,CB,Arizona Cardinals,73,72.04,0.96,0.9856,0.95
+21777,Tommy Tremble,TE,Carolina Panthers,75,74.1,0.9,1.0484,0.95
+1160,Devaughn Vele,WR,New Orleans Saints,77,76.02,0.98,0.9769,0.95
+15359,Nick Emmanwori,SS,Seattle Seahawks,86,85.04,0.96,0.9871,0.94
+1391,British Brooks,FB,Houston Texans,68,67.08,0.92,1.0256,0.94
+22153,Boye Mafe,REDG,Cincinnati Bengals,86,85.04,0.96,0.9803,0.94
+20395,Drew Sample,TE,Cincinnati Bengals,68,67.1,0.9,1.0484,0.94
+13088,Mason Rudolph,QB,Pittsburgh Steelers,69,68.09,0.91,1.0343,0.94
+16224,Anthony Hill Jr.,WILL,Tennessee Titans,77,76.08,0.92,1.0199,0.94
+15049,Ollie Gordon II,HB,Miami Dolphins,78,77.03,0.97,0.9713,0.94
+16307,Max Llewellyn,LEDG,Miami Dolphins,71,70.05,0.95,0.9795,0.93
+1265,Thomas Harper,FS,Detroit Lions,70,69.07,0.93,0.9993,0.93
+23136,Caleb Murphy,REDG,Los Angeles Chargers,64,63.05,0.95,0.9803,0.93
+4732,Marlowe Wax,MIKE,Los Angeles Chargers,64,63.07,0.93,1.0083,0.93
+22765,Rashee Rice,WR,Kansas City Chiefs,86,85.06,0.94,0.9769,0.92
+22265,Trent McDuffie,CB,Los Angeles Rams,97,96.07,0.93,0.9856,0.92
+4832,Doneiko Slaughter,CB,Pittsburgh Steelers,64,63.07,0.93,0.9856,0.92
+16244,Tanner Koziol,TE,Jacksonville Jaguars,65,64.12,0.88,1.0484,0.92
+21884,Kwity Paye,REDG,Las Vegas Raiders,78,77.06,0.94,0.9803,0.92
+23382,Patrick O'Connell,MIKE,Seattle Seahawks,57,56.1,0.9,1.0083,0.91
+21058,Juwan Johnson,TE,New Orleans Saints,80,79.13,0.87,1.0484,0.91
+21231,Mike Danna,LEDG,Buffalo Bills,76,75.07,0.93,0.9795,0.91
+14722,Beaux Limmer,RG,Los Angeles Rams,73,72.08,0.92,0.9889,0.91
+15265,Jalon Walker,LEDG,Atlanta Falcons,79,78.08,0.92,0.9795,0.91
+15067,Isaac TeSlaa,WR,Detroit Lions,74,73.08,0.92,0.9769,0.9
+22373,Christian Watson,WR,Green Bay Packers,88,87.08,0.92,0.9769,0.9
+22453,Kalia Davis,DT,Cleveland Browns,67,66.1,0.9,1.0033,0.9
+22229,Markquese Bell,SS,Dallas Cowboys,72,71.1,0.9,0.9871,0.89
+15177,Princely Umanmielen,REDG,Carolina Panthers,73,72.09,0.91,0.9803,0.89
+2254,Chris Hubbard,RT,Detroit Lions,70,69.11,0.89,1.0034,0.89
+15202,James Pearce Jr,REDG,Atlanta Falcons,79,78.1,0.9,0.9803,0.89
+13645,Trent Sieg,LS,Dallas Cowboys,78,77.18,0.82,1.0836,0.89
+22491,Deane Leonard,CB,Los Angeles Chargers,67,66.1,0.9,0.9856,0.88
+1810,Chris Brazzell II,WR,Carolina Panthers,72,71.1,0.9,0.9769,0.88
+4711,Theo Benedet,LT,Chicago Bears,73,72.12,0.88,0.9955,0.88
+22467,Luke Tenuta,LT,Indianapolis Colts,66,65.12,0.88,0.9955,0.88
+21875,Jack Heflin,DT,NY Jets,64,63.12,0.88,1.0033,0.88
+22458,Leo Chenal,MIKE,Washington Commanders,81,80.12,0.88,1.0083,0.88
+10133,Wesley Bailey,LEDG,Los Angeles Rams,66,65.1,0.9,0.9795,0.88
+13348,Taron Johnson,CB,Las Vegas Raiders,83,82.12,0.88,0.9856,0.87
+22076,Romeo Doubs,WR,New England Patriots,79,78.11,0.89,0.9769,0.87
+22181,Dominique Robinson,LEDG,Houston Texans,69,68.11,0.89,0.9795,0.87
+21081,Michael Pittman,WR,Pittsburgh Steelers,80,79.11,0.89,0.9769,0.87
+22166,Devonte Wyatt,DT,Green Bay Packers,78,77.14,0.86,1.0033,0.87
+21522,Alim McNeill,DT,Detroit Lions,87,86.14,0.86,1.0033,0.87
+22052,Tyler Badie,HB,Denver Broncos,69,68.12,0.88,0.9713,0.86
+4735,Ale Kaho,MIKE,Washington Commanders,65,64.15,0.85,1.0083,0.86
+4723,Zavier Scott,HB,Chicago Bears,70,69.12,0.88,0.9713,0.86
+11079,DeMarcus Lawrence,LEDG,Seattle Seahawks,87,86.12,0.88,0.9795,0.86
+15087,Arian Smith,WR,NY Jets,68,67.13,0.87,0.9769,0.85
+2402,Ameer Abdullah,HB,Jacksonville Jaguars,73,72.12,0.88,0.9713,0.85
+22706,Joey Porter Jr,CB,Dallas Cowboys,87,86.13,0.87,0.9856,0.85
+23125,Jovaughn Gwyn,C,Baltimore Ravens,70,69.18,0.82,1.0277,0.85
+22203,D'Marco Jackson,WILL,Chicago Bears,71,70.17,0.83,1.0199,0.85
+1108,Khristian Boyd,DT,New Orleans Saints,72,71.16,0.84,1.0033,0.84
+23142,Tavius Robinson,LEDG,Baltimore Ravens,74,73.15,0.85,0.9795,0.84
+1808,Emmanuel McNeil-Warren,FS,Cleveland Browns,78,77.16,0.84,0.9993,0.84
+21029,Tyler Huntley,QB,Baltimore Ravens,69,68.19,0.81,1.0343,0.84
+15095,Luther Burden III,WR,Chicago Bears,84,83.14,0.86,0.9769,0.84
+21103,John Simpson,LG,Baltimore Ravens,76,75.18,0.82,1.0191,0.84
+13163,Ronnie Harrison Jr,WILL,Miami Dolphins,71,70.19,0.81,1.0199,0.83
+21490,Tre'von Moehrig,SS,Carolina Panthers,82,81.16,0.84,0.9871,0.83
+23263,Chandler Zavala,LG,Tennessee Titans,64,63.19,0.81,1.0191,0.83
+22443,Sean Rhyan,C,Green Bay Packers,70,69.19,0.81,1.0277,0.83
+22090,Jeremy Ruckert,TE,NY Jets,68,67.21,0.79,1.0484,0.83
+22347,Chigoziem Okonkwo,TE,Washington Commanders,77,76.21,0.79,1.0484,0.83
+23034,JL Skinner,SS,Denver Broncos,66,65.16,0.84,0.9871,0.83
+22483,Ko Kieft,TE,Tampa Bay Buccaneers,65,64.21,0.79,1.0484,0.83
+22242,Jaylen Watson,CB,Los Angeles Rams,81,80.17,0.83,0.9856,0.82
+23348,Nate Adkins,TE,Denver Broncos,64,63.22,0.78,1.0484,0.82
+1397,Dondrea Tillman,REDG,Denver Broncos,70,69.17,0.83,0.9803,0.82
+14778,Cam Ward,QB,Tennessee Titans,77,76.21,0.79,1.0343,0.82
+15237,Mason Graham,DT,Cleveland Browns,82,81.19,0.81,1.0033,0.81
+15207,Cam Jackson,DT,Carolina Panthers,70,69.19,0.81,1.0033,0.81
+21019,Grant Delpit,SS,Cleveland Browns,82,81.18,0.82,0.9871,0.81
+23123,Jon Gaines II,RG,Arizona Cardinals,70,69.18,0.82,0.9889,0.81
+15274,Nick Martin,WILL,San Francisco 49ers,71,70.22,0.78,1.0199,0.8
+4678,Johnathan Edwards,CB,Indianapolis Colts,67,66.19,0.81,0.9856,0.8
+1891,Jake Golday,WILL,Minnesota Vikings,74,73.22,0.78,1.0199,0.8
+22700,Nolan Smith Jr,LEDG,Philadelphia Eagles,81,80.18,0.82,0.9795,0.8
+21408,Del'Shawn Phillips,SAM,Los Angeles Chargers,73,72.25,0.75,1.0676,0.8
+14708,Cooper Beebe,C,Dallas Cowboys,80,79.24,0.76,1.0277,0.79
+22934,Keeanu Benton,DT,Pittsburgh Steelers,77,76.21,0.79,1.0033,0.79
+14960,Cam Hart,CB,Los Angeles Chargers,73,72.2,0.8,0.9856,0.79
+14904,Payton Wilson,WILL,Pittsburgh Steelers,79,78.23,0.77,1.0199,0.79
+23151,Tyrus Wheat,LEDG,Detroit Lions,65,64.19,0.81,0.9795,0.79
+20693,Blake Cashman,MIKE,Minnesota Vikings,91,90.23,0.77,1.0083,0.78
+14628,MarShawn Lloyd,HB,Green Bay Packers,73,72.2,0.8,0.9713,0.78
+14932,Quinyon Mitchell,CB,Philadelphia Eagles,89,88.21,0.79,0.9856,0.78
+16276,Chandler Rivers,CB,Baltimore Ravens,71,70.21,0.79,0.9856,0.78
+21517,Greg Rousseau,LEDG,Buffalo Bills,93,92.21,0.79,0.9795,0.77
+21555,Trey Lance,QB,Los Angeles Chargers,64,63.26,0.74,1.0343,0.77
+2279,Andrew DePaola,LS,Minnesota Vikings,80,79.29,0.71,1.0836,0.77
+14657,Ricky Pearsall,WR,San Francisco 49ers,80,79.21,0.79,0.9769,0.77
+13113,Calvin Ridley,WR,Tennessee Titans,78,77.22,0.78,0.9769,0.76
+22914,Myles Murphy,LEDG,Cincinnati Bengals,74,73.23,0.77,0.9795,0.76
+22084,Bo Melton,WR,Green Bay Packers,72,71.22,0.78,0.9769,0.76
+16262,Kaleb Elarms-Orr,WILL,Buffalo Bills,71,70.26,0.74,1.0199,0.76
+16297,Gabe Jacas,LEDG,New England Patriots,79,78.22,0.78,0.9795,0.76
+17860,Ted Karras,C,Cincinnati Bengals,75,74.26,0.74,1.0277,0.76
+15284,Jacob Parrish,CB,Tampa Bay Buccaneers,81,80.22,0.78,0.9856,0.76
+20490,Justice Hill,HB,Baltimore Ravens,78,77.23,0.77,0.9713,0.75
+22137,Cole Strange,LG,Los Angeles Chargers,71,70.26,0.74,1.0191,0.75
+15019,Anthony Gould,WR,Indianapolis Colts,70,69.23,0.77,0.9769,0.75
+10697,Cameron Jordan,REDG,New Orleans Saints,79,78.24,0.76,0.9803,0.75
+12600,Jermaine Eluemunor,RT,NY Giants,83,82.26,0.74,1.0034,0.74
+20523,Dawson Knox,TE,Buffalo Bills,76,75.29,0.71,1.0484,0.74
+13085,Saquon Barkley,HB,Philadelphia Eagles,89,88.24,0.76,0.9713,0.74
+1832,Germie Bernard,WR,Pittsburgh Steelers,75,74.24,0.76,0.9769,0.74
+21100,Ben Bartch,LG,Detroit Lions,72,71.27,0.73,1.0191,0.74
+15290,Benjamin Morrison,CB,Tampa Bay Buccaneers,75,74.25,0.75,0.9856,0.74
+22086,Calvin Austin,WR,NY Giants,75,74.24,0.76,0.9769,0.74
+22566,Malik Davis,HB,Dallas Cowboys,73,72.24,0.76,0.9713,0.74
+16401,Nick Barrett,DT,Los Angeles Chargers,70,69.27,0.73,1.0033,0.73
+15224,Omarr Norman-Lott,DT,Kansas City Chiefs,71,70.27,0.73,1.0033,0.73
+20991,K'Lavon Chaisson,REDG,Washington Commanders,75,74.27,0.73,0.9803,0.72
+22454,Jonathan Ford,DT,Green Bay Packers,63,62.28,0.72,1.0033,0.72
+1813,Kamari Ramsey,FS,Houston Texans,72,71.28,0.72,0.9993,0.72
+10224,Kevin Jobity Jr,DT,Pittsburgh Steelers,66,65.28,0.72,1.0033,0.72
+15328,Maxwell Hairston,CB,Buffalo Bills,74,73.27,0.73,0.9856,0.72
+16279,Wesley Williams,REDG,Jacksonville Jaguars,73,72.26,0.74,0.9803,0.72
+14802,Kurtis Rourke,QB,San Francisco 49ers,63,62.31,0.69,1.0343,0.71
+10170,Ja'Kobi Lane,WR,Baltimore Ravens,72,71.27,0.73,0.9769,0.71
+14712,Blake Fisher,LT,Houston Texans,70,69.29,0.71,0.9955,0.71
+15217,Vernon Broughton,DT,New Orleans Saints,70,69.29,0.71,1.0033,0.71
+21023,Xavier McKinney,SS,Green Bay Packers,92,91.29,0.71,0.9871,0.7
+16318,Barion Brown,WR,New Orleans Saints,70,69.28,0.72,0.9769,0.7
+21697,Michael Carter II,FS,Philadelphia Eagles,74,73.3,0.7,0.9993,0.7
+14663,Jacob Cowing,WR,San Francisco 49ers,71,70.29,0.71,0.9769,0.7
+23054,Kei'Trel Clark,CB,Arizona Cardinals,74,73.29,0.71,0.9856,0.7
+14999,Sione Vaki,HB,Detroit Lions,69,68.28,0.72,0.9713,0.7
+22858,Cody Mauch,RG,Tampa Bay Buccaneers,79,78.3,0.7,0.9889,0.69
+1096,Qwan'tez Stiggers,CB,NY Jets,68,67.3,0.7,0.9856,0.69
+15220,Tim Smith,DT,Indianapolis Colts,67,66.31,0.69,1.0033,0.69
+22190,Brian Asamoah II,MIKE,Atlanta Falcons,66,65.31,0.69,1.0083,0.69
+14734,Nathan Thomas,LT,Houston Texans,66,65.3,0.7,0.9955,0.69
+4742,Austin Ajiake,WILL,Indianapolis Colts,68,67.33,0.67,1.0199,0.69
+14883,Jaylen Harrell,LEDG,Tennessee Titans,66,65.31,0.69,0.9795,0.68
+15268,Jihaad Campbell,MIKE,Philadelphia Eagles,79,78.32,0.68,1.0083,0.68
+16185,Sonny Styles,MIKE,Washington Commanders,82,81.33,0.67,1.0083,0.68
+1863,Zion Young,LEDG,Baltimore Ravens,76,75.31,0.69,0.9795,0.68
+12562,T.J. Watt,LEDG,Pittsburgh Steelers,96,95.31,0.69,0.9795,0.67
+1873,Eli Heidenreich,HB,Pittsburgh Steelers,69,68.31,0.69,0.9713,0.67
+1378,David Martin-Robinson,TE,Tennessee Titans,62,61.36,0.64,1.0484,0.67
+21476,Micah Parsons,REDG,Green Bay Packers,98,97.32,0.68,0.9803,0.67
+22131,Chris Paul,LG,Washington Commanders,73,72.34,0.66,1.0191,0.67
+1092,Jacob Monk,RG,Green Bay Packers,66,65.33,0.67,0.9889,0.66
+22990,Eku Leota,LEDG,Arizona Cardinals,62,61.33,0.67,0.9795,0.66
+2099,Shelby Harris,DT,NY Giants,77,76.34,0.66,1.0033,0.66
+28329,Joe Flacco,QB,Cincinnati Bengals,71,70.37,0.63,1.0343,0.66
+21466,Andre Cisco,SS,Detroit Lions,77,76.33,0.67,0.9871,0.66
+15004,Will Reichard,K,Minnesota Vikings,84,83.32,0.68,0.9575,0.65
+22835,Josh Whyle,TE,Green Bay Packers,69,68.38,0.62,1.0484,0.65
+15175,JT Tuimoloau,REDG,Indianapolis Colts,74,73.34,0.66,0.9803,0.65
+1732,David Quessenberry,LT,Los Angeles Rams,69,68.35,0.65,0.9955,0.65
+23354,Dylan Cook,RT,Pittsburgh Steelers,65,64.35,0.65,1.0034,0.65
+21925,Evan McPherson,K,Cincinnati Bengals,84,83.32,0.68,0.9575,0.65
+14860,McKinnley Jackson,DT,San Francisco 49ers,69,68.35,0.65,1.0033,0.65
+15170,Jared Wilson,C,New England Patriots,76,75.37,0.63,1.0277,0.65
+22273,Cam Jurgens,C,Baltimore Ravens,75,74.37,0.63,1.0277,0.65
+13466,Sebastian Joseph-Day,DT,Pittsburgh Steelers,78,77.36,0.64,1.0033,0.65
+12641,Dan Feeney,C,Tampa Bay Buccaneers,68,67.38,0.62,1.0277,0.64
+17656,Jonathan Bullard,DT,Dallas Cowboys,72,71.36,0.64,1.0033,0.64
+20730,E.J. Speed,SAM,Houston Texans,75,74.4,0.6,1.0676,0.64
+20915,Jordan Love,QB,Green Bay Packers,90,89.38,0.62,1.0343,0.64
+23278,Lew Nichols,HB,Pittsburgh Steelers,63,62.34,0.66,0.9713,0.64
+14638,Rasheen Ali,HB,Baltimore Ravens,69,68.35,0.65,0.9713,0.63
+13468,Foyesade Oluokun,MIKE,Jacksonville Jaguars,87,86.37,0.63,1.0083,0.63
+14956,Jarrian Jones,CB,Jacksonville Jaguars,77,76.37,0.63,0.9856,0.62
+21016,Alohi Gilman,FS,Kansas City Chiefs,80,79.38,0.62,0.9993,0.62
+23087,Rejzohn Wright,CB,New Orleans Saints,65,64.37,0.63,0.9856,0.62
+22870,Atonio Mafi,LG,Tennessee Titans,62,61.39,0.61,1.0191,0.62
+21001,Willie Gay Jr,SAM,Miami Dolphins,72,71.43,0.57,1.0676,0.61
+21000,Isaiah Simmons,FS,Carolina Panthers,72,71.39,0.61,0.9993,0.61
+13199,Poona Ford,DT,Los Angeles Rams,83,82.39,0.61,1.0033,0.61
+22105,Abraham Lucas,RT,Seattle Seahawks,84,83.39,0.61,1.0034,0.61
+15311,Marcus Harris,CB,Tennessee Titans,71,70.38,0.62,0.9856,0.61
+21365,Aaron Brewer,C,Miami Dolphins,89,88.4,0.6,1.0277,0.61
+16347,KC Concepcion Jr,WR,Cleveland Browns,80,79.37,0.63,0.9769,0.61
+22191,Micah McFadden,MIKE,NY Giants,76,75.4,0.6,1.0083,0.61
+5000,Cole Payton,QB,Philadelphia Eagles,67,66.42,0.58,1.0343,0.6
+14645,Rome Odunze,WR,Chicago Bears,85,84.38,0.62,0.9769,0.6
+22688,C.J. Stroud,QB,Houston Texans,89,88.42,0.58,1.0343,0.6
+23286,Chris Stoll,LS,Seattle Seahawks,62,61.45,0.55,1.0836,0.6
+22884,Jordan McFadden,LG,Chicago Bears,66,65.43,0.57,1.0191,0.59
+17912,Jake Brendel,C,San Francisco 49ers,81,80.42,0.58,1.0277,0.59
+23360,Brady Russell,FB,Seattle Seahawks,65,64.43,0.57,1.0256,0.58
+22661,Sam Okuayinonu,LEDG,San Francisco 49ers,68,67.41,0.59,0.9795,0.58
+2549,Grady Jarrett,DT,Chicago Bears,81,80.42,0.58,1.0033,0.58
+22298,Matt Henningsen,DT,Denver Broncos,68,67.43,0.57,1.0033,0.58
+16243,Colton Hood,CB,NY Giants,75,74.42,0.58,0.9856,0.58
+22099,Nick Muse,TE,Atlanta Falcons,62,61.45,0.55,1.0484,0.58
+22973,Tyree Wilson,LEDG,New Orleans Saints,73,72.41,0.59,0.9795,0.58
+13467,Tremon Smith,CB,Houston Texans,68,67.42,0.58,0.9856,0.57
+1089,Jaylon Carlies,WILL,Indianapolis Colts,69,68.44,0.56,1.0199,0.57
+22217,Joshua Williams,CB,Tennessee Titans,73,72.42,0.58,0.9856,0.57
+22893,Anthony Bradford,RG,Seattle Seahawks,72,71.42,0.58,0.9889,0.57
+13169,Donte Jackson,CB,Los Angeles Chargers,81,80.43,0.57,0.9856,0.56
+22487,Christian Benford,CB,Buffalo Bills,80,79.43,0.57,0.9856,0.56
+1429,Chigozie Anusiem,CB,Las Vegas Raiders,65,64.43,0.57,0.9856,0.56
+21930,William Sherman,C,New Orleans Saints,57,56.45,0.55,1.0277,0.56
+22811,Puka Nacua,WR,Los Angeles Rams,98,97.43,0.57,0.9769,0.56
+23003,SirVocea Dennis,MIKE,Tampa Bay Buccaneers,72,71.45,0.55,1.0083,0.56
+16329,Mason Reiger,LEDG,Philadelphia Eagles,66,65.43,0.57,0.9795,0.56
+22852,O'Cyrus Torrence,RG,Buffalo Bills,75,74.43,0.57,0.9889,0.56
+16167,Christen Miller,DT,New Orleans Saints,75,74.44,0.56,1.0033,0.56
+15083,Jordan Watkins,WR,San Francisco 49ers,73,72.42,0.58,0.9769,0.56
+14749,Donovan Jennings,LG,Green Bay Packers,64,63.46,0.54,1.0191,0.55
+20393,Foster Moreau,TE,Houston Texans,72,71.47,0.53,1.0484,0.55
+15010,Tyrone Tracy Jr,HB,NY Giants,78,77.43,0.57,0.9713,0.55
+22452,Delarrin Turner-Yell,FS,Atlanta Falcons,65,64.45,0.55,0.9993,0.55
+15227,Eric Gregory,DT,New England Patriots,64,63.45,0.55,1.0033,0.55
+2528,Dante Fowler Jr,REDG,Seattle Seahawks,75,74.44,0.56,0.9803,0.55
+22401,Chance Campbell,MIKE,Philadelphia Eagles,64,63.46,0.54,1.0083,0.55
+20838,Troy Reeder,WILL,NY Jets,69,68.47,0.53,1.0199,0.54
+16339,Anez Cooper,RG,NY Jets,68,67.45,0.55,0.9889,0.54
+4743,Swayze Bozeman,WILL,Cincinnati Bengals,65,64.47,0.53,1.0199,0.54
+17738,Maliek Collins,DT,Cleveland Browns,78,77.46,0.54,1.0033,0.54
+21764,Pat Surtain II,CB,Denver Broncos,95,94.45,0.55,0.9856,0.54
+14923,Cooper DeJean,CB,Philadelphia Eagles,82,81.45,0.55,0.9856,0.54
+1278,Kameron Johnson,WR,Tampa Bay Buccaneers,64,63.44,0.56,0.9769,0.54
+15320,Justin Walley,CB,Indianapolis Colts,76,75.45,0.55,0.9856,0.54
+15343,Kitan Crawford,FS,Arizona Cardinals,66,65.46,0.54,0.9993,0.54
+14690,Erick All Jr,TE,Cincinnati Bengals,68,67.49,0.51,1.0484,0.54
+10201,Athan Kaliakmanis,QB,Washington Commanders,62,61.49,0.51,1.0343,0.53
+23358,Alex Palczewski,RG,Denver Broncos,70,69.46,0.54,0.9889,0.53
+22331,Bam Knight,HB,Arizona Cardinals,71,70.46,0.54,0.9713,0.53
+22908,Warren McClendon Jr,RT,Los Angeles Rams,73,72.47,0.53,1.0034,0.53
+21846,Ryan Neuzil,C,Baltimore Ravens,85,84.48,0.52,1.0277,0.53
+23283,Kendall Williamson,FS,Los Angeles Chargers,64,63.47,0.53,0.9993,0.53
+10242,Jacob Thomas,FS,Minnesota Vikings,63,62.47,0.53,0.9993,0.53
+1834,Parker Brailsford,C,Cleveland Browns,67,66.49,0.51,1.0277,0.53
+20649,Ashton Dulin,WR,Indianapolis Colts,72,71.46,0.54,0.9769,0.53
+16198,Caleb Downs,SS,Dallas Cowboys,81,80.46,0.54,0.9871,0.53
+21904,Nick Niemann,MIKE,Green Bay Packers,66,65.48,0.52,1.0083,0.53
+20982,Nnamdi Madubuike,DT,Baltimore Ravens,91,90.48,0.52,1.0033,0.52
+15243,Tyrion Ingram-Dawkins,DT,Minnesota Vikings,72,71.48,0.52,1.0033,0.52
+22890,T.J. Bass,LG,Dallas Cowboys,70,69.49,0.51,1.0191,0.52
+15171,Donovan Ezeiruaku,REDG,Dallas Cowboys,77,76.47,0.53,0.9803,0.52
+16163,Dillon Bell,WR,Cleveland Browns,68,67.47,0.53,0.9769,0.52
+15249,Cody Simon,WILL,Arizona Cardinals,70,69.5,0.5,1.0199,0.51
+21286,Derrick Brown,DT,Carolina Panthers,96,95.49,0.51,1.0033,0.51
+16337,Francis Mauigoa,RG,NY Giants,78,77.49,0.51,0.9889,0.51
+22275,Darrell Baker Jr,CB,Miami Dolphins,74,73.48,0.52,0.9856,0.51
+21922,Bobby Brown III,DT,Carolina Panthers,74,73.49,0.51,1.0033,0.51
+14752,Jared Verse,REDG,Cleveland Browns,83,82.48,0.52,0.9803,0.51
+1871,Jermod McCoy,CB,Las Vegas Raiders,74,73.48,0.52,0.9856,0.51
+21993,Chris Williams,DT,Las Vegas Raiders,64,63.5,0.5,1.0033,0.5
+21810,Noah Gray,TE,Kansas City Chiefs,73,72.53,0.47,1.0484,0.5
+14623,Blake Corum,HB,Los Angeles Rams,86,85.49,0.51,0.9713,0.5
+14767,Kris Jenkins Jr,DT,Cincinnati Bengals,74,73.5,0.5,1.0033,0.5
+22104,Daniel Faalele,RT,Jacksonville Jaguars,72,71.5,0.5,1.0034,0.5
+21544,Aaron Banks,LG,Green Bay Packers,73,72.51,0.49,1.0191,0.5
+4842,Gregory Desrosiers Jr,HB,Los Angeles Chargers,66,65.49,0.51,0.9713,0.5
+1172,Nick Gargiulo,LG,Denver Broncos,66,65.51,0.49,1.0191,0.5
+14730,Brandon Coleman,LT,Washington Commanders,75,74.5,0.5,0.9955,0.5
+21562,Brevin Jordan,TE,Houston Texans,67,66.52,0.48,1.0484,0.5
+20998,Kenneth Murray Jr,MIKE,Houston Texans,66,65.52,0.48,1.0083,0.49
+13845,Andrew Wylie,RG,Washington Commanders,75,74.51,0.49,0.9889,0.49
+2772,Jason Myers,K,Seattle Seahawks,83,82.49,0.51,0.9575,0.49
+22069,Treylon Burks,WR,Washington Commanders,75,74.51,0.49,0.9769,0.48
+23137,John Ojukwu,LT,Philadelphia Eagles,61,60.52,0.48,0.9955,0.48
+21923,Chris Rumph II,REDG,New Orleans Saints,69,68.51,0.49,0.9803,0.48
+15163,Josh Conerly Jr,RT,Washington Commanders,74,73.52,0.48,1.0034,0.48
+12552,Mitchell Trubisky,QB,Tennessee Titans,65,64.54,0.46,1.0343,0.48
+17776,Isaac Seumalo,LG,Arizona Cardinals,79,78.53,0.47,1.0191,0.48
+15068,Jaylin Lane,WR,Washington Commanders,75,74.51,0.49,0.9769,0.48
+21551,Creed Humphrey,C,Kansas City Chiefs,96,95.53,0.47,1.0277,0.48
+1867,Malik Muhammad II,CB,Chicago Bears,73,72.52,0.48,0.9856,0.47
+21765,Christian Barmore,DT,Houston Texans,77,76.53,0.47,1.0033,0.47
+22383,Brock Purdy,QB,San Francisco 49ers,96,95.54,0.46,1.0343,0.47
+14916,Jordan Magee,WILL,Washington Commanders,68,67.54,0.46,1.0199,0.47
+22274,Tyler Linderbaum,C,Las Vegas Raiders,88,87.55,0.45,1.0277,0.47
+16172,CJ Allen,MIKE,Indianapolis Colts,73,72.54,0.46,1.0083,0.47
+15240,Joshua Farmer,DT,New England Patriots,71,70.53,0.47,1.0033,0.47
+22951,Jalen Redmond,DT,Minnesota Vikings,85,84.53,0.47,1.0033,0.47
+15332,Billy Bowman Jr,CB,Atlanta Falcons,73,72.54,0.46,0.9856,0.46
+16182,Kayden McDonald,DT,Houston Texans,74,73.54,0.46,1.0033,0.46
+1124,Ryan Flournoy,WR,Dallas Cowboys,77,76.53,0.47,0.9769,0.46
+23028,Garrett Williams,SS,Arizona Cardinals,77,76.53,0.47,0.9871,0.46
+20526,Andrew Beck,FB,NY Jets,68,67.55,0.45,1.0256,0.46
+14666,Luke McCaffrey,WR,Washington Commanders,72,71.53,0.47,0.9769,0.46
+22123,Cade Mays,C,Detroit Lions,74,73.55,0.45,1.0277,0.46
+14951,Jaden Hicks,SS,Kansas City Chiefs,76,75.54,0.46,0.9871,0.45
+16152,Jacory Croskey-Merritt,HB,Washington Commanders,81,80.53,0.47,0.9713,0.45
+15055,Jack Bech,WR,Las Vegas Raiders,74,73.54,0.46,0.9769,0.45
+21760,Jaylen Waddle,WR,Denver Broncos,84,83.54,0.46,0.9769,0.45
+21903,Isaiah McDuffie,SAM,Green Bay Packers,78,77.58,0.42,1.0676,0.45
+21267,Brandon Jones,FS,Denver Broncos,84,83.55,0.45,0.9993,0.45
+14649,Adonai Mitchell,WR,NY Jets,77,76.54,0.46,0.9769,0.45
+13013,Storm Norton,LT,Atlanta Falcons,63,62.55,0.45,0.9955,0.45
+13588,Austin Schlottmann,C,Tennessee Titans,68,67.56,0.44,1.0277,0.45
+22855,Dawand Jones,LT,Cleveland Browns,68,67.55,0.45,0.9955,0.45
+22150,Sam Williams,REDG,Cleveland Browns,73,72.55,0.45,0.9803,0.44
+22864,Justin Dedich,RG,Los Angeles Rams,67,66.55,0.45,0.9889,0.44
+1125,Jarrett Kingston,LG,Miami Dolphins,68,67.57,0.43,1.0191,0.44
+15248,Danny Stutsman,MIKE,New Orleans Saints,72,71.56,0.44,1.0083,0.44
+15099,Elic Ayomanor,WR,Tennessee Titans,76,75.55,0.45,0.9769,0.44
+20699,Andrew Van Ginkel,REDG,Minnesota Vikings,85,84.56,0.44,0.9803,0.43
+21533,Sam Cosmi,RG,Washington Commanders,91,90.57,0.43,0.9889,0.43
+22689,Anthony Richardson Sr,QB,Indianapolis Colts,68,67.58,0.42,1.0343,0.43
+15238,Kenneth Grant,DT,Miami Dolphins,74,73.58,0.42,1.0033,0.43
+21587,Nico Collins,WR,Houston Texans,89,88.56,0.44,0.9769,0.43
+16419,Chase Bisontis,RG,Arizona Cardinals,75,74.56,0.44,0.9889,0.43
+22450,Percy Butler,FS,Washington Commanders,70,69.57,0.43,0.9993,0.43
+21786,Brandin Echols,CB,Pittsburgh Steelers,75,74.56,0.44,0.9856,0.43
+16281,Hezekiah Masses,CB,Las Vegas Raiders,73,72.57,0.43,0.9856,0.42
+15297,Denzel Burke,CB,Arizona Cardinals,73,72.58,0.42,0.9856,0.42
+20329,Jake Browning,QB,Los Angeles Chargers,67,66.6,0.4,1.0343,0.42
+16311,Domonique Orange,DT,Minnesota Vikings,72,71.58,0.42,1.0033,0.42
+22164,Jordan Davis,DT,Jacksonville Jaguars,81,80.58,0.42,1.0033,0.42
+22619,Jake Tonges,TE,San Francisco 49ers,72,71.61,0.39,1.0484,0.41
+12527,Malik Hooker,FS,Dallas Cowboys,76,75.59,0.41,0.9993,0.41
+20747,Nick Scott,FS,Carolina Panthers,75,74.59,0.41,0.9993,0.41
+20551,Rashan Gary,LEDG,Dallas Cowboys,77,76.59,0.41,0.9795,0.4
+13391,Michael Dickson,P,Seattle Seahawks,85,84.59,0.41,0.96,0.4
+4708,Corey Bullock,LG,Carolina Panthers,64,63.6,0.4,1.0191,0.4
+23078,Starling Thomas V,CB,Arizona Cardinals,73,72.6,0.4,0.9856,0.4
+16177,Tommy Doman Jr,P,Buffalo Bills,76,75.58,0.42,0.96,0.4
+21631,Trey Sermon,HB,Atlanta Falcons,66,65.6,0.4,0.9713,0.39
+22334,Isiah Pacheco,HB,Detroit Lions,75,74.6,0.4,0.9713,0.39
+13463,Jacob Martin,LEDG,Tennessee Titans,76,75.6,0.4,0.9795,0.39
+2200,Cairo Santos,K,Chicago Bears,78,77.6,0.4,0.9575,0.39
+4726,Jahdae Walker,WR,Chicago Bears,69,68.6,0.4,0.9769,0.39
+15287,Trey Amos,CB,Washington Commanders,78,77.6,0.4,0.9856,0.39
+14704,Jackson Powers-Johnson,RG,Las Vegas Raiders,78,77.62,0.38,0.9889,0.38
+14621,Jonathon Brooks,HB,Carolina Panthers,75,74.61,0.39,0.9713,0.38
+14795,Riley Leonard,QB,Indianapolis Colts,67,66.63,0.37,1.0343,0.38
+20835,Joey Slye,K,Tennessee Titans,75,74.61,0.39,0.9575,0.38
+21821,Kayode Awosika,RG,Los Angeles Chargers,64,63.62,0.38,0.9889,0.38
+21451,Jaycee Horn,CB,Carolina Panthers,87,86.61,0.39,0.9856,0.38
+10852,Aaron Donald,DT,Los Angeles Rams,94,93.62,0.38,1.0033,0.38
+15367,Jeremy Crawshaw,P,Denver Broncos,82,81.61,0.39,0.96,0.38
+2335,Tress Way,P,Washington Commanders,74,73.61,0.39,0.96,0.38
+16369,Eli Raridon,TE,New England Patriots,72,71.64,0.36,1.0484,0.38
+22500,Daniel Hardy,LEDG,Chicago Bears,67,66.62,0.38,0.9795,0.37
+22128,Dylan Parham,LG,NY Jets,79,78.64,0.36,1.0191,0.37
+22944,Ali Gaye,REDG,Houston Texans,66,65.62,0.38,0.9803,0.37
+15008,Tory Taylor,P,Chicago Bears,75,74.62,0.38,0.96,0.37
+12387,Kyle Van Noy,REDG,Minnesota Vikings,80,79.62,0.38,0.9803,0.37
+22926,Lukas Van Ness,LEDG,Green Bay Packers,83,82.62,0.38,0.9795,0.37
+4788,Melvin Smith Jr.,CB,Kansas City Chiefs,64,63.63,0.37,0.9856,0.37
+1104,Jamal Hill,WILL,Atlanta Falcons,66,65.64,0.36,1.0199,0.37
+16180,Joe Royer,TE,Cleveland Browns,66,65.66,0.34,1.0484,0.36
+22185,Damone Clark,MIKE,Detroit Lions,71,70.64,0.36,1.0083,0.36
+15072,Tez Johnson,WR,Tampa Bay Buccaneers,73,72.63,0.37,0.9769,0.36
+1317,Joe Andreessen,MIKE,Buffalo Bills,69,68.65,0.35,1.0083,0.36
+15225,Yahya Black,DT,Pittsburgh Steelers,68,67.64,0.36,1.0033,0.36
+12835,Grover Stewart,DT,Indianapolis Colts,83,82.65,0.35,1.0033,0.35
+22913,Michael Jurgens,C,Minnesota Vikings,62,61.66,0.34,1.0277,0.35
+15204,Tyleik Williams,DT,Detroit Lions,78,77.65,0.35,1.0033,0.35
+22195,Jack Sanborn,MIKE,Chicago Bears,71,70.65,0.35,1.0083,0.35
+15061,Kyle Williams,WR,New England Patriots,73,72.64,0.36,0.9769,0.35
+22377,Dareke Young,WR,Las Vegas Raiders,66,65.64,0.36,0.9769,0.35
+4710,Josh Fryar,LT,Arizona Cardinals,63,62.66,0.34,0.9955,0.34
+11807,Josh Harris,LS,Los Angeles Chargers,81,80.69,0.31,1.0836,0.34
+21870,Kingsley Enagbare,REDG,NY Jets,75,74.66,0.34,0.9803,0.34
+1329,Bill Murray,LG,Los Angeles Rams,65,64.67,0.33,1.0191,0.34
+14866,Tyler Davis,DT,Los Angeles Rams,74,73.66,0.34,1.0033,0.34
+14912,Jaylan Ford,MIKE,New Orleans Saints,67,66.66,0.34,1.0083,0.34
+21663,Damar Hamlin,FS,Buffalo Bills,73,72.66,0.34,0.9993,0.34
+14965,Jaylin Simpson,CB,Miami Dolphins,68,67.66,0.34,0.9856,0.34
+23368,Tommy DeVito,QB,New England Patriots,66,65.68,0.32,1.0343,0.33
+14702,Patrick Paul,LT,Miami Dolphins,79,78.66,0.34,0.9955,0.33
+14632,Jaylen Wright,HB,Miami Dolphins,72,71.66,0.34,0.9713,0.33
+22402,Nakobe Dean,MIKE,Las Vegas Raiders,80,79.67,0.33,1.0083,0.33
+13241,Da'Shawn Hand,DT,Atlanta Falcons,74,73.67,0.33,1.0033,0.33
+15351,Hunter Wohler,SS,Indianapolis Colts,65,64.67,0.33,0.9871,0.33
+21891,Khyiris Tonga,DT,Kansas City Chiefs,73,72.67,0.33,1.0033,0.33
+20972,Cesar Ruiz,RG,New Orleans Saints,79,78.67,0.33,0.9889,0.33
+16310,Tyler Onyedim,DT,Denver Broncos,73,72.68,0.32,1.0033,0.32
+16173,Marlin Klein,TE,Houston Texans,64,63.7,0.3,1.0484,0.32
+21648,Trey Smith,RG,Kansas City Chiefs,93,92.68,0.32,0.9889,0.32
+22162,Micheal Clemons,LEDG,Indianapolis Colts,71,70.68,0.32,0.9795,0.32
+4805,Kapena Gushiken,CB,Indianapolis Colts,65,64.68,0.32,0.9856,0.32
+16265,Cade Klubnik,QB,NY Jets,67,66.69,0.31,1.0343,0.32
+22682,Christian Elliss,WILL,New England Patriots,83,82.69,0.31,1.0199,0.31
+15244,Jordan Phillips,DT,Miami Dolphins,71,70.69,0.31,1.0033,0.31
+12622,Dion Dawkins,LT,Buffalo Bills,89,88.69,0.31,0.9955,0.31
+1857,Lee Hunter,DT,Carolina Panthers,76,75.69,0.31,1.0033,0.31
+22249,Connor Heyward,FB,Las Vegas Raiders,74,73.69,0.31,1.0256,0.31
+21905,Amen Ogbongbemiga,WILL,Detroit Lions,59,58.69,0.31,1.0199,0.31
+15059,Jaylin Noel,WR,Houston Texans,75,74.69,0.31,0.9769,0.31
+15357,Malaki Starks,SS,Baltimore Ravens,78,77.69,0.31,0.9871,0.3
+1330,Ryan Rehkow,P,Cincinnati Bengals,75,74.68,0.32,0.96,0.3
+15223,Tonka Hemingway,DT,Las Vegas Raiders,68,67.7,0.3,1.0033,0.3
+14713,Dominick Puni,RG,San Francisco 49ers,87,86.7,0.3,0.9889,0.3
+15260,Bam Martin-Scott,WILL,Carolina Panthers,63,62.72,0.28,1.0199,0.29
+13104,Daron Payne,DT,Washington Commanders,84,83.71,0.29,1.0033,0.29
+22228,Jaquan Brisker,SS,Pittsburgh Steelers,80,79.71,0.29,0.9871,0.29
+4755,Kevin Knowles,CB,Tampa Bay Buccaneers,64,63.71,0.29,0.9856,0.29
+21889,T.J. Slaton Jr,DT,Cincinnati Bengals,70,69.71,0.29,1.0033,0.29
+14714,Matt Goncalves,RG,Indianapolis Colts,78,77.71,0.29,0.9889,0.29
+16331,Jaishawn Barham,WILL,Dallas Cowboys,74,73.73,0.27,1.0199,0.28
+15131,John Williams,LT,Green Bay Packers,62,61.72,0.28,0.9955,0.28
+22096,Charlie Kolar,TE,Los Angeles Chargers,68,67.73,0.27,1.0484,0.28
+22439,Ikem Ekwonu,LT,Carolina Panthers,80,79.72,0.28,0.9955,0.28
+12664,James Conner,HB,Arizona Cardinals,78,77.71,0.29,0.9713,0.28
+22180,Logan Hall,REDG,Houston Texans,74,73.73,0.27,0.9803,0.27
+16149,Marcus Bryant,LT,New England Patriots,64,63.73,0.27,0.9955,0.27
+20975,Matt Hennessy,C,Dallas Cowboys,67,66.74,0.26,1.0277,0.26
+20599,Byron Murphy Jr,CB,Minnesota Vikings,90,89.73,0.27,0.9856,0.26
+16308,Beau Stephens,LG,Seattle Seahawks,70,69.74,0.26,1.0191,0.26
+20640,Travis Homer,HB,Pittsburgh Steelers,68,67.74,0.26,0.9713,0.26
+16237,Dominic Zvada,K,NY Giants,75,74.73,0.27,0.9575,0.26
+22924,Calijah Kancey,DT,Tampa Bay Buccaneers,77,76.74,0.26,1.0033,0.26
+16229,Genesis Smith,SS,Los Angeles Chargers,72,71.74,0.26,0.9871,0.26
+5003,Bryce Lance,WR,New Orleans Saints,70,69.74,0.26,0.9769,0.26
+16204,West Weeks,MIKE,Indianapolis Colts,62,61.75,0.25,1.0083,0.25
+15355,Alijah Clark,FS,Dallas Cowboys,65,64.75,0.25,0.9993,0.25
+1122,Dylan Laube,HB,Las Vegas Raiders,68,67.74,0.26,0.9713,0.25
+22849,Broderick Jones,LT,Dallas Cowboys,71,70.75,0.25,0.9955,0.25
+12607,Deatrich Wise Jr,DT,Washington Commanders,75,74.75,0.25,1.0033,0.25
+15063,Savion Williams,WR,Green Bay Packers,70,69.74,0.26,0.9769,0.25
+22703,Jalen Carter,DT,Philadelphia Eagles,86,85.75,0.25,1.0033,0.25
+22882,Tyler Steen,RG,Philadelphia Eagles,75,74.75,0.25,0.9889,0.25
+16176,Jimmy Rolder,MIKE,Detroit Lions,69,68.76,0.24,1.0083,0.24
+15005,Joshua Karty,K,Los Angeles Rams,72,71.75,0.25,0.9575,0.24
+22388,Matt Araiza,P,Kansas City Chiefs,75,74.74,0.26,0.96,0.24
+16151,Korie Black,CB,NY Giants,68,67.75,0.25,0.9856,0.24
+13116,Mike McGlinchey,RT,Denver Broncos,82,81.76,0.24,1.0034,0.24
+2604,Bradley Pinion,P,Miami Dolphins,77,76.75,0.25,0.96,0.24
+22960,Dante Stills,DT,Arizona Cardinals,71,70.76,0.24,1.0033,0.24
+20549,Jeffery Simmons,DT,Chicago Bears,97,96.76,0.24,1.0033,0.24
+13872,Mo Alie-Cox,TE,Indianapolis Colts,71,70.77,0.23,1.0484,0.24
+21435,Teair Tart,DT,Los Angeles Chargers,77,76.76,0.24,1.0033,0.24
+20411,Montez Sweat,LEDG,Chicago Bears,82,81.75,0.25,0.9795,0.24
+21654,Josh Myers,C,NY Jets,76,75.78,0.22,1.0277,0.23
+15141,Caleb Rogers,C,Las Vegas Raiders,67,66.78,0.22,1.0277,0.23
+23339,Emari Demercado,HB,Houston Texans,69,68.77,0.23,0.9713,0.23
+23081,Sydney Brown,SS,Atlanta Falcons,73,72.77,0.23,0.9871,0.23
+14812,Bhayshul Tuten,HB,Jacksonville Jaguars,83,82.77,0.23,0.9713,0.23
+13710,Jonathan Owens,FS,Indianapolis Colts,71,70.77,0.23,0.9993,0.23
+22092,Isaiah Likely,TE,NY Giants,88,87.78,0.22,1.0484,0.23
+21649,Spencer Brown,RT,Buffalo Bills,84,83.78,0.22,1.0034,0.23
+15221,CJ West,DT,San Francisco 49ers,69,68.77,0.23,1.0033,0.23
+22998,Henry To'oTo'o,WILL,Houston Texans,75,74.77,0.23,1.0199,0.23
+22236,Damarri Mathis,CB,Cleveland Browns,70,69.77,0.23,0.9856,0.23
+1816,J. Michael Sturdivant,WR,Green Bay Packers,68,67.76,0.24,0.9769,0.23
+22929,Colby Wooden,DT,New Orleans Saints,70,69.78,0.22,1.0033,0.22
+12863,Harrison Butker,K,Kansas City Chiefs,75,74.77,0.23,0.9575,0.22
+21170,Tyler Bass,K,Buffalo Bills,74,73.77,0.23,0.9575,0.22
+14665,Malik Washington,WR,Miami Dolphins,73,72.78,0.22,0.9769,0.22
+14939,Calen Bullock,FS,Houston Texans,78,77.78,0.22,0.9993,0.22
+22921,Gervon Dexter Sr,DT,Atlanta Falcons,82,81.78,0.22,1.0033,0.22
+14653,Devontez Walker,WR,Baltimore Ravens,71,70.77,0.23,0.9769,0.22
+15216,Jared Harrison-Hunte,DT,Arizona Cardinals,64,63.78,0.22,1.0033,0.22
+21532,Brady Christensen,RG,Carolina Panthers,76,75.79,0.21,0.9889,0.21
+10179,Matt Hibner,TE,Baltimore Ravens,66,65.8,0.2,1.0484,0.21
+21196,Kevin Dotson,RG,Los Angeles Rams,90,89.78,0.22,0.9889,0.21
+1885,Antonio Williams,WR,Washington Commanders,79,78.79,0.21,0.9769,0.21
+14850,Ruke Orhorhoro,DT,Jacksonville Jaguars,73,72.79,0.21,1.0033,0.21
+14894,Dallas Turner,LEDG,Minnesota Vikings,84,83.78,0.22,0.9795,0.21
+1887,David Bailey,REDG,NY Jets,85,84.78,0.22,0.9803,0.21
+15098,Isaiah Bond,WR,Cleveland Browns,69,68.78,0.22,0.9769,0.21
+15143,Seth McLaughlin,C,Detroit Lions,64,63.8,0.2,1.0277,0.21
+23086,Darrell Luter Jr,CB,Las Vegas Raiders,69,68.79,0.21,0.9856,0.21
+22283,Ja'Sir Taylor,CB,Cincinnati Bengals,71,70.8,0.2,0.9856,0.2
+15057,Jayden Higgins,WR,Houston Texans,77,76.8,0.2,0.9769,0.2
+20548,Ed Oliver,DT,Buffalo Bills,82,81.8,0.2,1.0033,0.2
+21116,Matt Peart,LT,Denver Broncos,67,66.79,0.21,0.9955,0.2
+20940,Jerry Jeudy,WR,Cleveland Browns,79,78.8,0.2,0.9769,0.2
+4847,Easton Kilty,LG,Indianapolis Colts,64,63.8,0.2,1.0191,0.2
+1416,Spencer Shrader,K,Indianapolis Colts,83,82.79,0.21,0.9575,0.2
+22943,Karl Brooks,DT,Green Bay Packers,72,71.8,0.2,1.0033,0.2
+20481,Mitch Wishnowsky,P,New England Patriots,76,75.79,0.21,0.96,0.2
+12613,Alex Anzalone,WILL,Tampa Bay Buccaneers,80,79.81,0.19,1.0199,0.19
+14684,Theo Johnson,TE,NY Giants,74,73.82,0.18,1.0484,0.19
+22974,Derick Hall,LEDG,Seattle Seahawks,75,74.8,0.2,0.9795,0.19
+10439,Andy Dalton,QB,Atlanta Falcons,70,69.82,0.18,1.0343,0.19
+4629,Branson Combs,WILL,Jacksonville Jaguars,64,63.81,0.19,1.0199,0.19
+21545,Larry Borom,RT,Detroit Lions,70,69.81,0.19,1.0034,0.19
+15241,T.J. Sanders,DT,Buffalo Bills,73,72.81,0.19,1.0033,0.19
+21145,Malik Harrison,MIKE,NY Giants,73,72.82,0.18,1.0083,0.19
+4712,Austen Pleasants,LT,San Francisco 49ers,65,64.81,0.19,0.9955,0.19
+16345,Landon Robinson,DT,Cincinnati Bengals,66,65.81,0.19,1.0033,0.19
+14947,Mike Sainristil,CB,Washington Commanders,75,74.82,0.18,0.9856,0.18
+23117,Jake Andrews,C,Houston Texans,71,70.83,0.17,1.0277,0.18
+17752,Kevin Byard III,FS,New England Patriots,85,84.82,0.18,0.9993,0.18
+22062,Ty Chandler,HB,New Orleans Saints,72,71.81,0.19,0.9713,0.18
+22227,Kerby Joseph,FS,Detroit Lions,88,87.82,0.18,0.9993,0.18
+20843,Gunner Olszewski,WR,NY Giants,66,65.82,0.18,0.9769,0.18
+16390,Max Klare,TE,Los Angeles Rams,70,69.83,0.17,1.0484,0.18
+22460,Malcolm Rodriguez,SAM,Detroit Lions,74,73.84,0.16,1.0676,0.18
+21339,Broderick Washington Jr,DT,Baltimore Ravens,71,70.82,0.18,1.0033,0.18
+22118,Ed Ingram,RG,Houston Texans,77,76.82,0.18,0.9889,0.18
+16391,Ethan Onianwa,RT,Atlanta Falcons,66,65.82,0.18,1.0034,0.18
+22223,Christian Braswell,CB,New Orleans Saints,68,67.81,0.19,0.9856,0.18
+16324,Jaden Dugger,SAM,San Francisco 49ers,69,68.83,0.17,1.0676,0.18
+15242,Deone Walker,DT,Buffalo Bills,78,77.83,0.17,1.0033,0.17
+22755,Hunter Luepke,FB,Dallas Cowboys,73,72.84,0.16,1.0256,0.17
+16374,R Mason Thomas,LEDG,Kansas City Chiefs,77,76.82,0.18,0.9795,0.17
+21109,Ben Bredeson,LG,Tampa Bay Buccaneers,74,73.83,0.17,1.0191,0.17
+14846,Mekhi Wingo,DT,Detroit Lions,70,69.83,0.17,1.0033,0.17
+20366,Chuma Edoga,RT,Baltimore Ravens,68,67.83,0.17,1.0034,0.17
+12493,Kalif Raymond,WR,Chicago Bears,76,75.83,0.17,0.9769,0.17
+10232,Xavier Nwankpa,FS,Kansas City Chiefs,63,62.83,0.17,0.9993,0.17
+20495,A.J. Brown,WR,New England Patriots,86,85.84,0.16,0.9769,0.16
+15348,Jaylen Reed,FS,New England Patriots,69,68.84,0.16,0.9993,0.16
+21652,James Hudson III,LT,Tennessee Titans,63,62.84,0.16,0.9955,0.16
+22737,Chris Rodriguez Jr,HB,Jacksonville Jaguars,74,73.84,0.16,0.9713,0.16
+15167,Jonah Savaiinaea,RG,Miami Dolphins,68,67.84,0.16,0.9889,0.16
+21021,James Pierre,CB,Minnesota Vikings,77,76.84,0.16,0.9856,0.16
+22786,Jayden Reed,WR,Green Bay Packers,79,78.84,0.16,0.9769,0.16
+21457,Greg Newsome II,CB,NY Giants,80,79.84,0.16,0.9856,0.16
+15166,Cameron Williams,LT,Atlanta Falcons,66,65.84,0.16,0.9955,0.15
+13082,Roquan Smith,MIKE,Baltimore Ravens,92,91.85,0.15,1.0083,0.15
+15335,Andrew Mukuba,FS,Philadelphia Eagles,74,73.85,0.15,0.9993,0.15
+16386,Skyler Thomas,FS,Chicago Bears,67,66.85,0.15,0.9993,0.15
+12521,Jonathan Allen,DT,Cincinnati Bengals,87,86.85,0.15,1.0033,0.15
+16289,Austin Barber,RG,Cleveland Browns,76,75.85,0.15,0.9889,0.15
+14691,Brevyn Spann-Ford,TE,Dallas Cowboys,70,69.86,0.14,1.0484,0.15
+15209,Ty Robinson,DT,Philadelphia Eagles,72,71.85,0.15,1.0033,0.15
+23274,Ethan Evans,P,Los Angeles Rams,80,79.85,0.15,0.96,0.15
+21238,Tershawn Wharton,DT,Carolina Panthers,75,74.85,0.15,1.0033,0.15
+13203,Fred Warner,MIKE,San Francisco 49ers,99,98.86,0.14,1.0083,0.15
+1338,Dalton Tucker,LG,Indianapolis Colts,67,66.85,0.15,1.0191,0.15
+15316,Jordan Hancock,SS,Buffalo Bills,70,69.85,0.15,0.9871,0.15
+13259,Josh Sweat,REDG,Arizona Cardinals,84,83.86,0.14,0.9803,0.14
+15151,Torricelli Simpkins III,RG,Carolina Panthers,61,60.86,0.14,0.9889,0.14
+16269,Peter Woods,DT,Kansas City Chiefs,75,74.86,0.14,1.0033,0.14
+11814,Justin Tucker,K,Kansas City Chiefs,76,75.86,0.14,0.9575,0.14
+16415,Bryson Eason,DT,Kansas City Chiefs,65,64.86,0.14,1.0033,0.14
+16417,Albert Regis,DT,Jacksonville Jaguars,73,72.86,0.14,1.0033,0.14
+4791,Malcolm DeWalt IV,CB,Carolina Panthers,64,63.86,0.14,0.9856,0.14
+15132,Miles Frazier,RG,Detroit Lions,69,68.86,0.14,0.9889,0.14
+22984,Yasir Abdullah,SAM,Atlanta Falcons,64,63.87,0.13,1.0676,0.14
+1134,Javontae Jean-Baptiste,REDG,Washington Commanders,66,65.86,0.14,0.9803,0.14
+10684,Tyrell Shavers,WR,Buffalo Bills,65,64.85,0.15,0.9769,0.14
+22697,Michael Mayer,TE,Las Vegas Raiders,80,79.87,0.13,1.0484,0.13
+10845,Jadeveon Clowney,LEDG,Houston Texans,82,81.87,0.13,0.9795,0.13
+13145,Uchenna Nwosu,REDG,Seattle Seahawks,77,76.87,0.13,0.9803,0.13
+14741,Tanor Bortolini,C,Indianapolis Colts,83,82.87,0.13,1.0277,0.13
+4622,Chaz Chambliss,LEDG,Minnesota Vikings,65,64.86,0.14,0.9795,0.13
+4739,Elijah Ponder,REDG,New England Patriots,75,74.87,0.13,0.9803,0.13
+22211,Coby Bryant,FS,Chicago Bears,77,76.87,0.13,0.9993,0.13
+4819,Tanoa Togiai,LG,Washington Commanders,63,62.87,0.13,1.0191,0.13
+22260,Sauce Gardner,CB,Indianapolis Colts,88,87.87,0.13,0.9856,0.13
+23060,Chamarri Conner,SS,Kansas City Chiefs,76,75.87,0.13,0.9871,0.13
+14689,Jared Wiley,TE,Kansas City Chiefs,69,68.88,0.12,1.0484,0.12
+12344,Khalil Mack,REDG,Los Angeles Chargers,86,85.88,0.12,0.9803,0.12
+14917,Omar Speights,WILL,Los Angeles Rams,78,77.88,0.12,1.0199,0.12
+15076,Andrew Armstrong,WR,Kansas City Chiefs,68,67.87,0.13,0.9769,0.12
+22826,Sam LaPorta,TE,Detroit Lions,90,89.88,0.12,1.0484,0.12
+1876,Haynes King,QB,Carolina Panthers,65,64.89,0.11,1.0343,0.12
+21667,Divine Deablo,MIKE,Atlanta Falcons,77,76.88,0.12,1.0083,0.12
+11489,Kevin Zeitler,RG,Green Bay Packers,79,78.88,0.12,0.9889,0.12
+21171,Braden Mann,P,Philadelphia Eagles,79,78.89,0.11,0.96,0.11
+14968,Dru Phillips,CB,NY Giants,79,78.89,0.11,0.9856,0.11
+22253,Jordan Stout,P,NY Giants,77,76.89,0.11,0.96,0.11
+15133,Jalen Rivers,LG,Cincinnati Bengals,67,66.89,0.11,1.0191,0.11
+21471,Ifeatu Melifonwu,SS,Tampa Bay Buccaneers,74,73.89,0.11,0.9871,0.11
+1372,Jalen Sundell,C,Seattle Seahawks,73,72.89,0.11,1.0277,0.11
+20881,Alex Singleton,MIKE,Denver Broncos,87,86.89,0.11,1.0083,0.11
+20408,Greg Gaines,DT,Buffalo Bills,73,72.89,0.11,1.0033,0.11
+2560,Denzel Perryman,MIKE,Los Angeles Chargers,77,76.89,0.11,1.0083,0.11
+20480,Jake Bailey,P,Atlanta Falcons,78,77.89,0.11,0.96,0.11
+12526,Solomon Thomas,DT,Tennessee Titans,72,71.89,0.11,1.0033,0.11
+22173,Thomas Booker IV,DT,Las Vegas Raiders,66,65.89,0.11,1.0033,0.11
+21742,Simi Fehoko,WR,Arizona Cardinals,67,66.89,0.11,0.9769,0.1
+2457,Darren Waller,TE,Carolina Panthers,79,78.91,0.09,1.0484,0.1
+13480,Zaire Franklin,MIKE,Green Bay Packers,78,77.9,0.1,1.0083,0.1
+22562,Elijah Garcia,DT,Dallas Cowboys,67,66.9,0.1,1.0033,0.1
+1333,Frank Crum,LT,Denver Broncos,64,63.9,0.1,0.9955,0.1
+12930,Rigoberto Sanchez,P,Indianapolis Colts,83,82.89,0.11,0.96,0.1
+4823,Malik McClain,WR,NY Jets,67,66.9,0.1,0.9769,0.1
+12719,Davon Godchaux,DT,Jacksonville Jaguars,76,75.9,0.1,1.0033,0.1
+1870,Trey Zuhn III,RT,Las Vegas Raiders,72,71.9,0.1,1.0034,0.1
+20703,Jamel Dean,CB,Pittsburgh Steelers,88,87.91,0.09,0.9856,0.09
+1894,Ted Hurst III,WR,Tampa Bay Buccaneers,72,71.9,0.1,0.9769,0.09
+22365,George Pickens,WR,Dallas Cowboys,87,86.91,0.09,0.9769,0.09
+22392,Cameron Dicker,K,Los Angeles Chargers,80,79.91,0.09,0.9575,0.09
+22145,Aidan Hutchinson,LEDG,Detroit Lions,94,93.91,0.09,0.9795,0.09
+21488,Talanoa Hufanga,SS,Denver Broncos,89,88.9,0.1,0.9871,0.09
+22168,Zach Carter,DT,Arizona Cardinals,66,65.91,0.09,1.0033,0.09
+1118,Travis Glover,RT,Green Bay Packers,64,63.91,0.09,1.0034,0.09
+20571,Maxx Crosby,LEDG,Las Vegas Raiders,97,96.91,0.09,0.9795,0.09
+22234,Bryan Cook,FS,Cincinnati Bengals,79,78.92,0.08,0.9993,0.08
+1883,Makai Lemon,WR,Philadelphia Eagles,77,76.92,0.08,0.9769,0.08
+21407,Blake Gillikin,P,Arizona Cardinals,74,73.92,0.08,0.96,0.08
+24426,Kyle Hinton,LG,Atlanta Falcons,63,62.92,0.08,1.0191,0.08
+4808,Keith Cooper Jr.,DT,Miami Dolphins,64,63.92,0.08,1.0033,0.08
+16192,Kadyn Proctor,LG,Miami Dolphins,77,76.92,0.08,1.0191,0.08
+13177,Austin Corbett,LG,Buffalo Bills,76,75.93,0.07,1.0191,0.08
+22686,Bryce Young,QB,Carolina Panthers,85,84.93,0.07,1.0343,0.08
+10149,Kahlil Benson,LT,Kansas City Chiefs,69,68.93,0.07,0.9955,0.07
+15124,Josh Simmons,LT,Kansas City Chiefs,80,79.93,0.07,0.9955,0.07
+22787,Mitchell Tinsley,WR,Cincinnati Bengals,69,68.93,0.07,0.9769,0.07
+16367,Billy Schrauth,LG,Tampa Bay Buccaneers,69,68.93,0.07,1.0191,0.07
+14873,Justin Eboigbe,DT,Los Angeles Chargers,73,72.93,0.07,1.0033,0.07
+22854,Andrew Vorhees,LG,Atlanta Falcons,71,70.93,0.07,1.0191,0.07
+16359,Febechi Nwaiwu,RG,Houston Texans,71,70.93,0.07,0.9889,0.07
+22666,Rashid Shaheed,WR,Seattle Seahawks,78,77.93,0.07,0.9769,0.07
+15336,R.J. Mickens,FS,Los Angeles Chargers,70,69.94,0.06,0.9993,0.06
+21141,D.J. Wonnum,REDG,Detroit Lions,76,75.94,0.06,0.9803,0.06
+14764,Jonah Elliss,LEDG,Denver Broncos,75,74.94,0.06,0.9795,0.06
+13481,Zach Sieler,DT,Miami Dolphins,83,82.94,0.06,1.0033,0.06
+13294,Folorunso Fatukasi,DT,Las Vegas Raiders,74,73.94,0.06,1.0033,0.06
+22844,Payne Durham,TE,Tampa Bay Buccaneers,64,63.94,0.06,1.0484,0.06
+11938,Sam Martin,P,Carolina Panthers,74,73.94,0.06,0.96,0.06
+20985,Chase Young,LEDG,New Orleans Saints,91,90.94,0.06,0.9795,0.06
+10698,Cam Heyward,DT,Pittsburgh Steelers,94,93.94,0.06,1.0033,0.06
+21932,Cole Van Lanen,RT,Jacksonville Jaguars,72,71.95,0.05,1.0034,0.06
+13478,Jason Sanders,K,NY Jets,76,75.95,0.05,0.9575,0.05
+21767,John Bates,TE,Washington Commanders,66,65.95,0.05,1.0484,0.05
+4665,Benjamin Yurosek,TE,Minnesota Vikings,62,61.95,0.05,1.0484,0.05
+16217,Vega Ioane,RG,Baltimore Ravens,78,77.95,0.05,0.9889,0.05
+21685,Malik Herring,REDG,Miami Dolphins,63,62.95,0.05,0.9803,0.05
+14876,Cedric Johnson,LEDG,Cincinnati Bengals,70,69.95,0.05,0.9795,0.05
+21177,Jack Driscoll,LT,Pittsburgh Steelers,65,64.95,0.05,0.9955,0.05
+22172,Otito Ogbonnia,DT,Dallas Cowboys,71,70.95,0.05,1.0033,0.05
+17562,A'Shawn Robinson,DT,Tampa Bay Buccaneers,77,76.95,0.05,1.0033,0.05
+15025,Hunter Nourzad,C,Kansas City Chiefs,66,65.95,0.05,1.0277,0.05
+21486,Darrick Forrest,FS,San Francisco 49ers,71,70.95,0.05,0.9993,0.05
+21142,Zack Baun,WILL,Philadelphia Eagles,93,92.95,0.05,1.0199,0.05
+12544,Marlon Humphrey,CB,Baltimore Ravens,83,82.95,0.05,0.9856,0.05
+16174,Derrick Moore,LEDG,Detroit Lions,77,76.96,0.04,0.9795,0.04
+16394,Chris Johnson,CB,Miami Dolphins,77,76.95,0.05,0.9856,0.04
+11567,Bobby Wagner,MIKE,Detroit Lions,88,87.96,0.04,1.0083,0.04
+23107,Jake Moody,K,Atlanta Falcons,68,67.95,0.05,0.9575,0.04
+21643,Robert Hainsey,C,Jacksonville Jaguars,74,73.96,0.04,1.0277,0.04
+15075,Tai Felton,WR,Minnesota Vikings,71,70.96,0.04,0.9769,0.04
+20833,Sam Mustipher,C,Jacksonville Jaguars,69,68.96,0.04,1.0277,0.04
+5002,Andre Szmyt,K,Cleveland Browns,77,76.95,0.05,0.9575,0.04
+16203,Harold Perkins Jr,WILL,Atlanta Falcons,67,66.96,0.04,1.0199,0.04
+15012,Isaac Guerendo,HB,San Francisco 49ers,72,71.96,0.04,0.9713,0.04
+15318,Mac McWilliams,CB,Philadelphia Eagles,71,70.97,0.03,0.9856,0.03
+13382,Daniel Carlson,K,Miami Dolphins,75,74.97,0.03,0.9575,0.03
+20532,David Edwards,LG,New Orleans Saints,77,76.97,0.03,1.0191,0.03
+20716,Jack Fox,P,Detroit Lions,79,78.97,0.03,0.96,0.03
+16293,Jalen Farmer,LG,Indianapolis Colts,70,69.97,0.03,1.0191,0.03
+20821,A.J. Cole,P,Las Vegas Raiders,82,81.97,0.03,0.96,0.03
+16352,Emmett Johnson,HB,Kansas City Chiefs,80,79.97,0.03,0.9713,0.03
+15172,Jack Sawyer,LEDG,Pittsburgh Steelers,72,71.97,0.03,0.9795,0.03
+20853,Shy Tuttle,DT,Washington Commanders,71,70.97,0.03,1.0033,0.03
+14651,Ladd McConkey,WR,Los Angeles Chargers,81,80.97,0.03,0.9769,0.03
+14810,TreVeyon Henderson,HB,New England Patriots,79,78.97,0.03,0.9713,0.03
+13105,Isaiah Oliver,FS,Tennessee Titans,72,71.97,0.03,0.9993,0.03
+15239,Derrick Harmon,DT,Pittsburgh Steelers,78,77.98,0.02,1.0033,0.02
+15363,Tyler Loop,K,Baltimore Ravens,79,78.98,0.02,0.9575,0.02
+1811,Malachi Lawrence,REDG,Dallas Cowboys,78,77.98,0.02,0.9803,0.02
+21033,Jalen Hurts,QB,Philadelphia Eagles,80,79.99,0.01,1.0343,0.01
+15117,Colston Loveland,TE,Chicago Bears,82,81.99,0.01,1.0484,0.01
+20926,J.K. Dobbins,HB,Jacksonville Jaguars,77,76.99,0.01,0.9713,0.01
+10582,Grey Zabel,RG,Seattle Seahawks,76,75.99,0.01,0.9889,0.01
+23039,Mekhi Blackmon,CB,Cleveland Browns,76,75.99,0.01,0.9856,0.01
+20488,Josh Jacobs,HB,Green Bay Packers,85,84.99,0.01,0.9713,0.01
+20475,Dre Greenlaw,WILL,San Francisco 49ers,85,84.99,0.01,1.0199,0.01
+20348,Deebo Samuel Sr,WR,San Francisco 49ers,80,79.99,0.01,0.9769,0.01
+15127,Anthony Belton,RT,Green Bay Packers,71,70.99,0.01,1.0034,0.01
+15211,Jamaree Caldwell,DT,Los Angeles Chargers,71,71.0,0.0,1.0033,0.0
+4844,Jaden Keller,MIKE,NY Jets,65,65.0,-0.0,1.0083,-0.0
+15135,Joe Huber,LG,Minnesota Vikings,68,68.0,-0.0,1.0191,-0.0
+22705,Jack Campbell,MIKE,Detroit Lions,86,86.0,0.0,1.0083,0.0
+21205,Mike Onwenu,RG,New England Patriots,86,86.0,0.0,0.9889,0.0
+1325,Jalen Coker,WR,Carolina Panthers,81,81.01,-0.01,0.9769,-0.01
+16334,Rueben Bain Jr,LEDG,Tampa Bay Buccaneers,78,78.01,-0.01,0.9795,-0.01
+22269,Derek Stingley Jr,CB,Houston Texans,92,92.01,-0.01,0.9856,-0.01
+20715,Matt Gay,K,Las Vegas Raiders,75,75.01,-0.01,0.9575,-0.01
+4815,Bryan Hudson,C,NY Giants,66,66.01,-0.01,1.0277,-0.01
+16314,VJ Payne,SS,NY Jets,65,65.01,-0.01,0.9871,-0.01
+16213,Kaytron Allen,HB,Miami Dolphins,70,70.01,-0.01,0.9713,-0.01
+21483,Marco Wilson,CB,Carolina Panthers,69,69.01,-0.01,0.9856,-0.01
+22768,Zay Flowers,WR,Baltimore Ravens,90,90.02,-0.02,0.9769,-0.01
+4793,Jayden Loving,DT,Chicago Bears,66,66.01,-0.01,1.0033,-0.01
+11594,Bryan Anger,P,Dallas Cowboys,79,79.01,-0.01,0.96,-0.01
+22259,Cor'Dale Flott,CB,Tennessee Titans,78,78.01,-0.01,0.9856,-0.01
+13079,Bradley Chubb,REDG,Buffalo Bills,78,78.02,-0.02,0.9803,-0.02
+17746,D.J. Reader,DT,NY Giants,84,84.02,-0.02,1.0033,-0.02
+1831,Matt Gulbin,RG,Washington Commanders,66,66.02,-0.02,0.9889,-0.02
+15203,Nic Scourton,LEDG,Carolina Panthers,75,75.02,-0.02,0.9795,-0.02
+15169,Drew Kendall,C,Philadelphia Eagles,67,67.02,-0.02,1.0277,-0.02
+22876,Joe Tippmann,RG,NY Jets,85,85.02,-0.02,0.9889,-0.02
+23337,Blake Grupe,K,Los Angeles Rams,73,73.02,-0.02,0.9575,-0.02
+13428,Eddy Pineiro,K,San Francisco 49ers,77,77.03,-0.03,0.9575,-0.02
+21655,Dan Moore Jr,LT,Tennessee Titans,72,72.03,-0.03,0.9955,-0.03
+21688,Payton Turner,LEDG,Detroit Lions,73,73.03,-0.03,0.9795,-0.03
+22425,Luke Fortner,C,Carolina Panthers,71,71.03,-0.03,1.0277,-0.03
+21691,Malcolm Koonce,LEDG,Las Vegas Raiders,78,78.03,-0.03,0.9795,-0.03
+15182,Ashton Gillotte,REDG,Kansas City Chiefs,73,73.03,-0.03,0.9803,-0.03
+21511,Odafe Oweh,LEDG,Washington Commanders,80,80.03,-0.03,0.9795,-0.03
+22363,Jalen Nailor,WR,Las Vegas Raiders,76,76.03,-0.03,0.9769,-0.03
+15304,Bilhal Kone,CB,Baltimore Ravens,69,69.03,-0.03,0.9856,-0.03
+14750,Laiatu Latu,LEDG,Indianapolis Colts,80,80.03,-0.03,0.9795,-0.03
+22436,Alec Anderson,LG,Buffalo Bills,70,70.03,-0.03,1.0191,-0.03
+1346,Andrew Meyer,C,Miami Dolphins,62,62.03,-0.03,1.0277,-0.03
+21842,Quinn Meinerz,RG,Denver Broncos,96,96.03,-0.03,0.9889,-0.03
+22678,Jack Gibbens,MIKE,Arizona Cardinals,73,73.04,-0.04,1.0083,-0.04
+13484,Logan Cooke,P,Jacksonville Jaguars,76,76.04,-0.04,0.96,-0.04
+21512,Jaelan Phillips,LEDG,Carolina Panthers,83,83.05,-0.05,0.9795,-0.04
+1165,Jowon Briggs,DT,NY Jets,74,74.04,-0.04,1.0033,-0.04
+22426,Brock Hoffman,RG,Pittsburgh Steelers,70,70.04,-0.04,0.9889,-0.04
+20873,Chase McLaughlin,K,Tampa Bay Buccaneers,81,81.04,-0.04,0.9575,-0.04
+21808,Luke Farrell,TE,San Francisco 49ers,64,64.04,-0.04,1.0484,-0.05
+22187,Quay Walker,WILL,Las Vegas Raiders,80,80.05,-0.05,1.0199,-0.05
+4713,Benjamin Chukwuma,LT,Tampa Bay Buccaneers,60,60.05,-0.05,0.9955,-0.05
+22538,Ryan Wright,P,New Orleans Saints,75,75.06,-0.06,0.96,-0.05
+22521,Jack Cochrane,SAM,Kansas City Chiefs,62,62.05,-0.05,1.0676,-0.05
+20836,Luke Gifford,SAM,San Francisco 49ers,66,66.04,-0.04,1.0676,-0.05
+21611,Ben Skowronek,WR,Pittsburgh Steelers,70,70.06,-0.06,0.9769,-0.05
+10190,Joey Aguilar,QB,Arizona Cardinals,61,61.04,-0.04,1.0343,-0.05
+22900,Tyson Bagent,QB,Chicago Bears,59,59.04,-0.04,1.0343,-0.05
+16238,Keldric Faulk,LEDG,Tennessee Titans,77,77.05,-0.05,0.9795,-0.05
+22869,Wanya Morris,LT,Indianapolis Colts,69,69.05,-0.05,0.9955,-0.05
+12763,Corey Levin,C,Atlanta Falcons,65,65.06,-0.06,1.0277,-0.06
+22325,Tyler Goodson,HB,Dallas Cowboys,72,72.06,-0.06,0.9713,-0.06
+15208,JJ Pegues,DT,Las Vegas Raiders,67,67.06,-0.06,1.0033,-0.06
+15215,Rylie Mills,DT,Seattle Seahawks,69,69.06,-0.06,1.0033,-0.06
+16257,Jack Kelly,WILL,NY Giants,67,67.05,-0.05,1.0199,-0.06
+15234,Zeek Biggers,DT,Miami Dolphins,65,65.06,-0.06,1.0033,-0.06
+15219,Nazir Stackhouse,DT,Tennessee Titans,66,66.06,-0.06,1.0033,-0.06
+14711,Zak Zinter,LG,Cleveland Browns,70,70.05,-0.05,1.0191,-0.06
+20731,Cole Holcomb,WILL,Pittsburgh Steelers,75,75.07,-0.07,1.0199,-0.07
+22326,Breece Hall,HB,NY Jets,86,86.07,-0.07,0.9713,-0.07
+15235,Walter Nolen III,DT,Arizona Cardinals,77,77.07,-0.07,1.0033,-0.07
+14699,Jordan Morgan,LT,Green Bay Packers,76,76.07,-0.07,0.9955,-0.07
+13436,JK Scott,P,Los Angeles Chargers,81,81.07,-0.07,0.96,-0.07
+22996,Noah Sewell,SAM,Chicago Bears,70,70.06,-0.06,1.0676,-0.07
+14906,Marist Liufau,REDG,Dallas Cowboys,69,69.08,-0.08,0.9803,-0.07
+15155,Jonah Monheim,C,Jacksonville Jaguars,66,66.07,-0.07,1.0277,-0.07
+12965,Kenny Moore II,FS,Philadelphia Eagles,78,78.07,-0.07,0.9993,-0.07
+13172,Harold Landry III,REDG,New England Patriots,81,81.07,-0.07,0.9803,-0.07
+10202,Zach Durfee,LEDG,Jacksonville Jaguars,70,70.08,-0.08,0.9795,-0.08
+10635,David Walker,REDG,Tampa Bay Buccaneers,74,74.09,-0.09,0.9803,-0.08
+15201,Shemar Stewart,LEDG,Cincinnati Bengals,74,74.09,-0.09,0.9795,-0.08
+21951,LaCale London,DT,Atlanta Falcons,72,72.08,-0.08,1.0033,-0.08
+21155,Josh Metellus,SS,Minnesota Vikings,82,82.08,-0.08,0.9871,-0.08
+21537,Teven Jenkins,RG,Cleveland Browns,75,75.09,-0.09,0.9889,-0.09
+20554,Jerry Tillery,DT,Indianapolis Colts,71,71.09,-0.09,1.0033,-0.09
+15184,Collin Oliver,REDG,Green Bay Packers,70,70.09,-0.09,0.9803,-0.09
+21959,Brock Wright,TE,Detroit Lions,65,65.09,-0.09,1.0484,-0.09
+21565,Kyle Pitts Sr,TE,Atlanta Falcons,79,79.09,-0.09,1.0484,-0.09
+22437,Charles Cross,LT,Seattle Seahawks,84,84.09,-0.09,0.9955,-0.09
+20665,Connor McGovern,C,Buffalo Bills,83,83.09,-0.09,1.0277,-0.09
+13197,Josh Allen,QB,Buffalo Bills,97,97.09,-0.09,1.0343,-0.09
+4849,David Olajiga,DT,Baltimore Ravens,65,65.09,-0.09,1.0033,-0.09
+15369,Ryan Fitzgerald,K,Carolina Panthers,76,76.09,-0.09,0.9575,-0.09
+15174,Landon Jackson,DT,Buffalo Bills,74,74.09,-0.09,1.0033,-0.09
+16236,Keyron Crawford,REDG,Las Vegas Raiders,75,75.11,-0.11,0.9803,-0.1
+22692,De'Von Achane,HB,Miami Dolphins,85,85.1,-0.1,0.9713,-0.1
+15199,Mykel Williams,REDG,San Francisco 49ers,77,77.11,-0.11,0.9803,-0.1
+13184,DJ Moore,WR,Buffalo Bills,85,85.1,-0.1,0.9769,-0.1
+20678,Trey Pipkins III,LT,Los Angeles Chargers,69,69.1,-0.1,0.9955,-0.1
+15052,LeQuint Allen Jr,HB,Jacksonville Jaguars,71,71.11,-0.11,0.9713,-0.1
+20737,Marcus Epps,SS,Philadelphia Eagles,75,75.11,-0.11,0.9871,-0.11
+12405,Wil Lutz,K,Denver Broncos,78,78.12,-0.12,0.9575,-0.11
+16320,Kaelon Black,HB,San Francisco 49ers,76,76.11,-0.11,0.9713,-0.11
+1070,Caedan Wallace,RT,Miami Dolphins,68,68.11,-0.11,1.0034,-0.11
+13435,Dalton Schultz,TE,Houston Texans,87,87.1,-0.1,1.0484,-0.11
+22243,Quentin Lake,SS,Los Angeles Rams,84,84.11,-0.11,0.9871,-0.11
+21556,Davis Mills,QB,Houston Texans,66,66.11,-0.11,1.0343,-0.11
+14660,Jalen McMillan,WR,Tampa Bay Buccaneers,74,74.11,-0.11,0.9769,-0.11
+22142,Nik Bonitto,REDG,Denver Broncos,92,92.11,-0.11,0.9803,-0.11
+4806,Rodney Shelley,CB,Los Angeles Chargers,65,65.11,-0.11,0.9856,-0.11
+1489,Jack Browning,P,Miami Dolphins,71,71.12,-0.12,0.96,-0.12
+22982,Nick Herbig,REDG,Pittsburgh Steelers,78,78.12,-0.12,0.9803,-0.12
+15364,Andres Borregales,K,New England Patriots,74,74.12,-0.12,0.9575,-0.12
+22920,Zach Harrison,DT,Atlanta Falcons,73,73.12,-0.12,1.0033,-0.12
+4698,Gage Larvadain,WR,Baltimore Ravens,66,66.12,-0.12,0.9769,-0.12
+22806,Tre Tucker,WR,Las Vegas Raiders,78,78.12,-0.12,0.9769,-0.12
+12692,Trey Hendrickson,REDG,Baltimore Ravens,88,88.14,-0.14,0.9803,-0.13
+16275,Joe Fagnano,QB,Baltimore Ravens,59,59.13,-0.13,1.0343,-0.13
+16292,Caleb Banks,DT,Minnesota Vikings,75,75.13,-0.13,1.0033,-0.13
+23000,Daiyan Henley,WILL,Los Angeles Chargers,81,81.13,-0.13,1.0199,-0.14
+14687,A.J. Barner,TE,Seattle Seahawks,75,75.13,-0.13,1.0484,-0.14
+22997,DeMarvion Overshown,MIKE,Dallas Cowboys,75,75.14,-0.14,1.0083,-0.14
+16150,Mason Richman,RT,Seattle Seahawks,63,63.14,-0.14,1.0034,-0.14
+16259,Jaydn Ott,HB,Kansas City Chiefs,67,67.15,-0.15,0.9713,-0.14
+16266,TJ Parker,REDG,Buffalo Bills,77,77.14,-0.14,0.9803,-0.14
+22859,Steve Avila,LG,Los Angeles Rams,83,83.13,-0.13,1.0191,-0.14
+15178,Jordan Burch,REDG,Arizona Cardinals,73,73.14,-0.14,0.9803,-0.14
+15149,Ajani Cornelius,RG,Philadelphia Eagles,68,68.15,-0.15,0.9889,-0.14
+14751,Jer'Zhan Newton,DT,Washington Commanders,76,76.14,-0.14,1.0033,-0.14
+22406,James Houston IV,LEDG,Dallas Cowboys,72,72.14,-0.14,0.9795,-0.14
+23001,Dee Winters,WILL,Dallas Cowboys,72,72.14,-0.14,1.0199,-0.15
+15210,Ty Hamilton,DT,Los Angeles Rams,70,70.15,-0.15,1.0033,-0.15
+16328,Kevin Coleman Jr,WR,Miami Dolphins,70,70.15,-0.15,0.9769,-0.15
+15150,Garrett Dellinger,RG,Tennessee Titans,64,64.16,-0.16,0.9889,-0.15
+14907,Tyrice Knight,WILL,Seattle Seahawks,75,75.15,-0.15,1.0199,-0.15
+16285,Caleb Douglas,WR,Miami Dolphins,75,75.16,-0.16,0.9769,-0.15
+17818,Riley Dixon,P,Tampa Bay Buccaneers,77,77.16,-0.16,0.96,-0.15
+16228,Darrell Jackson Jr,DT,NY Jets,72,72.15,-0.15,1.0033,-0.15
+1149,Nick Samac,C,Minnesota Vikings,62,62.15,-0.15,1.0277,-0.15
+14682,Ben Sinnott,TE,Washington Commanders,67,67.15,-0.15,1.0484,-0.15
+16392,Dean Connors,HB,Los Angeles Rams,66,66.16,-0.16,0.9713,-0.15
+13028,Elijah Wilkinson,RT,Arizona Cardinals,71,71.16,-0.16,1.0034,-0.16
+4663,Efton Chism III,WR,New England Patriots,75,75.16,-0.16,0.9769,-0.16
+14986,Marcellas Dial Jr,CB,Miami Dolphins,66,66.17,-0.17,0.9856,-0.16
+22017,Zayne Anderson,FS,Miami Dolphins,68,68.16,-0.16,0.9993,-0.16
+21684,Jonathon Cooper,LEDG,Denver Broncos,84,84.16,-0.16,0.9795,-0.16
+12823,Cameron Johnston,P,Pittsburgh Steelers,73,73.18,-0.18,0.96,-0.17
+13257,Brian O'Neill,RT,Minnesota Vikings,88,88.17,-0.17,1.0034,-0.17
+13154,DeShon Elliott,SS,Pittsburgh Steelers,80,80.17,-0.17,0.9871,-0.17
+15103,Mitchell Evans,TE,Carolina Panthers,71,71.16,-0.16,1.0484,-0.17
+21341,Malcolm Roach,DT,Denver Broncos,76,76.17,-0.17,1.0033,-0.17
+20473,Tony Pollard,HB,Tennessee Titans,85,85.17,-0.17,0.9713,-0.17
+4772,Charlie Smyth,K,New Orleans Saints,73,73.17,-0.17,0.9575,-0.17
+15031,Trevin Wallace,MIKE,NY Jets,74,74.17,-0.17,1.0083,-0.17
+4724,Brycen Tremayne,WR,Carolina Panthers,68,68.18,-0.18,0.9769,-0.17
+22850,Anton Harrison,LT,Jacksonville Jaguars,79,79.18,-0.18,0.9955,-0.18
+23112,Bryce Baringer,P,Los Angeles Rams,76,76.19,-0.19,0.96,-0.18
+21276,Joe Bachie,WILL,Detroit Lions,67,67.18,-0.18,1.0199,-0.18
+21498,Jake Hansen,SAM,Houston Texans,64,64.17,-0.17,1.0676,-0.18
+1356,Mason Tipton,WR,New Orleans Saints,70,70.18,-0.18,0.9769,-0.18
+22933,Kobie Turner,DT,Los Angeles Rams,85,85.18,-0.18,1.0033,-0.18
+21619,Tylan Wallace,WR,Cleveland Browns,71,71.18,-0.18,0.9769,-0.18
+2658,Bobby Hart,RT,Seattle Seahawks,64,64.18,-0.18,1.0034,-0.18
+15046,Kaleb Johnson,HB,Green Bay Packers,74,74.19,-0.19,0.9713,-0.19
+16189,Jam Miller,HB,Atlanta Falcons,68,68.19,-0.19,0.9713,-0.19
+20582,Mack Wilson Sr,MIKE,Arizona Cardinals,82,82.19,-0.19,1.0083,-0.19
+20369,Chris Lindstrom,RG,Atlanta Falcons,94,94.19,-0.19,0.9889,-0.19
+21175,Tommy Townsend,P,Tennessee Titans,78,78.19,-0.19,0.96,-0.19
+22140,George Karlaftis,LEDG,Kansas City Chiefs,84,84.2,-0.2,0.9795,-0.19
+21763,Mac Jones,QB,San Francisco 49ers,75,75.19,-0.19,1.0343,-0.19
+4777,Camden Brown,WR,Dallas Cowboys,68,68.2,-0.2,0.9769,-0.2
+13470,Matt Pryor,RG,New England Patriots,74,74.2,-0.2,0.9889,-0.2
+20305,Thomas Morstead,P,Tennessee Titans,76,76.21,-0.21,0.96,-0.2
+4752,C.J. Okoye,DT,NY Giants,63,63.2,-0.2,1.0033,-0.2
+14717,Javon Foster,LT,Cincinnati Bengals,67,67.2,-0.2,0.9955,-0.2
+14701,Tyler Guyton,LT,Dallas Cowboys,81,81.2,-0.2,0.9955,-0.2
+22690,Bijan Robinson,HB,Atlanta Falcons,97,97.2,-0.2,0.9713,-0.2
+22212,Josh Jobe,CB,Seattle Seahawks,78,78.2,-0.2,0.9856,-0.2
+21921,Ernest Jones IV,MIKE,Seattle Seahawks,85,85.2,-0.2,1.0083,-0.2
+15073,KeAndre Lambert-Smith,WR,Los Angeles Chargers,70,70.21,-0.21,0.9769,-0.21
+21831,Will Fries,RG,Minnesota Vikings,77,77.21,-0.21,0.9889,-0.21
+21582,Tutu Atwell,WR,Los Angeles Rams,75,75.22,-0.22,0.9769,-0.21
+20437,Erik McCoy,C,New Orleans Saints,87,87.21,-0.21,1.0277,-0.21
+22696,Jalin Hyatt,WR,NY Giants,70,70.22,-0.22,0.9769,-0.21
+22102,Daniel Bellinger,TE,Tennessee Titans,70,70.2,-0.2,1.0484,-0.21
+20813,Jalen Thompson,SS,Dallas Cowboys,84,84.21,-0.21,0.9871,-0.21
+14707,Christian Haynes,RG,Miami Dolphins,71,71.21,-0.21,0.9889,-0.21
+21534,Christian Darrisaw,LT,Minnesota Vikings,90,90.21,-0.21,0.9955,-0.21
+22241,Isaiah Pola-Mao,FS,Las Vegas Raiders,71,71.21,-0.21,0.9993,-0.21
+12336,DaQuan Jones,DT,New England Patriots,79,79.21,-0.21,1.0033,-0.21
+2278,Brandon McManus,K,Los Angeles Rams,75,75.23,-0.23,0.9575,-0.22
+22964,Thomas Incoom,LEDG,Carolina Panthers,66,66.22,-0.22,0.9795,-0.22
+15160,Will Campbell,LT,New England Patriots,85,85.22,-0.22,0.9955,-0.22
+112,Geno Smith,QB,NY Jets,76,76.21,-0.21,1.0343,-0.22
+14881,Jordan Jefferson,DT,Miami Dolphins,69,69.22,-0.22,1.0033,-0.22
+22771,Cedric Tillman,WR,New Orleans Saints,73,73.22,-0.22,0.9769,-0.22
+12809,Jake Elliott,K,Philadelphia Eagles,80,80.23,-0.23,0.9575,-0.22
+22636,Jacob Hummel,WILL,Houston Texans,63,63.21,-0.21,1.0199,-0.22
+16280,Travis Burke,LT,Los Angeles Chargers,71,71.22,-0.22,0.9955,-0.22
+12635,Patrick Mahomes,QB,Kansas City Chiefs,94,94.21,-0.21,1.0343,-0.22
+1080,Evan Williams,FS,Green Bay Packers,88,88.22,-0.22,0.9993,-0.22
+20965,Austin Jackson,RT,Miami Dolphins,72,72.22,-0.22,1.0034,-0.22
+15214,Darius Alexander,DT,NY Giants,72,72.22,-0.22,1.0033,-0.22
+15218,Elijah Simmons,DT,Tampa Bay Buccaneers,67,67.22,-0.22,1.0033,-0.22
+21412,Cam Lewis,FS,Chicago Bears,78,78.23,-0.23,0.9993,-0.23
+21013,Noah Igbinoghene,CB,Cleveland Browns,71,71.23,-0.23,0.9856,-0.23
+15007,Austin McNamara,P,NY Jets,75,75.24,-0.24,0.96,-0.23
+15064,Tory Horton,WR,Seattle Seahawks,74,74.23,-0.23,0.9769,-0.23
+4706,Kai Kroeger,P,Houston Texans,74,74.24,-0.24,0.96,-0.23
+15245,Demetrius Knight Jr,MIKE,Cincinnati Bengals,74,74.23,-0.23,1.0083,-0.23
+16287,Jake Slaughter,C,Los Angeles Chargers,72,72.22,-0.22,1.0277,-0.23
+4833,Sebastian Valdez,DT,San Francisco 49ers,66,66.23,-0.23,1.0033,-0.23
+15162,Tyler Booker,RG,Dallas Cowboys,85,85.23,-0.23,0.9889,-0.23
+17759,Ka'imi Fairbairn,K,Houston Texans,82,82.25,-0.25,0.9575,-0.24
+21260,Trevon Diggs,CB,Seattle Seahawks,74,74.24,-0.24,0.9856,-0.24
+505,Keenan Allen,WR,San Francisco 49ers,81,81.24,-0.24,0.9769,-0.24
+15206,Alfred Collins,DT,San Francisco 49ers,72,72.24,-0.24,1.0033,-0.24
+21113,Jonah Jackson,RG,Chicago Bears,84,84.25,-0.25,0.9889,-0.24
+11440,Harrison Smith,FS,Minnesota Vikings,87,87.25,-0.25,0.9993,-0.25
+22256,Montaric Brown,CB,Jacksonville Jaguars,75,75.25,-0.25,0.9856,-0.25
+16366,Pat Coogan,C,Tennessee Titans,65,65.24,-0.24,1.0277,-0.25
+1446,Liam Anderson,WILL,Miami Dolphins,62,62.24,-0.24,1.0199,-0.25
+22019,Corliss Waitman,P,San Francisco 49ers,78,78.26,-0.26,0.96,-0.25
+13202,Jessie Bates III,FS,Jacksonville Jaguars,95,95.25,-0.25,0.9993,-0.25
+20419,Zach Allen,DT,Denver Broncos,90,90.25,-0.25,1.0033,-0.25
+13610,Dennis Gardeck,SAM,Jacksonville Jaguars,74,74.23,-0.23,1.0676,-0.25
+15157,Brandon Crenshaw-Dickson,RT,Tennessee Titans,61,61.25,-0.25,1.0034,-0.25
+15109,Robbie Ouzts,FB,Seattle Seahawks,73,73.25,-0.25,1.0256,-0.25
+10184,Cole Wisniewski,FS,Philadelphia Eagles,65,65.25,-0.25,0.9993,-0.25
+4720,Elijah Williams,DT,Minnesota Vikings,62,62.25,-0.25,1.0033,-0.25
+20377,Hjalte Froholdt,C,Arizona Cardinals,84,84.25,-0.25,1.0277,-0.25
+10583,Tyrod Taylor,QB,Green Bay Packers,69,69.24,-0.24,1.0343,-0.25
+21150,Terrell Burgess,FS,Tennessee Titans,71,71.26,-0.26,0.9993,-0.26
+14867,DeWayne Carter,DT,Buffalo Bills,70,70.26,-0.26,1.0033,-0.26
+14869,Leonard Taylor III,DT,New England Patriots,65,65.26,-0.26,1.0033,-0.26
+14731,DJ Glaze,RT,Las Vegas Raiders,72,72.26,-0.26,1.0034,-0.26
+2661,Trent Brown,RT,Houston Texans,79,79.26,-0.26,1.0034,-0.26
+15123,Donovan Jackson,LG,Minnesota Vikings,76,76.25,-0.25,1.0191,-0.26
+22488,Theo Jackson,SS,Minnesota Vikings,70,70.26,-0.26,0.9871,-0.26
+14918,Darius Muasau,MIKE,New England Patriots,69,69.26,-0.26,1.0083,-0.26
+22305,Travon Walker,LEDG,Jacksonville Jaguars,80,80.28,-0.28,0.9795,-0.27
+23329,Brandon Aubrey,K,Dallas Cowboys,81,81.28,-0.28,0.9575,-0.27
+1157,Jonah Laulu,DT,Tennessee Titans,69,69.27,-0.27,1.0033,-0.27
+15037,RJ Harvey,HB,Denver Broncos,79,79.28,-0.28,0.9713,-0.27
+22440,Joshua Ezeudu,RT,Kansas City Chiefs,67,67.27,-0.27,1.0034,-0.27
+14799,Quinn Ewers,QB,Jacksonville Jaguars,63,63.26,-0.26,1.0343,-0.27
+14614,Joe Milton III,QB,Philadelphia Eagles,72,72.26,-0.26,1.0343,-0.27
+21538,Walker Little,LT,Jacksonville Jaguars,80,80.28,-0.28,0.9955,-0.28
+20951,Colby Parkinson,TE,Los Angeles Rams,73,73.27,-0.27,1.0484,-0.28
+1833,Denzel Boston,WR,Cleveland Browns,76,76.29,-0.29,0.9769,-0.28
+13195,Coleman Shelton,C,Los Angeles Rams,82,82.28,-0.28,1.0277,-0.28
+4792,Hayden Large,TE,Chicago Bears,57,57.27,-0.27,1.0484,-0.28
+21161,Kyle Dugger,SS,Cincinnati Bengals,76,76.3,-0.3,0.9871,-0.29
+4657,Myles Price,WR,Minnesota Vikings,66,66.3,-0.3,0.9769,-0.29
+14680,Cade Stover,TE,Houston Texans,67,67.28,-0.28,1.0484,-0.29
+21874,Chauncey Golston,DT,NY Giants,73,73.29,-0.29,1.0033,-0.29
+14899,Jacoby Windmon,LEDG,Pittsburgh Steelers,64,64.3,-0.3,0.9795,-0.29
+20328,Drew Lock,QB,Seattle Seahawks,70,70.28,-0.28,1.0343,-0.29
+20547,Quinnen Williams,DT,Dallas Cowboys,95,95.29,-0.29,1.0033,-0.29
+20565,Nick Bosa,LEDG,San Francisco 49ers,92,92.29,-0.29,0.9795,-0.29
+20403,Charles Omenihu,DT,Washington Commanders,76,76.29,-0.29,1.0033,-0.29
+22485,DaRon Bland,CB,Dallas Cowboys,76,76.29,-0.29,0.9856,-0.29
+22427,Vederian Lowe,RT,San Francisco 49ers,66,66.29,-0.29,1.0034,-0.29
+22445,Tyler Smith,LG,Dallas Cowboys,89,89.3,-0.3,1.0191,-0.3
+17676,Chris Jones,DT,Kansas City Chiefs,90,90.3,-0.3,1.0033,-0.3
+15118,Mason Taylor,TE,NY Jets,75,75.29,-0.29,1.0484,-0.3
+14909,Cedric Gray,MIKE,Tennessee Titans,81,81.3,-0.3,1.0083,-0.3
+1860,Dalton Johnson,SS,Las Vegas Raiders,68,68.3,-0.3,0.9871,-0.3
+22435,Luke Wattenberg,C,Denver Broncos,78,78.3,-0.3,1.0277,-0.3
+4731,Cooper McDonald,MIKE,Kansas City Chiefs,64,64.3,-0.3,1.0083,-0.3
+16166,Micah Morris,RG,Philadelphia Eagles,68,68.3,-0.3,0.9889,-0.3
+16377,Kendal Daniels,WILL,Atlanta Falcons,73,73.3,-0.3,1.0199,-0.3
+22303,Eyioma Uwazurike,DT,Denver Broncos,70,70.31,-0.31,1.0033,-0.31
+16375,Robert Spears-Jennings,SS,Pittsburgh Steelers,68,68.32,-0.32,0.9871,-0.31
+14901,Trace Ford,REDG,NY Giants,66,66.31,-0.31,0.9803,-0.31
+16402,Bryan Thomas Jr,LEDG,Jacksonville Jaguars,65,65.32,-0.32,0.9795,-0.31
+22182,Esezi Otomewo,DT,Pittsburgh Steelers,65,65.31,-0.31,1.0033,-0.31
+15006,Cam Little,K,Jacksonville Jaguars,79,79.32,-0.32,0.9575,-0.31
+1830,Demond Claiborne,HB,Minnesota Vikings,70,70.32,-0.32,0.9713,-0.31
+14705,Kingsley Suamataia,LG,Kansas City Chiefs,76,76.31,-0.31,1.0191,-0.31
+21115,Colton McKivitz,RT,San Francisco 49ers,86,86.3,-0.3,1.0034,-0.31
+13160,B.J. Hill,DT,Cincinnati Bengals,76,76.31,-0.31,1.0033,-0.31
+21510,Joseph Ossai,LEDG,NY Jets,73,73.31,-0.31,0.9795,-0.31
+11555,Demario Davis,MIKE,NY Jets,89,89.31,-0.31,1.0083,-0.31
+21761,DeVonta Smith,WR,Philadelphia Eagles,92,92.32,-0.32,0.9769,-0.31
+12708,Joshua Dobbs,QB,Detroit Lions,68,68.3,-0.3,1.0343,-0.31
+16184,Davison Igbinosun,CB,Buffalo Bills,76,76.32,-0.32,0.9856,-0.32
+14882,Eric Watts,LEDG,Miami Dolphins,65,65.33,-0.33,0.9795,-0.32
+4814,Mason Murphy,RT,New Orleans Saints,63,63.31,-0.31,1.0034,-0.32
+20592,Jahlani Tavai,MIKE,Jacksonville Jaguars,75,75.32,-0.32,1.0083,-0.32
+2262,Chris Boswell,K,Pittsburgh Steelers,85,85.34,-0.34,0.9575,-0.32
+12724,Fabian Moreau,CB,Washington Commanders,71,71.32,-0.32,0.9856,-0.32
+23077,Carrington Valentine,CB,Green Bay Packers,77,77.32,-0.32,0.9856,-0.32
+16316,Carver Willis,LG,San Francisco 49ers,67,67.32,-0.32,1.0191,-0.33
+14758,Byron Murphy II,DT,Seattle Seahawks,85,85.33,-0.33,1.0033,-0.33
+20629,Amani Hooker,SS,Buffalo Bills,83,83.34,-0.34,0.9871,-0.33
+22230,Jalen Pitre,CB,Houston Texans,85,85.33,-0.33,0.9856,-0.33
+4803,Sam Hagen,RT,Houston Texans,62,62.32,-0.32,1.0034,-0.33
+22448,Rasheed Walker,LT,Carolina Panthers,78,78.33,-0.33,0.9955,-0.33
+22952,Yaya Diaby,REDG,Tampa Bay Buccaneers,79,79.34,-0.34,0.9803,-0.33
+14674,Jordan Whittington,WR,Los Angeles Rams,72,72.35,-0.35,0.9769,-0.34
+13244,Dorance Armstrong,LEDG,Washington Commanders,79,79.35,-0.35,0.9795,-0.34
+14501,Drake Maye,QB,New England Patriots,86,86.33,-0.33,1.0343,-0.34
+16420,LT Overton,DT,Dallas Cowboys,71,71.34,-0.34,1.0033,-0.34
+23110,Chad Ryland,K,Arizona Cardinals,75,75.35,-0.35,0.9575,-0.34
+1869,Jeremiah Wright,RG,New Orleans Saints,70,70.34,-0.34,0.9889,-0.34
+21101,Damien Lewis,LG,Carolina Panthers,88,88.33,-0.33,1.0191,-0.34
+23268,Scott Matlock,DT,Los Angeles Chargers,68,68.34,-0.34,1.0033,-0.34
+15056,Jalen Royals,WR,Kansas City Chiefs,71,71.35,-0.35,0.9769,-0.34
+16186,Carnell Tate,WR,Tennessee Titans,81,81.35,-0.35,0.9769,-0.34
+20371,Michael Deiter,C,Denver Broncos,66,66.33,-0.33,1.0277,-0.34
+23040,Kyu Blu Kelly,CB,Los Angeles Chargers,72,72.35,-0.35,0.9856,-0.34
+21039,Rico Dowdle,HB,Pittsburgh Steelers,80,80.35,-0.35,0.9713,-0.34
+14872,Darius Robinson,DT,Arizona Cardinals,73,73.35,-0.35,1.0033,-0.35
+20688,Azeez Al-Shaair,MIKE,Houston Texans,83,83.35,-0.35,1.0083,-0.35
+21656,Jaylon Moore,RT,Kansas City Chiefs,72,72.35,-0.35,1.0034,-0.35
+22766,Parker Washington,WR,Jacksonville Jaguars,85,85.35,-0.35,0.9769,-0.35
+16302,Drew Stevens,K,Washington Commanders,74,74.37,-0.37,0.9575,-0.35
+22312,Cameron Thomas,REDG,Atlanta Falcons,74,74.37,-0.37,0.9803,-0.36
+17566,Jacoby Brissett,QB,Baltimore Ravens,74,74.34,-0.34,1.0343,-0.36
+21459,Asante Samuel,CB,Pittsburgh Steelers,75,75.37,-0.37,0.9856,-0.36
+22098,James Mitchell,TE,Dallas Cowboys,65,65.34,-0.34,1.0484,-0.36
+20692,Cody Barton,MIKE,Tennessee Titans,78,78.35,-0.35,1.0083,-0.36
+16412,Namdi Obiazor,WILL,New England Patriots,67,67.35,-0.35,1.0199,-0.36
+21679,Tony Fields II,MIKE,Chicago Bears,67,67.35,-0.35,1.0083,-0.36
+22218,Riley Moss,CB,Denver Broncos,79,79.36,-0.36,0.9856,-0.36
+16171,Brett Thorson,P,Minnesota Vikings,73,73.37,-0.37,0.96,-0.36
+15251,Jackson Woodard,MIKE,Miami Dolphins,63,63.36,-0.36,1.0083,-0.36
+20381,Jarrett Stidham,QB,Denver Broncos,64,64.36,-0.36,1.0343,-0.37
+16304,Logan Jones,C,Chicago Bears,72,72.36,-0.36,1.0277,-0.37
+22643,Josh Sills,RG,NY Giants,60,60.38,-0.38,0.9889,-0.37
+22861,Darnell Wright,RT,Chicago Bears,94,94.37,-0.37,1.0034,-0.37
+21637,Riley Patterson,K,Baltimore Ravens,72,72.39,-0.39,0.9575,-0.37
+17643,Hunter Henry,TE,New England Patriots,85,85.36,-0.36,1.0484,-0.37
+23045,Jammie Robinson,SS,Atlanta Falcons,68,68.38,-0.38,0.9871,-0.37
+22091,Cade Otton,TE,Tampa Bay Buccaneers,76,76.35,-0.35,1.0484,-0.37
+16219,Zane Durant,DT,Buffalo Bills,69,69.36,-0.36,1.0033,-0.37
+1076,Jalyx Hunt,REDG,Philadelphia Eagles,76,76.38,-0.38,0.9803,-0.37
+21445,Paulson Adebo,CB,NY Giants,76,76.38,-0.38,0.9856,-0.37
+20945,Quez Watkins,WR,Indianapolis Colts,69,69.38,-0.38,0.9769,-0.38
+20979,Tyler Biadasz,C,Los Angeles Chargers,79,79.37,-0.37,1.0277,-0.38
+21660,Elijah Molden,FS,Los Angeles Chargers,79,79.38,-0.38,0.9993,-0.38
+15267,Will Johnson,CB,Arizona Cardinals,77,77.38,-0.38,0.9856,-0.38
+12834,Samson Ebukam,REDG,Atlanta Falcons,76,76.38,-0.38,0.9803,-0.38
+16241,Connor Lew,C,Cincinnati Bengals,69,69.37,-0.37,1.0277,-0.38
+12785,Chuck Clark,FS,Detroit Lions,79,79.38,-0.38,0.9993,-0.38
+15337,Jonas Sanker,FS,New Orleans Saints,76,76.38,-0.38,0.9993,-0.38
+13081,Quenton Nelson,LG,Seattle Seahawks,95,95.37,-0.37,1.0191,-0.38
+16333,Markel Bell,RT,Philadelphia Eagles,72,72.38,-0.38,1.0034,-0.38
+21624,Kylen Granson,TE,Tennessee Titans,69,69.36,-0.36,1.0484,-0.38
+16322,Elijah Sarratt,WR,Baltimore Ravens,71,71.39,-0.39,0.9769,-0.38
+4737,BJ Green II,REDG,Jacksonville Jaguars,64,64.39,-0.39,0.9803,-0.39
+4704,William Wagner,LS,Cincinnati Bengals,63,63.36,-0.36,1.0836,-0.39
+22853,John Michael Schmitz Jr,C,NY Giants,67,67.38,-0.38,1.0277,-0.39
+13628,Frankie Luvu,WILL,Washington Commanders,81,81.38,-0.38,1.0199,-0.39
+22385,Skylar Thompson,QB,Baltimore Ravens,64,64.38,-0.38,1.0343,-0.39
+15255,Jalen McLeod,MIKE,Jacksonville Jaguars,64,64.39,-0.39,1.0083,-0.39
+10204,Parker Hughes,WILL,Jacksonville Jaguars,66,66.38,-0.38,1.0199,-0.39
+1073,John Jenkins,DT,Baltimore Ravens,75,75.39,-0.39,1.0033,-0.39
+1238,Jake Bates,K,Detroit Lions,76,76.41,-0.41,0.9575,-0.39
+22823,Dalton Kincaid,TE,Buffalo Bills,83,83.38,-0.38,1.0484,-0.4
+10640,Jackson Slater,RG,Tennessee Titans,68,68.4,-0.4,0.9889,-0.4
+14929,Kamari Lassiter,CB,Houston Texans,85,85.4,-0.4,0.9856,-0.4
+22609,Mike Caliendo,LG,Kansas City Chiefs,65,65.39,-0.39,1.0191,-0.4
+21291,Robert Hunt,RG,Carolina Panthers,81,81.4,-0.4,0.9889,-0.4
+12885,Eric Wilson,WILL,Minnesota Vikings,78,78.39,-0.39,1.0199,-0.4
+22628,Dee Alford,CB,Buffalo Bills,76,76.42,-0.42,0.9856,-0.41
+13208,Wyatt Teller,LG,Houston Texans,74,74.4,-0.4,1.0191,-0.41
+12532,David Njoku,TE,Los Angeles Chargers,77,77.39,-0.39,1.0484,-0.41
+16356,Keyshaun Elliott,WILL,Chicago Bears,67,67.4,-0.4,1.0199,-0.41
+20856,Patrick Mekari,LG,Jacksonville Jaguars,73,73.41,-0.41,1.0191,-0.41
+1846,John Michael Gyllenborg,TE,Kansas City Chiefs,62,62.39,-0.39,1.0484,-0.41
+23128,Evan Hull,HB,Arizona Cardinals,66,66.43,-0.43,0.9713,-0.41
+14710,Sedrick Van Pran-Granger,C,Indianapolis Colts,66,66.4,-0.4,1.0277,-0.41
+20608,Sean Murphy-Bunting,CB,Pittsburgh Steelers,77,77.42,-0.42,0.9856,-0.41
+4656,Brennan Presley,WR,Los Angeles Rams,66,66.43,-0.43,0.9769,-0.42
+13171,Carlton Davis III,CB,New England Patriots,85,85.43,-0.43,0.9856,-0.42
+15334,Lathan Ransom,SS,Carolina Panthers,70,70.42,-0.42,0.9871,-0.42
+17829,David Onyemata,DT,NY Jets,77,77.42,-0.42,1.0033,-0.42
+15054,Emeka Egbuka,WR,Tampa Bay Buccaneers,80,80.43,-0.43,0.9769,-0.42
+12530,Derek Barnett,LEDG,Cleveland Browns,73,73.42,-0.42,0.9795,-0.42
+13188,Nathan Shepherd,DT,New Orleans Saints,74,74.42,-0.42,1.0033,-0.42
+1083,Mason McCormick,LG,Pittsburgh Steelers,81,81.41,-0.41,1.0191,-0.42
+4670,TeRah Edwards,DT,Carolina Panthers,62,62.43,-0.43,1.0033,-0.43
+1814,Garrett DiGiorgio,RG,Jacksonville Jaguars,62,62.44,-0.44,0.9889,-0.43
+15164,Emery Jones Jr,RT,Baltimore Ravens,70,70.43,-0.43,1.0034,-0.43
+23287,Christian Izien,SS,Detroit Lions,74,74.44,-0.44,0.9871,-0.43
+1874,Ephesians Prysock,CB,San Francisco 49ers,70,70.44,-0.44,0.9856,-0.43
+13441,Kentavius Street,DT,Chicago Bears,70,70.43,-0.43,1.0033,-0.43
+20439,Anthony Nelson,REDG,Tampa Bay Buccaneers,74,74.44,-0.44,0.9803,-0.43
+21524,Levi Onwuzurike,DT,Detroit Lions,74,74.44,-0.44,1.0033,-0.44
+4651,Lan Larison,HB,New England Patriots,64,64.45,-0.45,0.9713,-0.44
+16373,Gracen Halton,DT,San Francisco 49ers,72,72.44,-0.44,1.0033,-0.44
+15327,Upton Stout,CB,San Francisco 49ers,76,76.45,-0.45,0.9856,-0.44
+20971,Tristan Wirfs,LT,Tampa Bay Buccaneers,94,94.44,-0.44,0.9955,-0.44
+14908,Tommy Eichenberg,MIKE,Las Vegas Raiders,69,69.43,-0.43,1.0083,-0.44
+16395,Fernando Carmona Jr,RG,Tennessee Titans,70,70.45,-0.45,0.9889,-0.44
+14747,Dylan McMahon,C,Los Angeles Rams,64,64.43,-0.43,1.0277,-0.44
+23301,Daniel Whelan,P,Green Bay Packers,74,74.45,-0.45,0.96,-0.44
+22840,Davis Allen,TE,Los Angeles Rams,68,68.42,-0.42,1.0484,-0.44
+15158,Connor Colby,LG,San Francisco 49ers,70,70.43,-0.43,1.0191,-0.44
+20372,Garrett Bradbury,C,Chicago Bears,76,76.43,-0.43,1.0277,-0.44
+15044,Dylan Sampson,HB,Cleveland Browns,75,75.47,-0.47,0.9713,-0.45
+21133,Javon Kinlaw,DT,Washington Commanders,73,73.44,-0.44,1.0033,-0.45
+10196,C.J. Williams,WR,Jacksonville Jaguars,66,66.46,-0.46,0.9769,-0.45
+20484,Nick Moore,LS,Baltimore Ravens,70,70.41,-0.41,1.0836,-0.45
+13091,Vita Vea,DT,Tampa Bay Buccaneers,92,92.45,-0.45,1.0033,-0.45
+13684,Corey Bojorquez,P,Cleveland Browns,80,80.47,-0.47,0.96,-0.45
+22179,Travis Jones,DT,Baltimore Ravens,79,79.45,-0.45,1.0033,-0.45
+1854,Deven Eastern,DT,Seattle Seahawks,64,64.44,-0.44,1.0033,-0.45
+17713,Eric Murray,FS,Jacksonville Jaguars,74,74.45,-0.45,0.9993,-0.45
+22828,Tucker Kraft,TE,Green Bay Packers,86,86.42,-0.42,1.0484,-0.45
+21273,Justin Strnad,WILL,Denver Broncos,75,75.45,-0.45,1.0199,-0.46
+16211,Drew Allar,QB,Pittsburgh Steelers,69,69.44,-0.44,1.0343,-0.46
+13124,Braden Smith,RT,Houston Texans,82,82.46,-0.46,1.0034,-0.46
+22112,Luke Goedeke,RT,Tampa Bay Buccaneers,84,84.45,-0.45,1.0034,-0.46
+4612,Donovan McMillon,SS,Cleveland Browns,62,62.46,-0.46,0.9871,-0.46
+12561,Deshaun Watson,QB,Cleveland Browns,76,76.44,-0.44,1.0343,-0.46
+22380,Sam Howell,QB,Dallas Cowboys,65,65.44,-0.44,1.0343,-0.46
+15129,Wyatt Milum,RG,Jacksonville Jaguars,71,71.48,-0.48,0.9889,-0.47
+10169,Jackson Kuwatch,MIKE,Carolina Panthers,65,65.47,-0.47,1.0083,-0.47
+12575,Carl Lawson,LEDG,Indianapolis Colts,71,71.48,-0.48,0.9795,-0.47
+1851,Ar'maj Reed-Adams,RG,Buffalo Bills,66,66.47,-0.47,0.9889,-0.47
+16273,Demonte Capehart,DT,Tennessee Titans,70,70.47,-0.47,1.0033,-0.47
+16218,Dani Dennis-Sutton,REDG,Green Bay Packers,77,77.48,-0.48,0.9803,-0.47
+1126,Elijah Klein,C,Dallas Cowboys,68,68.45,-0.45,1.0277,-0.47
+15016,Josh Williams,HB,Tampa Bay Buccaneers,68,68.48,-0.48,0.9713,-0.47
+15259,Karene Reid,MIKE,Denver Broncos,62,62.47,-0.47,1.0083,-0.47
+16381,Jadon Canady,SS,Kansas City Chiefs,73,73.48,-0.48,0.9871,-0.47
+4822,Maximus Pulley,FS,Los Angeles Rams,63,63.48,-0.48,0.9993,-0.48
+22094,Jake Ferguson,TE,Dallas Cowboys,77,77.46,-0.46,1.0484,-0.48
+4799,Eric O'Neill,LEDG,Detroit Lions,65,65.49,-0.49,0.9795,-0.48
+16290,Trey Smack,K,Green Bay Packers,74,74.51,-0.51,0.9575,-0.49
+21929,Roy Lopez,DT,Arizona Cardinals,72,72.49,-0.49,1.0033,-0.49
+1247,Julius Wood,FS,Miami Dolphins,66,66.49,-0.49,0.9993,-0.49
+22922,Tuli Tuipulotu,LEDG,Los Angeles Chargers,79,79.5,-0.5,0.9795,-0.49
+21901,Buddy Johnson,MIKE,Chicago Bears,65,65.48,-0.48,1.0083,-0.49
+15256,Teddye Buchanan,WILL,Baltimore Ravens,73,73.49,-0.49,1.0199,-0.5
+21776,Jack Stoll,TE,Los Angeles Rams,64,64.48,-0.48,1.0484,-0.5
+12614,Chris Godwin Jr,WR,Tampa Bay Buccaneers,79,79.51,-0.51,0.9769,-0.5
+10171,Jackie Marshall,DT,Tennessee Titans,68,68.5,-0.5,1.0033,-0.5
+20552,Dexter Lawrence II,DT,Cincinnati Bengals,93,93.5,-0.5,1.0033,-0.5
+23284,Desjuan Johnson,REDG,Los Angeles Rams,65,65.51,-0.51,0.9803,-0.5
+1843,James Thompson Jr,DT,San Francisco 49ers,66,66.51,-0.51,1.0033,-0.51
+21012,Kam Curl,SS,Los Angeles Rams,83,83.52,-0.52,0.9871,-0.51
+16212,Nick Singleton,HB,Tennessee Titans,69,69.53,-0.53,0.9713,-0.51
+1819,Spencer Fano,LT,Cleveland Browns,81,81.51,-0.51,0.9955,-0.51
+16303,Karson Sharar,WILL,Arizona Cardinals,66,66.5,-0.5,1.0199,-0.51
+14637,Kimani Vidal,HB,Los Angeles Chargers,77,77.53,-0.53,0.9713,-0.51
+16344,Seydou Traore,TE,Miami Dolphins,63,63.49,-0.49,1.0484,-0.51
+16251,Jude Bowry,LT,Buffalo Bills,69,69.52,-0.52,0.9955,-0.51
+14659,Malachi Corley,WR,Cleveland Browns,70,70.53,-0.53,0.9769,-0.52
+4794,Jacob Bayer,RG,Cincinnati Bengals,63,63.52,-0.52,0.9889,-0.52
+15128,Aireontae Ersery,LT,Houston Texans,73,73.53,-0.53,0.9955,-0.52
+14709,Christian Mahogany,LG,Detroit Lions,75,75.51,-0.51,1.0191,-0.52
+16371,Will Kacmarek,TE,Miami Dolphins,65,65.5,-0.5,1.0484,-0.52
+22177,Cory Durden,DT,New England Patriots,70,70.52,-0.52,1.0033,-0.52
+16341,Ryan Eckley,P,Baltimore Ravens,73,73.56,-0.56,0.96,-0.53
+4804,Tahj Chambers,MIKE,Indianapolis Colts,62,62.53,-0.53,1.0083,-0.53
+17600,Demarcus Robinson,WR,San Francisco 49ers,76,76.54,-0.54,0.9769,-0.53
+20728,Quincy Williams,WILL,Cleveland Browns,85,85.52,-0.52,1.0199,-0.53
+16232,Max Iheanachor,RT,Pittsburgh Steelers,75,75.53,-0.53,1.0034,-0.53
+22147,Arnold Ebiketie,REDG,Philadelphia Eagles,76,76.54,-0.54,0.9803,-0.53
+21274,Troy Dye,WILL,Los Angeles Chargers,71,71.53,-0.53,1.0199,-0.54
+23353,Irvin Charles,WR,Seattle Seahawks,63,63.55,-0.55,0.9769,-0.54
+14927,Terrion Arnold,CB,Seattle Seahawks,76,76.55,-0.55,0.9856,-0.54
+22135,Braxton Jones,LT,Chicago Bears,74,74.55,-0.55,0.9955,-0.54
+9718,George Holani,HB,Seattle Seahawks,69,69.55,-0.55,0.9713,-0.54
+21422,Khalil Dorsey,CB,Detroit Lions,64,64.55,-0.55,0.9856,-0.55
+13112,Mark Andrews,TE,Baltimore Ravens,84,84.53,-0.53,1.0484,-0.55
+20966,Ezra Cleveland,RG,Jacksonville Jaguars,80,80.55,-0.55,0.9889,-0.55
+14855,Braden Fiske,DT,Los Angeles Rams,79,79.55,-0.55,1.0033,-0.55
+21657,Dillon Radunz,LG,New Orleans Saints,72,72.54,-0.54,1.0191,-0.55
+10607,Charles Grant,LT,Las Vegas Raiders,70,70.55,-0.55,0.9955,-0.55
+21552,Alijah Vera-Tucker,LG,New England Patriots,83,83.54,-0.54,1.0191,-0.55
+21574,Chuba Hubbard,HB,Carolina Panthers,92,92.57,-0.57,0.9713,-0.55
+22778,Andrei Iosivas,WR,Cincinnati Bengals,74,74.56,-0.56,0.9769,-0.55
+22074,Khalil Shakir,WR,Buffalo Bills,83,83.56,-0.56,0.9769,-0.55
+22126,Ben Brown,C,New England Patriots,65,65.55,-0.55,1.0277,-0.56
+22376,Garrett Wilson,WR,NY Jets,87,87.57,-0.57,0.9769,-0.56
+14706,Zach Frazier,C,Pittsburgh Steelers,90,90.54,-0.54,1.0277,-0.56
+16252,Logan Taylor,LT,Los Angeles Chargers,67,67.56,-0.56,0.9955,-0.56
+20435,Terry McLaurin,WR,Washington Commanders,88,88.57,-0.57,0.9769,-0.56
+15121,Thomas Fidone II,TE,NY Giants,65,65.53,-0.53,1.0484,-0.56
+13390,Matt Dickerson,DT,Jacksonville Jaguars,65,65.56,-0.56,1.0033,-0.56
+14716,Isaiah Adams,RG,Arizona Cardinals,72,72.56,-0.56,0.9889,-0.56
+16354,Isaiah World,LT,Los Angeles Chargers,61,61.57,-0.57,0.9955,-0.56
+1488,Princeton Fant,TE,Dallas Cowboys,61,61.54,-0.54,1.0484,-0.56
+14985,Renardo Green,CB,San Francisco 49ers,78,78.57,-0.57,0.9856,-0.56
+16181,Caden Curry,LEDG,Indianapolis Colts,71,71.57,-0.57,0.9795,-0.56
+12748,Aaron Jones Sr,HB,Minnesota Vikings,82,82.59,-0.59,0.9713,-0.57
+15168,Dylan Fairchild,LG,Cincinnati Bengals,73,73.56,-0.56,1.0191,-0.57
+16342,Keylan Rutledge,LG,Houston Texans,74,74.56,-0.56,1.0191,-0.57
+16239,Bobby Jamison-Travis,DT,NY Giants,66,66.57,-0.57,1.0033,-0.57
+20933,Cody White,WR,Minnesota Vikings,69,69.59,-0.59,0.9769,-0.58
+1374,Evan Deckers,LS,Tampa Bay Buccaneers,60,60.53,-0.53,1.0836,-0.58
+16291,Devin Moore,CB,Dallas Cowboys,71,71.59,-0.59,0.9856,-0.58
+20400,Ben Powers,LG,Denver Broncos,74,74.57,-0.57,1.0191,-0.58
+20952,Cole Kmet,TE,Chicago Bears,78,78.56,-0.56,1.0484,-0.58
+4809,Chukwuebuka Godrick,LT,Miami Dolphins,67,67.58,-0.58,0.9955,-0.58
+21550,Kendrick Green,C,NY Giants,68,68.57,-0.57,1.0277,-0.58
+16245,Josh Cameron,WR,Jacksonville Jaguars,73,73.6,-0.6,0.9769,-0.59
+16277,Brian Parker II,LG,Cincinnati Bengals,68,68.58,-0.58,1.0191,-0.59
+16270,Avieon Terrell,CB,Atlanta Falcons,75,75.6,-0.6,0.9856,-0.59
+22838,Blake Whiteheart,TE,Cleveland Browns,62,62.56,-0.56,1.0484,-0.59
+11222,Case Keenum,QB,Chicago Bears,66,66.57,-0.57,1.0343,-0.59
+15246,Barrett Carter,WILL,Cincinnati Bengals,75,75.58,-0.58,1.0199,-0.59
+15069,Xavier Restrepo,WR,Tennessee Titans,70,70.6,-0.6,0.9769,-0.59
+21710,Shane Buechele,QB,Indianapolis Colts,52,52.57,-0.57,1.0343,-0.59
+15074,Pat Bryant II,WR,Denver Broncos,75,75.6,-0.6,0.9769,-0.59
+15179,Barryn Sorrell,REDG,Green Bay Packers,70,70.6,-0.6,0.9803,-0.59
+22698,Peter Skoronski,LG,Tennessee Titans,84,84.58,-0.58,1.0191,-0.59
+16145,Luke Newman,RG,Chicago Bears,66,66.61,-0.61,0.9889,-0.6
+4843,Te'Cory Couch,CB,Buffalo Bills,64,64.6,-0.6,0.9856,-0.6
+21478,Chazz Surratt,SAM,Seattle Seahawks,64,64.57,-0.57,1.0676,-0.6
+22073,Jahan Dotson,WR,Atlanta Falcons,77,77.62,-0.62,0.9769,-0.6
+16230,Tacario Davis,CB,Cincinnati Bengals,71,71.6,-0.6,0.9856,-0.6
+14859,Maason Smith,DT,Atlanta Falcons,73,73.6,-0.6,1.0033,-0.6
+16274,Justin Joly,TE,Miami Dolphins,68,68.57,-0.57,1.0484,-0.6
+23024,Brian Branch,SS,Detroit Lions,91,91.6,-0.6,0.9871,-0.6
+21985,Caleb Johnson,MIKE,Houston Texans,59,59.6,-0.6,1.0083,-0.6
+10198,Gabe Rubio,DT,Pittsburgh Steelers,67,67.6,-0.6,1.0033,-0.6
+22937,Keion White,REDG,San Francisco 49ers,74,74.62,-0.62,0.9803,-0.61
+22878,Matthew Bergeron,LG,Atlanta Falcons,80,80.6,-0.6,1.0191,-0.61
+16249,Kage Casey,LG,Denver Broncos,71,71.6,-0.6,1.0191,-0.61
+14888,Marcus Harris,DT,Kansas City Chiefs,67,67.61,-0.61,1.0033,-0.61
+16190,Malik Benson,WR,Las Vegas Raiders,68,68.63,-0.63,0.9769,-0.61
+15165,Marcus Mbow,RT,NY Giants,67,67.61,-0.61,1.0034,-0.61
+16208,Emmanuel Pregnon,LG,Jacksonville Jaguars,71,71.6,-0.6,1.0191,-0.61
+12720,Jeremy McNichols,HB,Washington Commanders,72,72.62,-0.62,0.9713,-0.61
+10173,Seth McGowan,HB,Indianapolis Colts,72,72.63,-0.63,0.9713,-0.62
+14954,Kris Abrams-Draine,CB,Denver Broncos,75,75.63,-0.63,0.9856,-0.62
+19983,Marcus Mariota,QB,Washington Commanders,74,74.6,-0.6,1.0343,-0.62
+13115,Harrison Phillips,DT,NY Jets,76,76.61,-0.61,1.0033,-0.62
+1868,Mike Washington Jr,HB,Las Vegas Raiders,73,73.65,-0.65,0.9713,-0.63
+14661,Roman Wilson,WR,Pittsburgh Steelers,73,73.65,-0.65,0.9769,-0.63
+22088,Jalen Tolbert,WR,Miami Dolphins,73,73.64,-0.64,0.9769,-0.63
+14903,Jeremiah Trotter Jr,SAM,Philadelphia Eagles,73,73.59,-0.59,1.0676,-0.63
+16146,Bryce Cabeldue,LG,Las Vegas Raiders,66,66.62,-0.62,1.0191,-0.63
+20724,Nick Allegretti,C,Washington Commanders,70,70.62,-0.62,1.0277,-0.63
+13192,Mike Gesicki,TE,Cincinnati Bengals,81,81.6,-0.6,1.0484,-0.63
+15176,Josaiah Stewart,LEDG,Los Angeles Rams,74,74.65,-0.65,0.9795,-0.64
+14694,Joe Alt,RT,Los Angeles Chargers,88,88.64,-0.64,1.0034,-0.64
+14644,Malik Nabers,WR,NY Giants,87,87.65,-0.65,0.9769,-0.64
+22263,Dax Hill,CB,Cincinnati Bengals,78,78.65,-0.65,0.9856,-0.64
+17711,Jonathan Jones,CB,Philadelphia Eagles,72,72.66,-0.66,0.9856,-0.65
+4727,Darius Cooper,WR,Philadelphia Eagles,73,73.66,-0.66,0.9769,-0.65
+17661,Kenny Clark,DT,Dallas Cowboys,75,75.65,-0.65,1.0033,-0.65
+14922,Tatum Bethune,MIKE,Tennessee Titans,70,70.65,-0.65,1.0083,-0.65
+22815,Xavier Gipson,WR,NY Giants,71,71.66,-0.66,0.9769,-0.65
+13670,Evan Brown,C,Houston Texans,72,72.64,-0.64,1.0277,-0.65
+22258,Martin Emerson Jr,CB,New Orleans Saints,78,78.67,-0.67,0.9856,-0.66
+21910,Pete Werner,MIKE,New Orleans Saints,75,75.66,-0.66,1.0083,-0.66
+20563,Neville Gallimore,DT,Chicago Bears,71,71.66,-0.66,1.0033,-0.66
+12636,Taylor Moton,RT,Carolina Panthers,84,84.66,-0.66,1.0034,-0.66
+15101,Travis Hunter,CB,Jacksonville Jaguars,86,86.67,-0.67,0.9856,-0.66
+15120,Harold Fannin Jr,TE,Cleveland Browns,83,83.64,-0.64,1.0484,-0.67
+14915,JD Bertrand,SAM,Atlanta Falcons,69,69.63,-0.63,1.0676,-0.67
+21414,P.J. Locke,FS,Dallas Cowboys,74,74.67,-0.67,0.9993,-0.67
+20581,Devin White,WILL,Detroit Lions,73,73.66,-0.66,1.0199,-0.67
+15154,Hayden Conner,LG,Arizona Cardinals,65,65.66,-0.66,1.0191,-0.67
+1381,Colson Yankoff,TE,Washington Commanders,61,61.64,-0.64,1.0484,-0.67
+21828,Stone Forsythe,LT,Carolina Panthers,64,64.68,-0.68,0.9955,-0.68
+16336,Akheem Mesidor,REDG,Los Angeles Chargers,80,80.69,-0.69,0.9803,-0.68
+15213,Aeneas Peebles,DT,Baltimore Ravens,67,67.68,-0.68,1.0033,-0.68
+2688,Rakeem Nunez-Roches Sr,DT,Tampa Bay Buccaneers,69,69.69,-0.69,1.0033,-0.69
+16383,Bryce Boettcher,WILL,Indianapolis Colts,71,71.68,-0.68,1.0199,-0.69
+22202,Ventrell Miller,WILL,Jacksonville Jaguars,75,75.68,-0.68,1.0199,-0.69
+21124,Larrell Murchison,DT,Los Angeles Rams,67,67.69,-0.69,1.0033,-0.69
+23265,Zaire Barnes,WILL,NY Giants,65,65.67,-0.67,1.0199,-0.69
+22530,Jaylon Jones,CB,Jacksonville Jaguars,69,69.7,-0.7,0.9856,-0.69
+12973,Lucas Patrick,C,Washington Commanders,70,70.67,-0.67,1.0277,-0.69
+21122,DaVon Hamilton,DT,Jacksonville Jaguars,75,75.69,-0.69,1.0033,-0.69
+16325,Cyrus Allen,WR,Kansas City Chiefs,70,70.7,-0.7,0.9769,-0.69
+22747,Roschon Johnson,HB,Chicago Bears,72,72.71,-0.71,0.9713,-0.69
+21975,Nick Leverett,C,Dallas Cowboys,67,67.68,-0.68,1.0277,-0.69
+21386,Michael Hoecht,LEDG,Buffalo Bills,74,74.7,-0.7,0.9795,-0.69
+16299,Omar Cooper Jr,WR,NY Jets,76,76.71,-0.71,0.9769,-0.7
+16195,Tim Keenan III,DT,Las Vegas Raiders,63,63.69,-0.69,1.0033,-0.7
+15038,Tahj Brooks,HB,Cincinnati Bengals,71,71.72,-0.72,0.9713,-0.7
+14966,Chau Smith-Wade,CB,Carolina Panthers,74,74.71,-0.71,0.9856,-0.7
+1153,Levi Drake Rodriguez,DT,Minnesota Vikings,75,75.7,-0.7,1.0033,-0.71
+16403,Jalon Kilgore,SS,Buffalo Bills,67,67.72,-0.72,0.9871,-0.71
+14880,Brennan Jackson,LEDG,Las Vegas Raiders,70,70.72,-0.72,0.9795,-0.71
+15322,Jason Marshall Jr,CB,Miami Dolphins,69,69.72,-0.72,0.9856,-0.71
+13848,Robert Tonyan,TE,Pittsburgh Steelers,67,67.68,-0.68,1.0484,-0.71
+21841,Ryan McCollum,C,Pittsburgh Steelers,54,54.7,-0.7,1.0277,-0.72
+22769,Xavier Hutchinson,WR,Houston Texans,75,75.74,-0.74,0.9769,-0.72
+22764,Tank Dell,WR,Houston Texans,80,80.74,-0.74,0.9769,-0.72
+15261,Jay Higgins IV,MIKE,Baltimore Ravens,61,61.72,-0.72,1.0083,-0.72
+4785,Keleki Latu,TE,Buffalo Bills,62,62.7,-0.7,1.0484,-0.73
+4789,Jack Strand,QB,Atlanta Falcons,60,60.71,-0.71,1.0343,-0.73
+22101,Grant Calcaterra,TE,Philadelphia Eagles,69,69.7,-0.7,1.0484,-0.73
+17543,Carson Wentz,QB,Minnesota Vikings,68,68.71,-0.71,1.0343,-0.73
+23351,Julian Hill,TE,New England Patriots,63,63.7,-0.7,1.0484,-0.73
+15277,Jahdae Barron,CB,Denver Broncos,73,73.74,-0.74,0.9856,-0.73
+22916,Felix Anudike-Uzomah,REDG,Kansas City Chiefs,74,74.76,-0.76,0.9803,-0.74
+20361,Dalton Risner,RG,Cincinnati Bengals,77,77.75,-0.75,0.9889,-0.74
+22754,Isaiah Davis,HB,NY Jets,70,70.76,-0.76,0.9713,-0.74
+15125,Ozzy Trapilo,LT,Chicago Bears,73,73.74,-0.74,0.9955,-0.74
+21398,Reggie Gilliam,FB,New England Patriots,83,83.72,-0.72,1.0256,-0.74
+1804,Alex Harkey,RG,Los Angeles Chargers,68,68.75,-0.75,0.9889,-0.74
+14792,Max Brosmer,QB,Minnesota Vikings,59,59.72,-0.72,1.0343,-0.74
+2527,Leonard Williams,DT,Seattle Seahawks,89,89.74,-0.74,1.0033,-0.74
+21553,Trevor Lawrence,QB,Jacksonville Jaguars,87,87.72,-0.72,1.0343,-0.74
+12721,Al-Quadin Muhammad,LEDG,Tampa Bay Buccaneers,76,76.77,-0.77,0.9795,-0.75
+16223,Ethan Burke,REDG,Baltimore Ravens,64,64.76,-0.76,0.9803,-0.75
+23099,Kaevon Merriweather,SS,Jacksonville Jaguars,66,66.76,-0.76,0.9871,-0.75
+14949,Tykee Smith,SS,Tampa Bay Buccaneers,80,80.76,-0.76,0.9871,-0.75
+22141,Jermaine Johnson II,REDG,Tennessee Titans,76,76.77,-0.77,0.9803,-0.76
+4714,Darryl Peterson III,REDG,Los Angeles Rams,64,64.77,-0.77,0.9803,-0.76
+16233,Keith Abney II,CB,Detroit Lions,68,68.77,-0.77,0.9856,-0.76
+22455,Jordan Jackson,DT,Denver Broncos,65,65.76,-0.76,1.0033,-0.76
+21721,Travis Etienne Jr,HB,New Orleans Saints,83,83.78,-0.78,0.9713,-0.76
+9800,Trent Williams,LT,San Francisco 49ers,97,97.77,-0.77,0.9955,-0.77
+4621,Austin Keys,WILL,Washington Commanders,63,63.76,-0.76,1.0199,-0.77
+4839,Rodney McGraw,LEDG,Miami Dolphins,66,66.79,-0.79,0.9795,-0.77
+21586,Ja'Marr Chase,WR,Cincinnati Bengals,99,99.79,-0.79,0.9769,-0.77
+10240,Jacob Spomer,C,Los Angeles Chargers,62,62.74,-0.74,1.0277,-0.77
+13356,John Franklin-Myers,DT,Tennessee Titans,80,80.77,-0.77,1.0033,-0.77
+20425,Bobby Okereke,MIKE,Carolina Panthers,82,82.76,-0.76,1.0083,-0.77
+13377,Braxton Berrios,WR,NY Giants,71,71.79,-0.79,0.9769,-0.77
+2540,Danielle Hunter,REDG,Houston Texans,90,90.79,-0.79,0.9803,-0.77
+20968,Jedrick Wills Jr,LT,Arizona Cardinals,74,74.78,-0.78,0.9955,-0.78
+15344,Dante Trader Jr,FS,Miami Dolphins,71,71.78,-0.78,0.9993,-0.78
+17688,Jarran Reed,DT,Seattle Seahawks,78,78.78,-0.78,1.0033,-0.78
+4784,Jordan Turner,WILL,Denver Broncos,64,64.77,-0.77,1.0199,-0.78
+22186,Chad Muma,SAM,Houston Texans,69,69.74,-0.74,1.0676,-0.79
+28363,Calais Campbell,DT,Baltimore Ravens,81,81.78,-0.78,1.0033,-0.79
+21434,Kristian Welch,WILL,Green Bay Packers,64,64.78,-0.78,1.0199,-0.79
+4648,DJ Uiagalelei,QB,Los Angeles Chargers,60,60.76,-0.76,1.0343,-0.79
+16406,Enrique Cruz Jr,RT,San Francisco 49ers,68,68.78,-0.78,1.0034,-0.79
+20584,Joe Giles-Harris,SAM,Cincinnati Bengals,64,64.74,-0.74,1.0676,-0.79
+22360,Tay Martin,WR,Detroit Lions,67,67.81,-0.81,0.9769,-0.79
+14733,Roger Rosengarten,RT,Baltimore Ravens,78,78.78,-0.78,1.0034,-0.79
+1861,Romello Height,LEDG,San Francisco 49ers,76,76.81,-0.81,0.9795,-0.79
+22409,Nate Landman,MIKE,Los Angeles Rams,83,83.78,-0.78,1.0083,-0.79
+21002,A.J. Terrell Jr,CB,Atlanta Falcons,88,88.81,-0.81,0.9856,-0.8
+16305,Gennings Dunker,LG,Pittsburgh Steelers,72,72.78,-0.78,1.0191,-0.8
+23311,Xavier Smith,WR,Los Angeles Rams,69,69.82,-0.82,0.9769,-0.8
+14788,Tyler Shough,QB,New Orleans Saints,79,79.77,-0.77,1.0343,-0.8
+13731,Tanner Hudson,TE,Cincinnati Bengals,68,68.76,-0.76,1.0484,-0.8
+20602,Julian Love,FS,Seattle Seahawks,85,85.8,-0.8,0.9993,-0.8
+15140,Branson Taylor,LG,Los Angeles Chargers,65,65.79,-0.79,1.0191,-0.8
+21481,Nate Hobbs,CB,San Francisco 49ers,73,73.81,-0.81,0.9856,-0.8
+20518,T.J. Hockenson,TE,Minnesota Vikings,84,84.77,-0.77,1.0484,-0.8
+14865,Mike Hall Jr,DT,Cleveland Browns,72,72.8,-0.8,1.0033,-0.8
+1097,Logan Lee,DT,Pittsburgh Steelers,70,70.81,-0.81,1.0033,-0.81
+15192,Ethan Downs,REDG,Kansas City Chiefs,63,63.83,-0.83,0.9803,-0.81
+2533,Arik Armstead,DT,Jacksonville Jaguars,76,76.81,-0.81,1.0033,-0.81
+12504,Luke Rhodes,LS,Indianapolis Colts,77,77.75,-0.75,1.0836,-0.81
+15181,Sai'vion Jones,DT,Denver Broncos,70,70.81,-0.81,1.0033,-0.81
+13691,Kyle Allen,QB,Buffalo Bills,60,60.78,-0.78,1.0343,-0.81
+22712,Tanner McKee,QB,Philadelphia Eagles,66,66.78,-0.78,1.0343,-0.81
+4705,Kaleb Proctor,DT,Arizona Cardinals,71,71.81,-0.81,1.0033,-0.81
+14608,Michael Penix Jr,QB,Atlanta Falcons,73,73.79,-0.79,1.0343,-0.82
+15185,Tyler Baron,REDG,NY Jets,69,69.84,-0.84,0.9803,-0.82
+22749,Tyjae Spears,HB,Tennessee Titans,77,77.84,-0.84,0.9713,-0.82
+20930,Salvon Ahmed,HB,Chicago Bears,70,70.85,-0.85,0.9713,-0.82
+22361,John Metchie III,WR,Carolina Panthers,73,73.84,-0.84,0.9769,-0.82
+15263,Kiko Mauigoa,MIKE,NY Jets,66,66.81,-0.81,1.0083,-0.82
+4810,Channing Canada,CB,New England Patriots,66,66.83,-0.83,0.9856,-0.82
+22702,Will Anderson Jr,LEDG,Houston Texans,95,95.84,-0.84,0.9795,-0.82
+22770,Jonathan Mingo,WR,Dallas Cowboys,71,71.84,-0.84,0.9769,-0.82
+16254,Jalen Huskey,FS,Jacksonville Jaguars,70,70.83,-0.83,0.9993,-0.83
+21584,Rashod Bateman,WR,Baltimore Ravens,77,77.85,-0.85,0.9769,-0.83
+20417,Carl Granderson,REDG,New Orleans Saints,79,79.84,-0.84,0.9803,-0.83
+4801,Anthony Campbell,DT,Green Bay Packers,64,64.82,-0.82,1.0033,-0.83
+21913,Tommy Togiai,DT,Houston Texans,77,77.82,-0.82,1.0033,-0.83
+890,Travis Kelce,TE,Kansas City Chiefs,93,93.8,-0.8,1.0484,-0.84
+13881,Mike Ford Jr,CB,Atlanta Falcons,72,72.86,-0.86,0.9856,-0.84
+1849,Bauer Sharp,TE,Tampa Bay Buccaneers,63,63.8,-0.8,1.0484,-0.84
+13159,D.J. Reed,CB,Detroit Lions,82,82.85,-0.85,0.9856,-0.84
+15053,DJ Giddens,HB,Indianapolis Colts,70,70.87,-0.87,0.9713,-0.85
+13875,Robert Spillane,MIKE,New England Patriots,84,84.85,-0.85,1.0083,-0.85
+20920,D'Andre Swift,HB,Chicago Bears,87,87.88,-0.88,0.9713,-0.85
+1805,Behren Morton,QB,New England Patriots,60,60.82,-0.82,1.0343,-0.85
+20984,A.J. Epenesa,REDG,Philadelphia Eagles,75,75.87,-0.87,0.9803,-0.85
+1855,Keagen Trost,RT,Los Angeles Rams,71,71.85,-0.85,1.0034,-0.86
+10197,Anterio Thompson,DT,Atlanta Falcons,67,67.86,-0.86,1.0033,-0.86
+4790,Chris Blair,WR,Atlanta Falcons,67,67.88,-0.88,0.9769,-0.86
+14625,Audric Estime,HB,New Orleans Saints,71,71.89,-0.89,0.9713,-0.87
+12824,D.J. Jones,DT,Denver Broncos,76,76.87,-0.87,1.0033,-0.87
+22699,Paris Johnson Jr,LT,Arizona Cardinals,87,87.89,-0.89,0.9955,-0.88
+17545,Ronnie Stanley,LT,Baltimore Ravens,86,86.89,-0.89,0.9955,-0.88
+21259,Kristian Fulton,CB,Kansas City Chiefs,76,76.89,-0.89,0.9856,-0.88
+10823,Davante Adams,WR,Los Angeles Rams,91,91.91,-0.91,0.9769,-0.88
+10166,Quintayvious Hutchins,REDG,New England Patriots,67,67.89,-0.89,0.9803,-0.88
+16379,Jayden Williams,RT,Arizona Cardinals,65,65.87,-0.87,1.0034,-0.88
+13186,Christian Kirk,WR,San Francisco 49ers,78,78.9,-0.9,0.9769,-0.88
+12595,Dalvin Tomlinson,DT,Los Angeles Chargers,75,75.88,-0.88,1.0033,-0.88
+14793,Ashton Jeanty,HB,Las Vegas Raiders,84,84.91,-0.91,0.9713,-0.89
+2554,Za'Darius Smith,LEDG,Atlanta Falcons,77,77.91,-0.91,0.9795,-0.89
+16165,Monroe Freeling,RT,Carolina Panthers,75,75.89,-0.89,1.0034,-0.89
+21692,Dayo Odeyingbo,REDG,Chicago Bears,73,73.91,-0.91,0.9803,-0.89
+21470,Jevon Holland,FS,NY Giants,86,86.89,-0.89,0.9993,-0.89
+16340,Reggie Virgil,WR,Arizona Cardinals,71,71.91,-0.91,0.9769,-0.89
+14884,Braiden McGregor,LEDG,NY Jets,67,67.92,-0.92,0.9795,-0.9
+14626,Ray Davis,HB,Buffalo Bills,75,75.93,-0.93,0.9713,-0.9
+23035,Clark Phillips III,CB,Chicago Bears,76,76.91,-0.91,0.9856,-0.9
+12609,Rasul Douglas,CB,Washington Commanders,78,78.92,-0.92,0.9856,-0.9
+20591,T.J. Edwards,MIKE,Chicago Bears,83,83.89,-0.89,1.0083,-0.9
+21131,Jonathan Greenard,REDG,Philadelphia Eagles,82,82.92,-0.92,0.9803,-0.9
+21792,Reed Blankenship,SS,Houston Texans,78,78.92,-0.92,0.9871,-0.91
+13859,DeAndre Carter,WR,Detroit Lions,71,71.94,-0.94,0.9769,-0.91
+22623,Devon Key,FS,Denver Broncos,65,65.91,-0.91,0.9993,-0.91
+16201,Garrett Nussmeier,QB,Kansas City Chiefs,63,63.88,-0.88,1.0343,-0.91
+23011,Drake Thomas,WILL,Seattle Seahawks,77,77.9,-0.9,1.0199,-0.92
+23059,Nic Jones,CB,NY Giants,64,64.93,-0.93,0.9856,-0.92
+14618,Kedon Slovis,QB,Arizona Cardinals,61,61.89,-0.89,1.0343,-0.92
+13120,Arden Key,REDG,Indianapolis Colts,75,75.94,-0.94,0.9803,-0.92
+20622,Taylor Rapp,SS,Denver Broncos,72,72.93,-0.93,0.9871,-0.92
+22938,Byron Young,LEDG,Los Angeles Rams,85,85.94,-0.94,0.9795,-0.92
+4697,Esa Pole,LT,Washington Commanders,61,61.92,-0.92,0.9955,-0.92
+1119,Tylan Grable,RT,Buffalo Bills,63,63.93,-0.93,1.0034,-0.93
+10194,Karon Prunty,CB,New England Patriots,68,68.94,-0.94,0.9856,-0.93
+15142,Chase Lundt,LT,Seattle Seahawks,65,65.93,-0.93,0.9955,-0.93
+14679,Ja'Tavion Sanders,TE,Carolina Panthers,69,69.89,-0.89,1.0484,-0.93
+1859,Chris McClellan,DT,Green Bay Packers,73,73.93,-0.93,1.0033,-0.93
+14646,Keon Coleman,WR,Buffalo Bills,77,77.95,-0.95,0.9769,-0.93
+23282,DJ Ivey,CB,Cincinnati Bengals,67,67.95,-0.95,0.9856,-0.94
+1845,Riley Nowakowski,FB,Pittsburgh Steelers,64,64.91,-0.91,1.0256,-0.94
+21034,Justin Herbert,QB,Los Angeles Chargers,77,77.91,-0.91,1.0343,-0.94
+22767,Marvin Mims Jr,WR,Denver Broncos,77,77.96,-0.96,0.9769,-0.94
+13804,Aaron Stinnie,LG,NY Giants,68,68.92,-0.92,1.0191,-0.94
+15250,Jeffrey Bassa,WILL,Kansas City Chiefs,67,67.93,-0.93,1.0199,-0.95
+12644,Ethan Pocic,C,Baltimore Ravens,71,71.92,-0.92,1.0277,-0.95
+20410,Josh Hines-Allen,REDG,Jacksonville Jaguars,89,89.97,-0.97,0.9803,-0.95
+21924,Jamien Sherwood,WILL,NY Jets,79,79.93,-0.93,1.0199,-0.95
+21704,Benjamin St-Juste,CB,Green Bay Packers,77,77.96,-0.96,0.9856,-0.95
+22901,Kayshon Boutte,WR,Houston Texans,77,77.97,-0.97,0.9769,-0.95
+13498,Tavierre Thomas,FS,NY Giants,69,69.95,-0.95,0.9993,-0.95
+22961,Dylan Horton,LEDG,Houston Texans,67,67.97,-0.97,0.9795,-0.95
+14934,Ennis Rakestraw Jr,CB,Detroit Lions,72,72.96,-0.96,0.9856,-0.95
+16416,Dametrious Crownover,LT,New England Patriots,67,67.95,-0.95,0.9955,-0.95
+20489,David Montgomery,HB,Houston Texans,81,81.99,-0.99,0.9713,-0.96
+21880,Naquan Jones,DT,Houston Texans,65,65.96,-0.96,1.0033,-0.96
+15189,Elijah Roberts,DT,Tampa Bay Buccaneers,70,70.96,-0.96,1.0033,-0.96
+22046,Kenny Pickett,QB,Carolina Panthers,66,66.92,-0.92,1.0343,-0.96
+22115,Zion Johnson,LG,Cleveland Browns,80,80.94,-0.94,1.0191,-0.96
+22821,Jake Bobo,WR,Seattle Seahawks,69,69.99,-0.99,0.9769,-0.96
+20574,Greg Dortch,WR,Buffalo Bills,73,73.99,-0.99,0.9769,-0.97
+21447,Camryn Bynum,FS,Indianapolis Colts,81,81.98,-0.98,0.9993,-0.98
+20597,Tyrel Dodson,WILL,Carolina Panthers,77,77.97,-0.97,1.0199,-0.99
+21571,Kenny Gainwell,HB,Tampa Bay Buccaneers,79,80.02,-1.02,0.9713,-0.99
+22471,Jaylen Warren,HB,Pittsburgh Steelers,87,88.02,-1.02,0.9713,-0.99
+1396,Cam Lampkin,CB,Los Angeles Rams,64,65.0,-1.0,0.9856,-0.99
+1882,J.C. Davis,LT,NY Giants,67,68.0,-1.0,0.9955,-0.99
+14875,Austin Booker,LEDG,Chicago Bears,75,76.01,-1.01,0.9795,-0.99
+16153,Julian Ashby,LS,New England Patriots,65,65.92,-0.92,1.0836,-0.99
+15022,Walter Rouse,LG,New England Patriots,65,65.98,-0.98,1.0191,-1.0
+12361,Morgan Moses,RT,New England Patriots,83,84.0,-1.0,1.0034,-1.0
+12903,Tim Patrick,WR,NY Jets,74,75.02,-1.02,0.9769,-1.0
+20749,Kaden Elliss,WILL,New Orleans Saints,84,84.99,-0.99,1.0199,-1.01
+16260,Jack Endries,TE,Cincinnati Bengals,67,67.96,-0.96,1.0484,-1.01
+20734,Ty Johnson,HB,Buffalo Bills,76,77.04,-1.04,0.9713,-1.01
+22875,Alex Forsyth,C,Denver Broncos,67,67.99,-0.99,1.0277,-1.02
+16161,Carson Beck,QB,Arizona Cardinals,68,68.99,-0.99,1.0343,-1.02
+11673,Kelvin Beachum,LT,Detroit Lions,72,73.02,-1.02,0.9955,-1.02
+22224,Marcus Jones,CB,New England Patriots,81,82.04,-1.04,0.9856,-1.02
+10205,Carsen Ryan,TE,Cleveland Browns,62,62.98,-0.98,1.0484,-1.02
+21004,C.J. Henderson,CB,Atlanta Falcons,74,75.04,-1.04,0.9856,-1.02
+16271,Wade Woodaz,MIKE,Houston Texans,68,69.02,-1.02,1.0083,-1.03
+21879,Patrick Johnson,REDG,Las Vegas Raiders,66,67.05,-1.05,0.9803,-1.03
+1824,Robert Henry Jr.,HB,Washington Commanders,67,68.06,-1.06,0.9713,-1.03
+15058,Tre' Harris,WR,Los Angeles Chargers,74,75.05,-1.05,0.9769,-1.03
+20974,Lloyd Cushenberry,C,Buffalo Bills,75,76.01,-1.01,1.0277,-1.04
+20682,Kevin Givens,DT,Indianapolis Colts,73,74.05,-1.05,1.0033,-1.05
+22877,Juice Scruggs,C,Detroit Lions,73,74.03,-1.03,1.0277,-1.06
+14785,Will Howard,QB,Pittsburgh Steelers,64,65.02,-1.02,1.0343,-1.06
+1807,Avery Smith,CB,Los Angeles Chargers,66,67.07,-1.07,0.9856,-1.06
+16231,Jordyn Tyson,WR,New Orleans Saints,76,77.09,-1.09,0.9769,-1.06
+2431,Michael Burton,FB,Cleveland Browns,66,67.04,-1.04,1.0256,-1.06
+4738,Connor O'Toole,REDG,Seattle Seahawks,64,65.08,-1.08,0.9803,-1.06
+13092,Lamar Jackson,QB,Baltimore Ravens,93,94.03,-1.03,1.0343,-1.06
+4666,Carter Runyon,TE,Las Vegas Raiders,59,60.01,-1.01,1.0484,-1.06
+21474,Nick Bolton,MIKE,Kansas City Chiefs,84,85.06,-1.06,1.0083,-1.07
+15253,Jack Kiser,MIKE,Cincinnati Bengals,67,68.06,-1.06,1.0083,-1.07
+14647,Troy Franklin,WR,Denver Broncos,78,79.09,-1.09,0.9769,-1.07
+21269,Julian Blackmon,SS,New Orleans Saints,75,76.09,-1.09,0.9871,-1.07
+15126,Tate Ratledge,RG,Detroit Lions,82,83.09,-1.09,0.9889,-1.07
+13893,Josh Woods,MIKE,Atlanta Falcons,61,62.07,-1.07,1.0083,-1.08
+13143,M.J. Stewart Jr,SS,Houston Texans,69,70.09,-1.09,0.9871,-1.08
+21311,Rex Sunahara,LS,Cleveland Browns,58,59.0,-1.0,1.0836,-1.08
+22624,Jordan Meredith,RG,NY Jets,73,74.09,-1.09,0.9889,-1.08
+15196,Tyler Batty,LEDG,Minnesota Vikings,63,64.1,-1.1,0.9795,-1.08
+23335,Emanuel Wilson,HB,Seattle Seahawks,77,78.12,-1.12,0.9713,-1.09
+23062,JuJu Brents,CB,Miami Dolphins,73,74.11,-1.11,0.9856,-1.09
+14609,Bo Nix,QB,Denver Broncos,78,79.06,-1.06,1.0343,-1.09
+1142,Myles Harden,CB,Cleveland Browns,70,71.11,-1.11,0.9856,-1.1
+17550,Sheldon Rankins,DT,Houston Texans,80,81.09,-1.09,1.0033,-1.1
+22362,Skyy Moore,WR,Green Bay Packers,72,73.13,-1.13,0.9769,-1.1
+21683,Garret Wallow,WILL,San Francisco 49ers,63,64.08,-1.08,1.0199,-1.1
+13097,Sam Darnold,QB,Seattle Seahawks,82,83.07,-1.07,1.0343,-1.11
+22618,Julius Chestnut,HB,Tennessee Titans,68,69.14,-1.14,0.9713,-1.11
+16327,Chris Bell,WR,Miami Dolphins,71,72.14,-1.14,0.9769,-1.11
+4829,Jeshaun Jones,WR,Minnesota Vikings,66,67.14,-1.14,0.9769,-1.11
+13099,Chukwuma Okorafor,RT,NY Jets,67,68.11,-1.11,1.0034,-1.11
+16372,Jaren Kanak,TE,Tennessee Titans,60,61.07,-1.07,1.0484,-1.12
+14803,Graham Mertz,QB,Houston Texans,60,61.08,-1.08,1.0343,-1.12
+23025,Jordan Battle,SS,Cincinnati Bengals,79,80.15,-1.15,0.9871,-1.13
+16143,Dillon Gabriel,QB,Cleveland Browns,66,67.09,-1.09,1.0343,-1.13
+12673,Pharaoh Brown,TE,Indianapolis Colts,68,69.09,-1.09,1.0484,-1.14
+22344,Greg Dulcich,TE,Miami Dolphins,73,74.09,-1.09,1.0484,-1.14
+21585,Dyami Brown,WR,Washington Commanders,73,74.17,-1.17,0.9769,-1.14
+13119,Tremaine Edmunds,MIKE,NY Giants,80,81.14,-1.14,1.0083,-1.14
+14796,Jaxson Dart,QB,NY Giants,78,79.1,-1.1,1.0343,-1.14
+16414,Joshua Josephs,LEDG,Washington Commanders,72,73.17,-1.17,0.9795,-1.14
+4817,Ayden Garnes,CB,Tampa Bay Buccaneers,64,65.17,-1.17,0.9856,-1.15
+16267,Blake Miller,RT,Detroit Lions,77,78.14,-1.14,1.0034,-1.15
+21234,Alex Highsmith,REDG,Pittsburgh Steelers,86,87.17,-1.17,0.9803,-1.15
+16272,Adam Randall,HB,Baltimore Ravens,65,66.2,-1.2,0.9713,-1.16
+14610,J.J. McCarthy,QB,NY Giants,73,74.12,-1.12,1.0343,-1.16
+16363,Caleb Tiernan,RT,Minnesota Vikings,72,73.16,-1.16,1.0034,-1.16
+15113,Gavin Bartholomew,TE,Minnesota Vikings,66,67.1,-1.1,1.0484,-1.16
+20491,Devin Singletary,HB,NY Giants,75,76.2,-1.2,0.9713,-1.17
+22798,Nikko Remigio,WR,Houston Texans,67,68.2,-1.2,0.9769,-1.18
+21708,Nahshon Wright,CB,NY Jets,75,76.2,-1.2,0.9856,-1.18
+15161,Kelvin Banks Jr,LT,New Orleans Saints,78,79.18,-1.18,0.9955,-1.18
+21625,Quintin Morris,TE,Jacksonville Jaguars,63,64.13,-1.13,1.0484,-1.18
+15050,Trevor Etienne,HB,Carolina Panthers,71,72.22,-1.22,0.9713,-1.19
+20553,Dre'Mont Jones,LEDG,New England Patriots,77,78.22,-1.22,0.9795,-1.19
+21615,Joshua Palmer,WR,Buffalo Bills,75,76.22,-1.22,0.9769,-1.19
+16313,Sam Hecht,C,Carolina Panthers,68,69.16,-1.16,1.0277,-1.19
+12587,Chidobe Awuzie,CB,Baltimore Ravens,76,77.2,-1.2,0.9856,-1.19
+13196,Oren Burks,WILL,Cincinnati Bengals,69,70.18,-1.18,1.0199,-1.2
+15276,Shemar James Sr,MIKE,Dallas Cowboys,70,71.19,-1.19,1.0083,-1.2
+4827,Anthony Tyus III,HB,Carolina Panthers,61,62.23,-1.23,0.9713,-1.2
+20422,L.J. Collier,DT,Arizona Cardinals,69,70.2,-1.2,1.0033,-1.2
+23047,Jay Ward,SS,Minnesota Vikings,71,72.22,-1.22,0.9871,-1.21
+14910,Ty'Ron Hopper,WILL,Green Bay Packers,67,68.19,-1.19,1.0199,-1.21
+12711,Eric Saubert,TE,Seattle Seahawks,67,68.16,-1.16,1.0484,-1.21
+17542,DeForest Buckner,DT,San Francisco 49ers,89,90.21,-1.21,1.0033,-1.21
+12948,Austin Ekeler,HB,Washington Commanders,74,75.25,-1.25,0.9713,-1.22
+21179,Jon Runyan,LG,NY Giants,75,76.2,-1.2,1.0191,-1.22
+2507,Laken Tomlinson,LG,Green Bay Packers,74,75.21,-1.21,1.0191,-1.23
+22410,Nephi Sewell,WILL,Chicago Bears,65,66.2,-1.2,1.0199,-1.23
+16261,Fernando Mendoza,QB,Las Vegas Raiders,73,74.19,-1.19,1.0343,-1.23
+14809,Woody Marks,HB,Houston Texans,80,81.27,-1.27,0.9713,-1.23
+16360,George Gumbs Jr,REDG,Indianapolis Colts,70,71.26,-1.26,0.9803,-1.23
+21677,Baron Browning,LEDG,Arizona Cardinals,73,74.27,-1.27,0.9795,-1.25
+23141,Asim Richards,LT,New Orleans Saints,65,66.25,-1.25,0.9955,-1.25
+21009,Jaylon Johnson,CB,Chicago Bears,86,87.26,-1.26,0.9856,-1.25
+21682,Grant Stuard,WILL,Los Angeles Rams,64,65.22,-1.22,1.0199,-1.25
+21632,Rhamondre Stevenson,HB,New England Patriots,84,85.29,-1.29,0.9713,-1.26
+15329,Azareye'h Thomas,CB,NY Jets,77,78.28,-1.28,0.9856,-1.26
+22537,Mike Brown,FS,New England Patriots,63,64.26,-1.26,0.9993,-1.26
+22313,Alex Wright,LEDG,Cleveland Browns,72,73.28,-1.28,0.9795,-1.26
+20890,Stephen Carlson,TE,Chicago Bears,60,61.21,-1.21,1.0484,-1.26
+16214,Harrison Wallace III,WR,Arizona Cardinals,69,70.29,-1.29,0.9769,-1.26
+21093,Harrison Bryant,TE,Indianapolis Colts,69,70.21,-1.21,1.0484,-1.27
+15159,Armand Membou,RT,NY Jets,83,84.28,-1.28,1.0034,-1.28
+22891,Spencer Anderson,LG,Pittsburgh Steelers,67,68.26,-1.26,1.0191,-1.28
+1826,Malachi Fields,WR,NY Giants,75,76.32,-1.32,0.9769,-1.29
+12950,Adam Butler,DT,Las Vegas Raiders,73,74.28,-1.28,1.0033,-1.29
+4848,Riley Wilson,MIKE,Arizona Cardinals,63,64.28,-1.28,1.0083,-1.29
+13834,Nick Mullens,QB,Seattle Seahawks,60,61.25,-1.25,1.0343,-1.29
+12524,Jamal Adams,WILL,Minnesota Vikings,72,73.26,-1.26,1.0199,-1.29
+2537,Mario Edwards Jr,DT,Houston Texans,72,73.29,-1.29,1.0033,-1.3
+16317,Jager Burton,C,Green Bay Packers,67,68.27,-1.27,1.0277,-1.3
+22482,Drew Ogletree,TE,Indianapolis Colts,66,67.24,-1.24,1.0484,-1.3
+14703,Graham Barton,C,Tampa Bay Buccaneers,80,81.27,-1.27,1.0277,-1.3
+16338,Colbie Young,WR,Cincinnati Bengals,70,71.34,-1.34,0.9769,-1.31
+4620,Dorian Mausi,WILL,Tennessee Titans,64,65.29,-1.29,1.0199,-1.31
+20664,Fred Johnson,RT,Kansas City Chiefs,65,66.31,-1.31,1.0034,-1.31
+14896,Javon Solomon,REDG,Buffalo Bills,69,70.35,-1.35,0.9803,-1.32
+13245,Isaac Yiadom,CB,Chicago Bears,72,73.34,-1.34,0.9856,-1.32
+23050,DeMarcco Hellams,FS,Atlanta Falcons,69,70.32,-1.32,0.9993,-1.32
+14935,Kamren Kinchens,FS,Los Angeles Rams,79,80.33,-1.33,0.9993,-1.33
+10652,Carson Vinson,LT,Baltimore Ravens,67,68.34,-1.34,0.9955,-1.33
+16361,Skyler Gill-Howard,DT,Detroit Lions,65,66.32,-1.32,1.0033,-1.33
+16357,Diego Pounds,LT,Kansas City Chiefs,60,61.34,-1.34,0.9955,-1.33
+15194,Ahmed Hassanein,REDG,Detroit Lions,68,69.37,-1.37,0.9803,-1.34
+17555,Laquon Treadwell,WR,Indianapolis Colts,70,71.37,-1.37,0.9769,-1.34
+1825,Trey Moore,LEDG,Miami Dolphins,72,73.38,-1.38,0.9795,-1.35
+15212,Warren Brinson,DT,Green Bay Packers,66,67.35,-1.35,1.0033,-1.35
+22183,Devin Lloyd,WILL,Carolina Panthers,87,88.32,-1.32,1.0199,-1.35
+21997,Alaric Jackson,LT,Los Angeles Rams,85,86.36,-1.36,0.9955,-1.35
+13323,Siran Neal,SS,San Francisco 49ers,66,67.37,-1.37,0.9871,-1.35
+4719,PJ Jules,FS,Cincinnati Bengals,63,64.35,-1.35,0.9993,-1.35
+21353,Daniel Thomas,SS,Cleveland Browns,66,67.38,-1.38,0.9871,-1.36
+14925,Kool-Aid McKinstry,CB,New Orleans Saints,76,77.39,-1.39,0.9856,-1.37
+4754,Ke'Shawn Williams,WR,Arizona Cardinals,66,67.4,-1.4,0.9769,-1.37
+15254,Cody Lindenberg,WILL,Las Vegas Raiders,63,64.34,-1.34,1.0199,-1.37
+21003,Amik Robertson,CB,Washington Commanders,81,82.39,-1.39,0.9856,-1.37
+23058,Ji'Ayir Brown,FS,San Francisco 49ers,78,79.38,-1.38,0.9993,-1.38
+13336,Tyler Conklin,TE,Detroit Lions,72,73.31,-1.31,1.0484,-1.38
+10191,A.J. Haulcy,SS,Indianapolis Colts,75,76.41,-1.41,0.9871,-1.39
+22710,Ronnie Hickman,FS,Cleveland Browns,76,77.4,-1.4,0.9993,-1.39
+4807,DJ Herman,FB,Miami Dolphins,66,67.36,-1.36,1.0256,-1.4
+22057,Brittain Brown,HB,Chicago Bears,62,63.45,-1.45,0.9713,-1.41
+16315,Will Lee III,CB,Carolina Panthers,72,73.43,-1.43,0.9856,-1.41
+24423,Blake Brandel,C,Minnesota Vikings,73,74.37,-1.37,1.0277,-1.41
+22714,Stetson Bennett IV,QB,Los Angeles Rams,64,65.37,-1.37,1.0343,-1.41
+22002,Adam Prentice,FB,Denver Broncos,69,70.39,-1.39,1.0256,-1.42
+4741,Jacob Saylors,HB,Detroit Lions,66,67.46,-1.46,0.9713,-1.42
+20607,Mike Jackson,CB,Carolina Panthers,81,82.45,-1.45,0.9856,-1.43
+1166,Devin Culp,TE,Minnesota Vikings,62,63.37,-1.37,1.0484,-1.44
+14700,Troy Fautanu,LT,Pittsburgh Steelers,77,78.45,-1.45,0.9955,-1.44
+10847,Brandin Cooks,WR,San Francisco 49ers,74,75.48,-1.48,0.9769,-1.45
+21324,Darnell Mooney,WR,NY Giants,76,77.49,-1.49,0.9769,-1.45
+14669,Isaiah Williams,WR,NY Jets,69,70.5,-1.5,0.9769,-1.46
+22056,Rachaad White,HB,Washington Commanders,77,78.5,-1.5,0.9713,-1.46
+17897,Roy Robertson-Harris,DT,NY Giants,72,73.46,-1.46,1.0033,-1.46
+22709,Antonio Johnson,SS,Jacksonville Jaguars,81,82.49,-1.49,0.9871,-1.47
+22261,Kyler Gordon,CB,Chicago Bears,82,83.49,-1.49,0.9856,-1.47
+15152,Jalen Travis,RT,Indianapolis Colts,70,71.48,-1.48,1.0034,-1.48
+22139,Kayvon Thibodeaux,LEDG,NY Giants,78,79.51,-1.51,0.9795,-1.48
+22977,Ivan Pace Jr,MIKE,Minnesota Vikings,76,77.47,-1.47,1.0083,-1.48
+16188,Ty Simpson,QB,Los Angeles Rams,71,72.44,-1.44,1.0343,-1.49
+20802,Olamide Zaccheaus,WR,Atlanta Falcons,73,74.54,-1.54,0.9769,-1.5
+21559,Zach Wilson,QB,New Orleans Saints,67,68.45,-1.45,1.0343,-1.5
+13522,Elijah Campbell,FS,NY Giants,62,63.5,-1.5,0.9993,-1.5
+20932,CeeDee Lamb,WR,Dallas Cowboys,97,98.54,-1.54,0.9769,-1.5
+12596,Dawuane Smoot,REDG,NY Giants,71,72.53,-1.53,0.9803,-1.5
+14770,Shedeur Sanders,QB,Cleveland Browns,74,75.46,-1.46,1.0343,-1.51
+21674,Derrick Barnes,WILL,Detroit Lions,75,76.48,-1.48,1.0199,-1.51
+16323,CJ Daniels,WR,Los Angeles Rams,68,69.56,-1.56,0.9769,-1.52
+1817,Wydett Williams Jr,SS,Arizona Cardinals,62,63.54,-1.54,0.9871,-1.52
+21495,Zaven Collins,LEDG,Arizona Cardinals,76,77.56,-1.56,0.9795,-1.52
+19982,Jameis Winston,QB,NY Giants,71,72.48,-1.48,1.0343,-1.53
+15085,Konata Mumpfield,WR,Los Angeles Rams,73,74.57,-1.57,0.9769,-1.53
+21790,Brandon Stephens,CB,NY Jets,77,78.56,-1.56,0.9856,-1.53
+22132,Bernhard Raimann,LT,Indianapolis Colts,85,86.53,-1.53,0.9955,-1.53
+1884,Julian Neal,CB,Seattle Seahawks,71,72.55,-1.55,0.9856,-1.53
+4676,Isas Waxter,CB,Los Angeles Chargers,64,65.57,-1.57,0.9856,-1.54
+15293,Nohl Williams,CB,Kansas City Chiefs,81,82.57,-1.57,0.9856,-1.55
+20451,Rock Ya-Sin,CB,Detroit Lions,71,72.57,-1.57,0.9856,-1.55
+9879,Tony Jefferson,SS,Los Angeles Chargers,83,84.58,-1.58,0.9871,-1.56
+20922,DeeJay Dallas,HB,Minnesota Vikings,67,68.62,-1.62,0.9713,-1.58
+22797,DeMario Douglas,WR,New England Patriots,79,80.61,-1.61,0.9769,-1.58
+22009,Sam Kamara,DT,Cleveland Browns,61,62.59,-1.59,1.0033,-1.59
+4846,Max Hurleman,WR,Pittsburgh Steelers,70,71.64,-1.64,0.9769,-1.6
+4673,Danny Striggow,LEDG,Jacksonville Jaguars,65,66.63,-1.63,0.9795,-1.6
+22338,Kenneth Walker,HB,Kansas City Chiefs,96,97.65,-1.65,0.9713,-1.61
+13123,Tim Settle Jr,DT,Washington Commanders,72,73.6,-1.6,1.0033,-1.61
+14579,Jayden Daniels,QB,Washington Commanders,83,84.56,-1.56,1.0343,-1.62
+15122,Oronde Gadsden,TE,Los Angeles Chargers,75,76.54,-1.54,1.0484,-1.62
+10737,Von Miller,LEDG,NY Giants,77,78.66,-1.66,0.9795,-1.62
+15110,Moliki Matavao,TE,New Orleans Saints,62,63.56,-1.56,1.0484,-1.63
+12700,Jonnu Smith,TE,Green Bay Packers,72,73.56,-1.56,1.0484,-1.64
+1442,Cam Grandy,TE,Cincinnati Bengals,61,62.57,-1.57,1.0484,-1.64
+22735,Sean Tucker,HB,Tampa Bay Buccaneers,71,72.7,-1.7,0.9713,-1.65
+21401,Sam Franklin Jr,FS,Buffalo Bills,68,69.66,-1.66,0.9993,-1.66
+23350,Chris Brooks,HB,Green Bay Packers,68,69.72,-1.72,0.9713,-1.67
+4795,Dohnte Meyers,WR,Cincinnati Bengals,68,69.71,-1.71,0.9769,-1.67
+22206,Roger McCreary,CB,Detroit Lions,77,78.69,-1.69,0.9856,-1.67
+16220,Zakee Wheatley,FS,Carolina Panthers,76,77.67,-1.67,0.9993,-1.67
+15352,Rayuan Lane III,SS,Jacksonville Jaguars,68,69.71,-1.71,0.9871,-1.69
+15345,Malachi Moore,FS,NY Jets,70,71.69,-1.69,0.9993,-1.69
+15313,Quincy Riley,CB,New Orleans Saints,73,74.72,-1.72,0.9856,-1.7
+20867,Tom Kennedy,WR,Detroit Lions,68,69.75,-1.75,0.9769,-1.71
+15331,Xavier Watts,SS,Atlanta Falcons,77,78.74,-1.74,0.9871,-1.72
+13212,Ian Thomas,TE,Las Vegas Raiders,69,70.64,-1.64,1.0484,-1.72
+20961,Justin Jefferson,WR,Minnesota Vikings,96,97.78,-1.78,0.9769,-1.73
+4740,Zaire Mitchell-Paden,TE,Cleveland Browns,60,61.66,-1.66,1.0484,-1.74
+13291,Durham Smythe,TE,Baltimore Ravens,70,71.69,-1.69,1.0484,-1.77
+14936,T.J. Tampa Jr,CB,Baltimore Ravens,72,73.8,-1.8,0.9856,-1.78
+4811,Khalil Jacobs,MIKE,New England Patriots,64,65.77,-1.77,1.0083,-1.79
+14940,Josh Newton,CB,Cincinnati Bengals,71,72.85,-1.85,0.9856,-1.82
+22695,Quentin Johnston,WR,Los Angeles Chargers,78,79.89,-1.89,0.9769,-1.84
+15039,Corey Kiner,HB,New England Patriots,67,68.9,-1.9,0.9713,-1.85
+23118,Jalen Brooks,WR,Arizona Cardinals,69,70.9,-1.9,0.9769,-1.86
+13479,Jordan Mailata,LT,Philadelphia Eagles,90,91.87,-1.87,0.9955,-1.86
+14931,Tyler Nubin,SS,NY Giants,77,78.89,-1.89,0.9871,-1.86
+14695,Olu Fashanu,LT,NY Jets,77,78.87,-1.87,0.9955,-1.87
+15180,Oluwafemi Oladejo,REDG,Tennessee Titans,73,74.92,-1.92,0.9803,-1.88
+22831,Will Mallory,TE,Indianapolis Colts,65,66.8,-1.8,1.0484,-1.89
+14937,Kalen King,CB,Arizona Cardinals,67,68.92,-1.92,0.9856,-1.89
+15032,Raheim Sanders,HB,Cleveland Browns,72,73.94,-1.94,0.9713,-1.89
+15116,Gunnar Helm,TE,Tennessee Titans,73,74.81,-1.81,1.0484,-1.89
+2454,Stefon Diggs,WR,Washington Commanders,84,85.97,-1.97,0.9769,-1.92
+22693,Jordan Addison,WR,Minnesota Vikings,83,84.97,-1.97,0.9769,-1.93
+21973,Scott Daly,LS,Chicago Bears,59,60.8,-1.8,1.0836,-1.95
+15323,Jaylin Smith,CB,Houston Texans,70,72.0,-2.0,0.9856,-1.97
+1838,CJ Donaldson,HB,New Orleans Saints,63,65.03,-2.03,0.9713,-1.97
+12558,Cooper Kupp,WR,Seattle Seahawks,82,84.02,-2.02,0.9769,-1.98
+17644,Tyler Higbee,TE,Los Angeles Rams,75,76.92,-1.92,1.0484,-2.01
+17645,Austin Hooper,TE,Atlanta Falcons,74,75.93,-1.93,1.0484,-2.02
+15105,Terrance Ferguson,TE,Los Angeles Rams,70,71.92,-1.92,1.0484,-2.02
+21358,Christian Rozeboom,WILL,Tampa Bay Buccaneers,73,74.99,-1.99,1.0199,-2.03
+1850,Jakobe Thomas,FS,Minnesota Vikings,73,75.05,-2.05,0.9993,-2.04
+21622,Feleipe Franks,TE,Carolina Panthers,55,56.96,-1.96,1.0484,-2.05
+1251,Chris Roland-Wallace,FS,Kansas City Chiefs,69,71.07,-2.07,0.9993,-2.06
+22955,Truman Jones,LEDG,Tennessee Titans,65,67.11,-2.11,0.9795,-2.07
+22733,Tank Bigsby,HB,Philadelphia Eagles,76,78.13,-2.13,0.9713,-2.07
+13117,Baker Mayfield,QB,Tampa Bay Buccaneers,75,77.0,-2.0,1.0343,-2.07
+20390,Alec Ingold,FB,Los Angeles Chargers,72,74.03,-2.03,1.0256,-2.08
+12556,Christian McCaffrey,HB,San Francisco 49ers,97,99.14,-2.14,0.9713,-2.08
+4609,Caleb Lohner,TE,Denver Broncos,60,61.99,-1.99,1.0484,-2.09
+14967,Kitan Oladapo,SS,Green Bay Packers,67,69.11,-2.11,0.9871,-2.09
+21561,Pat Freiermuth,TE,Pittsburgh Steelers,79,81.0,-2.0,1.0484,-2.1
+15340,Sebastian Castro,FS,Pittsburgh Steelers,62,64.11,-2.11,0.9993,-2.11
+10539,J.J. Jansen,LS,Carolina Panthers,74,75.98,-1.98,1.0836,-2.15
+13286,Jalen Davis,CB,Cincinnati Bengals,66,68.18,-2.18,0.9856,-2.15
+14811,Quinshon Judkins,HB,Cleveland Browns,81,83.24,-2.24,0.9713,-2.17
+22289,Damarion Williams,CB,Los Angeles Rams,65,67.21,-2.21,0.9856,-2.18
+21563,Hunter Long,TE,Arizona Cardinals,66,68.09,-2.09,1.0484,-2.19
+12998,Kendrick Bourne,WR,Arizona Cardinals,75,77.24,-2.24,0.9769,-2.19
+24435,Jacob Bobenmoyer,LS,Seattle Seahawks,67,69.04,-2.04,1.0836,-2.21
+4800,Mark Redman,TE,Green Bay Packers,63,65.12,-2.12,1.0484,-2.22
+1888,Josh Cuevas,TE,Baltimore Ravens,69,71.12,-2.12,1.0484,-2.22
+4699,Mike Reid,FS,New Orleans Saints,60,62.22,-2.22,0.9993,-2.22
+21272,Jaylinn Hawkins,FS,Baltimore Ravens,77,79.23,-2.23,0.9993,-2.23
+13038,Johnny Mundt,TE,Philadelphia Eagles,68,70.16,-2.16,1.0484,-2.26
+22349,Teagan Quitoriano,TE,Arizona Cardinals,63,65.15,-2.15,1.0484,-2.26
+13507,Charvarius Ward Sr,CB,Indianapolis Colts,86,88.3,-2.3,0.9856,-2.27
+21676,K.J. Britt,MIKE,Detroit Lions,70,72.28,-2.28,1.0083,-2.3
+23111,Alex Ward,LS,Las Vegas Raiders,62,64.13,-2.13,1.0836,-2.31
+1223,Josh Wallace,CB,Los Angeles Rams,71,73.36,-2.36,0.9856,-2.32
+15090,Beaux Collins,WR,Atlanta Falcons,67,69.39,-2.39,0.9769,-2.33
+15107,Jake Briningstool,TE,Kansas City Chiefs,63,65.22,-2.22,1.0484,-2.33
+21795,Elijah Hicks,SS,Chicago Bears,67,69.39,-2.39,0.9871,-2.36
+22827,Cameron Latu,TE,New England Patriots,64,66.27,-2.27,1.0484,-2.38
+14643,Marvin Harrison Jr,WR,Houston Texans,76,78.44,-2.44,0.9769,-2.39
+20928,Jonathan Taylor,HB,Indianapolis Colts,91,93.47,-2.47,0.9713,-2.4
+21114,Josh Jones,LT,Seattle Seahawks,73,75.43,-2.43,0.9955,-2.42
+21628,Khalil Herbert,HB,Atlanta Falcons,72,74.51,-2.51,0.9713,-2.44
+12555,Jourdan Lewis,CB,Jacksonville Jaguars,82,84.54,-2.54,0.9856,-2.5
+13269,Jeremy Reaves,FS,Washington Commanders,75,77.62,-2.62,0.9993,-2.62
+21493,Ar'Darius Washington,FS,NY Giants,77,79.64,-2.64,0.9993,-2.63
+4675,Keondre Jackson,SS,Baltimore Ravens,60,62.66,-2.66,0.9871,-2.63
+17651,Nick Vannett,TE,Baltimore Ravens,64,66.55,-2.55,1.0484,-2.67
+22461,Josh Ross,MIKE,Minnesota Vikings,57,59.67,-2.67,1.0083,-2.69
+4677,Corey Thornton,CB,Tennessee Titans,65,67.74,-2.74,0.9856,-2.7
+20347,Gardner Minshew II,QB,Arizona Cardinals,72,74.63,-2.63,1.0343,-2.72
+22267,Ja'Quan McMillian,CB,Denver Broncos,79,81.8,-2.8,0.9856,-2.76
+13148,Mike Hughes,CB,Atlanta Falcons,74,76.85,-2.85,0.9856,-2.81
+20842,Matt Orzech,LS,Green Bay Packers,61,63.7,-2.7,1.0836,-2.92
+22772,Dontayvion Wicks,WR,Philadelphia Eagles,78,81.11,-3.11,0.9769,-3.04
+2605,Joe Cardona,LS,Los Angeles Rams,60,63.01,-3.01,1.0836,-3.26
+1344,Jaylen McCollough,SS,Los Angeles Rams,68,71.39,-3.39,0.9871,-3.35
+857,Zach Ertz,TE,Philadelphia Eagles,74,77.49,-3.49,1.0484,-3.66
+13643,Christian Kuntz,LS,Pittsburgh Steelers,62,66.03,-4.03,1.0836,-4.36
+1343,Charles Woods,CB,New England Patriots,66,70.64,-4.64,0.9856,-4.58
+10577,Jon Weeks,LS,San Francisco 49ers,69,73.32,-4.32,1.0836,-4.68
+10551,Morgan Cox,LS,Tennessee Titans,66,72.3,-6.3,1.0836,-6.83
+22680,Tucker Addington,LS,Miami Dolphins,56,64.13,-8.13,1.0836,-8.81
