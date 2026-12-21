@@ -13,3 +13,11 @@ position_player_counts.csv
 position_low_variation.csv
 scraper/output/madden27_ratings_backup.csv
 .DS_Store
+attribute_validation.py
+inspect_ea_archetypes.py
+inspect_results.py
+investigate_database.py
+position_attribute_audit.py
+position_default_audit.py
+suspicious_rating_audit.py
+validate_database.py
